@@ -459,7 +459,7 @@ La aplicación permite consultar información de las alertas, visualizar su esta
 
 **Frontend Web Application desplegada:**
 
-<https://vitalink-frontend.vercel.app/>
+<https://vitalink-frontend-963x.onrender.com/>
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -506,7 +506,7 @@ El proceso general de despliegue comprendió:
 
 **URL desplegada:**
 
-<https://vitalink-frontend.vercel.app/>
+<https://vitalink-frontend-963x.onrender.com/>
 
 ##### Evidencias
 

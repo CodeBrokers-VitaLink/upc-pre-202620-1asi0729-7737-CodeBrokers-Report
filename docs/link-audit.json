@@ -396,7 +396,7 @@
         "report/50-chapter-five/51-software-configuration-management.md:428",
         "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:486",
         "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:922",
-        "report/50-chapter-five/53-validation-interviews.md:384"
+        "report/50-chapter-five/53-validation-interviews.md:379"
       ],
       "status": "reachable",
       "http": 200,
@@ -488,17 +488,6 @@
         "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend",
         "http": 200
       }
-    },
-    {
-      "url": "https://vitalink-frontend.vercel.app/",
-      "locations": [
-        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:462",
-        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:509",
-        "report/50-chapter-five/53-validation-interviews.md:387"
-      ],
-      "status": "reachable",
-      "http": 200,
-      "final_url": "https://vitalink-frontend.vercel.app/"
     },
     {
       "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3",
@@ -600,7 +589,10 @@
     {
       "url": "https://vitalink-frontend-963x.onrender.com/",
       "locations": [
-        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:939"
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:462",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:509",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:939",
+        "report/50-chapter-five/53-validation-interviews.md:382"
       ],
       "status": "reachable",
       "http": 200,

@@ -357,12 +357,7 @@ Fátima calificó su experiencia general con VitaLink con una puntuación de **5
 
 #### 5.3.3. Evaluaciones según heurísticas
 
-```{=latex}
-\begingroup
-\color{blue}
-```
-
-La evaluación histórica de AV2 aplica criterios de **Usability, Inclusive Design e Information Architecture**. Se conserva su escala y la severidad asignada en esa ronda. Al final se contrasta cada hallazgo con el código disponible para TB2.
+Esta sección reúne los hallazgos de la evaluación de AV2 según criterios de **usabilidad, diseño inclusivo y arquitectura de información**. Para cada problema se presenta la evidencia recogida en las entrevistas, su severidad y una recomendación de mejora. El seguimiento para TB2 se presenta al final; las severidades se conservan hasta realizar una nueva evaluación con usuarios.
 
 Los problemas identificados se obtuvieron a partir de las dificultades, dudas y sugerencias manifestadas por los participantes durante la interacción con la Landing Page y la Frontend Web Application.
 
@@ -383,12 +378,12 @@ Los problemas identificados se obtuvieron a partir de las dificultades, dudas y 
 **Landing Page de referencia en AV2:**
 <https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
-**Frontend Web Application de referencia en AV2:**
-<https://vitalink-frontend.vercel.app/>
+**Frontend Web Application (despliegue actual para consulta):**
+<https://vitalink-frontend-963x.onrender.com/>
 
 ---
 
-##### Tareas a evaluar
+##### Alcance y tareas de la evaluación
 
 El alcance de la evaluación incluye la revisión de la experiencia de usuario durante las siguientes tareas:
 
@@ -417,7 +412,7 @@ No están incluidas dentro de esta versión de la evaluación las siguientes tar
 
 ##### Escala de severidad
 
-Los problemas identificados serán puntuados utilizando la siguiente escala:
+Los hallazgos de AV2 se clasificaron con la siguiente escala de severidad:
 
 | Nivel | Descripción |
 |---|---|
@@ -428,7 +423,7 @@ Los problemas identificados serán puntuados utilizando la siguiente escala:
 
 ---
 
-##### Tabla resumen
+##### Resumen de hallazgos
 
 | # | Problema | Severidad | Heurística / Principio violado |
 |---|---|---:|---|
@@ -440,7 +435,7 @@ Los problemas identificados serán puntuados utilizando la siguiente escala:
 
 ---
 
-##### Descripción de problemas
+##### Análisis y recomendaciones por hallazgo
 
 ###### Problema #1: No resulta inmediatamente claro cómo y por qué se genera una alerta
 
@@ -471,9 +466,7 @@ Incorporar dentro del detalle de cada alerta una explicación breve y visible qu
 
 Esto permitiría que familiares, adultos mayores y profesionales comprendan inmediatamente el origen de cada alerta sin necesidad de explorar otras secciones.
 
-**Captura:**
-
-> Insertar captura de una alerta actual donde se evidencie la información disponible.
+**Evidencia visual pendiente:** captura de una alerta actual donde se evidencie la información disponible. Debe corresponder a la versión evaluada y estar autorizada para su publicación.
 
 ---
 
@@ -508,9 +501,7 @@ Agregar un resumen compacto en cada alerta mostrando como mínimo:
 
 También se recomienda incorporar una vista rápida o resumen expandible que permita visualizar los datos esenciales sin abandonar la lista principal.
 
-**Captura:**
-
-> Insertar captura de la lista actual de alertas.
+**Evidencia visual pendiente:** captura de la lista actual de alertas. Debe corresponder a la versión evaluada y estar autorizada para su publicación.
 
 ---
 
@@ -542,9 +533,7 @@ Incorporar gráficos simples de evolución para las principales mediciones, como
 
 Los gráficos podrían permitir visualizar períodos diarios, semanales o mensuales y utilizar indicadores visuales para señalar valores fuera de los rangos establecidos.
 
-**Captura:**
-
-> Insertar captura de la sección actual de mediciones.
+**Evidencia visual pendiente:** captura de la sección actual de mediciones. Debe corresponder a la versión evaluada y estar autorizada para su publicación.
 
 ---
 
@@ -576,9 +565,7 @@ Mejorar la accesibilidad de la interfaz mediante:
 - instrucciones breves en procesos que puedan generar dudas;
 - apoyo mediante imágenes o indicaciones paso a paso para acciones importantes.
 
-**Captura:**
-
-> Insertar captura de una sección con íconos o textos dirigidos al adulto mayor.
+**Evidencia visual pendiente:** captura de una sección con íconos o textos dirigidos al adulto mayor. Debe corresponder a la versión evaluada y estar autorizada para su publicación.
 
 ---
 
@@ -614,9 +601,7 @@ Incorporar una sección accesible desde el perfil donde el usuario pueda consult
 
 También se recomienda mostrar mensajes de confianza y privacidad en los puntos donde el usuario comparte o consulta información médica sensible.
 
-**Captura:**
-
-> Insertar captura de la sección de perfil o configuración relacionada con privacidad.
+**Evidencia visual pendiente:** captura de la sección de perfil o configuración relacionada con privacidad. Debe corresponder a la versión evaluada y estar autorizada para su publicación.
 
 ---
 
@@ -645,7 +630,3 @@ El seguimiento se realizó mediante inspección de las revisiones de código cit
 | 3. Evolución de mediciones (2) | El panel familiar muestra un resumen semanal por nivel y un filtro para las lecturas recientes. Sigue pendiente comprobar la interpretación de tendencias y unidades. | Pedir que se compare una lectura reciente con el patrón de la semana y registrar las dudas. |
 | 4. Apoyo visual (2) | El resumen semanal incluye etiquetas accesibles y combina símbolos con texto traducido en partes del panel. Quedan por revisar contraste, teclado, foco, tamaño y lectura de símbolos. | Verificar con personas mayores y repetir el recorrido con teclado y ampliación. |
 | 5. Privacidad y autorización (2) | La Landing Page tiene sección de seguridad, el alta solicita consentimiento y el backend limita datos por vínculo. El alcance de acceso debe resultar comprensible también dentro de los paneles. | Pedir a cada participante que identifique quién puede ver los datos, con qué alcance y dónde consultarlo. |
-
-```{=latex}
-\endgroup
-```

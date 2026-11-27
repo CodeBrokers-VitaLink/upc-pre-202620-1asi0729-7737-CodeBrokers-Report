@@ -5,9 +5,9 @@ Rama: `feature/fix-links`, creada desde `origin/develop`.
 
 ## Alcance y resultados
 
-Se comprobaron por HTTP GET anónimo las 95 URL únicas que permanecen en los archivos Markdown del reporte, incluidas las imágenes remotas. El JSON conserva las ubicaciones exactas, códigos HTTP, redirecciones y consultas alternativas a la API de GitHub. No se ejecutó el código de las aplicaciones ni se comprobó la reproducción de los videos. HTTP 200 de una aplicación JavaScript, Trello, OneDrive o YouTube solo confirma la respuesta de la página.
+Se comprobaron por HTTP GET anónimo las 94 URL únicas que permanecen en los archivos Markdown del reporte, incluidas las imágenes remotas. El JSON conserva las ubicaciones exactas, códigos HTTP, redirecciones y consultas alternativas a la API de GitHub. No se ejecutó el código de las aplicaciones ni se comprobó la reproducción de los videos. HTTP 200 de una aplicación JavaScript, Trello, OneDrive o YouTube solo confirma la respuesta de la página.
 
-- 61 URL respondieron sin una barrera de acceso detectada.
+- 60 URL respondieron sin una barrera de acceso detectada.
 - 12 requieren autenticación: nueve videos de SharePoint y tres variantes de la URL base del backend. Swagger y OpenAPI sí responden HTTP 200; las URL base de API no son páginas de navegación y se conservan como referencia técnica.
 - 21 devolvieron errores HTTP: 18 respuestas 504 de GitHub y tres 403 (Lucidchart, npm y MySQL). La API de GitHub confirmó con HTTP 200 los 14 destinos de repositorios, revisiones, README y pull requests; los cuatro adjuntos restantes siguen pendientes. No se sustituyeron destinos válidos por errores temporales o bloqueos automáticos.
 - Una invitación a Trello requiere revisión manual: redirige a la aceptación del tablero. La respuesta no confirma que un evaluador pueda ver el contenido.
@@ -93,7 +93,6 @@ El comprobador usa la biblioteca estándar de Python. La opción `--pdf` incorpo
 | <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop> | 200 | reachable |  |
 | <https://trello.com/invite/b/6ac828aceaa0c53fc0e4235d/ATTI73a3e020cdfa31f843e5d02719051bfd102F8A9B/sprint-2> | 200 | manual_review |  |
 | <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend> | 504 | http_error | GitHub API: 200 |
-| <https://vitalink-frontend.vercel.app/> | 200 | reachable |  |
 | <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3> | 504 | http_error | GitHub API: 200 |
 | <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6> | 504 | http_error | GitHub API: 200 |
 | <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md> | 504 | http_error | GitHub API: 200 |
