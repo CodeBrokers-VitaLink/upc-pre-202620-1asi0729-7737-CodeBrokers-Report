@@ -267,9 +267,9 @@ Asimismo, los commits realizados durante la implementación siguieron la convenc
 
 La colaboración del equipo será evidenciada mediante las estadísticas y registros disponibles en GitHub.
 
-Link de commits del repositorio del reporte: [https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop]
+Link de commits del repositorio del reporte: <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop>
 
-Link de commits del repositorio del landing page: [https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop]
+Link de commits del repositorio del landing page: <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop>
 
 Durante el desarrollo del proyecto VitaLink, todos los integrantes del equipo participaron activamente en las diferentes actividades correspondientes al ciclo de desarrollo del producto.
 
@@ -279,8 +279,8 @@ Report:
 
 
 
-<img width="1902" height="944" alt="commitrepor1" src="https://github.com/user-attachments/assets/d8598c6e-ed64-4820-969b-50886e083cee" />
-<img width="1897" height="941" alt="commitrepor3" src="https://github.com/user-attachments/assets/808a3a26-b034-455b-86cf-4a86e6345715" />
+![Commits del reporte](assets/commitrepor1.png){width=100%}
+![Commits del reporte](assets/commitrepor3.png){width=100%}
 
 
 
@@ -376,7 +376,7 @@ El desarrollo fue organizado mediante ramas independientes e integración progre
 
 **Repositorio de la Frontend Web Application:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend>
 
 **Historial de commits:**
 
@@ -459,7 +459,7 @@ La aplicación permite consultar información de las alertas, visualizar su esta
 
 **Frontend Web Application desplegada:**
 
-https://vitalink-frontend.vercel.app/
+<https://vitalink-frontend.vercel.app/>
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -479,11 +479,11 @@ La Landing Page continúa disponible públicamente mediante GitHub Pages.
 
 **Repositorio:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page>
 
 **URL desplegada:**
 
-https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/
+<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 ![Vitalink_landing.png](assets/Vitalink_landing.png)
 
@@ -502,11 +502,11 @@ El proceso general de despliegue comprendió:
 
 **Repositorio de Frontend Web Application:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend>
 
 **URL desplegada:**
 
-https://vitalink-frontend.vercel.app/
+<https://vitalink-frontend.vercel.app/>
 
 ##### Evidencias
 
@@ -919,7 +919,7 @@ Contiene información dirigida a familiares y proveedores de salud, así como en
 
 **URL pública:**
 
-https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/
+<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 **Evidencia:**
 \par
@@ -936,7 +936,7 @@ La aplicación se compila para producción y utiliza la dirección HTTPS del Bac
 
 **URL pública:**
 
-https://vitalink-frontend-963x.onrender.com/
+<https://vitalink-frontend-963x.onrender.com/>
 
 **Evidencias:**
 \par
@@ -959,11 +959,11 @@ Se realizo el despliegue mediante Docker, persistencia utilizando TiDB Cloud y v
 
 **URL pública:**
 
-https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/
+<https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/>
 
 **Repositorio:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend>
 
 **Evidencias:** 
 \par
@@ -1052,13 +1052,13 @@ En las tablas, todas las rutas son relativas a la base indicada. Las operaciones
 
 La sección 5.2.3.6 conserva capturas reales de Swagger UI para el corte previo. La consulta pública de clínicas muestra el arreglo de objetos `id` y `name`; la consulta sin sesión a `/users/me` muestra el problema 401. Ambas ilustran los contratos de Providers e IAM que se conservaron en el código revisado.
 
-egin{figure}[H]
+\begin{figure}[H]
 centering
 includegraphics[width=0.84linewidth]{assets/Swagger_clinics_response.png}
 caption{Consulta pública de clínicas, evidencia histórica de 5.2.3.6}
 end{figure}
 
-egin{figure}[H]
+\begin{figure}[H]
 centering
 includegraphics[width=0.84linewidth]{assets/Swagger_users_me_401.png}
 caption{Respuesta sin sesión para el perfil IAM, evidencia histórica de 5.2.3.6}

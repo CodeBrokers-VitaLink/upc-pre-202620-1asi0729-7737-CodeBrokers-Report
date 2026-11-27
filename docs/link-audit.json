@@ -1,0 +1,972 @@
+{
+  "checked_at": "2026-11-27T18:24:52.583000+00:00",
+  "scope": "Anonymous HTTP GET; not playback or functional testing",
+  "links": [
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report",
+      "locations": [
+        "report/01-front-matter/03-collaboration-insights.md:3",
+        "report/50-chapter-five/51-software-configuration-management.md:112",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:146",
+        "report/80-annexes/81-annexes.md:11"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page",
+      "locations": [
+        "report/01-front-matter/03-collaboration-insights.md:5",
+        "report/50-chapter-five/51-software-configuration-management.md:115",
+        "report/50-chapter-five/51-software-configuration-management.md:167",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:482",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:701"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQA0xm_R49h-S7n7giEPP82lASrhM583AT2tZREqNETnfvg?e=oIAk67&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+      "locations": [
+        "report/20-chapter-two/22-entrevistas.md:77"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQU05NVZmNlhPRTRKbFo1eWVIb2p1M29FZk5SOFIxZTFaNUtLbVEzZmEzYnNncmZ0RC9TZDY1a1lNSEltL1ovQnIyN3c1ZGJkRVhHaEV0TzVOMzl0SWM3bklPUXNRdVcvODlpRVhna3EwSVlSUGNwSngxc3RTSlFHY2tXY2hoVWZPUUFBQUJpTWxvUmFyWlc5OUtkbHFteDU5K2poWmR4SG9JUVpVZWc9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1NOTVWZjZYT0U0SmxaNXllSG9qdTNvRWZOUjhSMWUxWjVLS21RM2ZhM2JzZ3JmdEQvU2Q2NWtZTUhJbS9aL0Jydz09IiwieSI6IkFBQUFNRzd3NWRiZEVYR2hFdE81TjM5dEljN25JT1FzUXVXLzg5aUVYZ2txMElZUlBjcEp4MXN0U0pRR2NrV2NoaFVmT1E9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=B92486E6BB37A60748733FAF5C7A3EBCF2C5AD93BB5A3C3E%2D5CFEA3865172C6A42EA76E445CE3EAA45E70A23B65CCC67C0076060912C33354&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVCb1dudzlyeUhWTnFvamd1RUhFZzF2R0V4NTIyV2N4c3lFa2c5RDl3cFBqcERPaXRyOXBETVkzanhGYmQ1TUEwT3JCd3NFRHZBZWx1ZHJabUZCRHJLTWVTckZ1JTJGMkljV2k4cjVyeU1Ld2FKVXliaGdJcG56QUVueWolMkJaNE5VZnI0JTJGTko0dlFZQ0VmeDJYZXZnTzZxWVVnV3pkSGklMkZ1anBINkVOUUJwYVZCaXVZSjJoY0RsY3R4RG04U1RGUEVZQW1XaExRUGtFT3h2bFRtS3pzWHVrUmFUemtES0NCQjZIRGo0c1AlMkIwcThtUFg1SkFiQk52azBuYXQycHVIRTJhOFdjZTNrUjJ3VjZlcUhVUG9GVEVhWVpWaDg0NW5nQ3AzQWZVMnhXNnZQSDdOTCUyQm1McXd0dHhERzRmNDdJR1J5YkFrakVOeldnUjlSUEJ3dyUyRjd3YWwzSCUyRjl3WEM0ZyUzRCUzRA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2D306b%2De000%2D76e3%2Df3e165e16d15"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQDFXnVTDQW-Sp-D3G4LMmepAdvmKT8u_c9MesKZdyM6g80?e=uF1EFZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+      "locations": [
+        "report/20-chapter-two/22-entrevistas.md:95"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUJJRGVTQldiNTRQZDBpMHYwdWhxLzl5a2ttb1BUaERZc0crWGYxcG9LOGs1NFFCS1R3VG00RWozaW10YThJV09aM1RYcCsxNjRGdE1LbEwzNDRDMndTeVJnOUFUMnZXQ1o4ekZGVlV5V0lOSFBNMzA5dks0WnN0aTduV205b2d6d0FBQUJoNzR2Z0N3YmdsUWVlTFQ3NXNjREZWM3pqZzZXOFc1L289In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1CSURlU0JXYjU0UGQwaTB2MHVocS85eWtrbW9QVGhEWXNHK1hmMXBvSzhrNTRRQktUd1RtNEVqM2ltdGE4SVdPUT09IiwieSI6IkFBQUFNSjNUWHArMTY0RnRNS2xMMzQ0QzJ3U3lSZzlBVDJ2V0NaOHpGRlZVeVdJTkhQTTMwOXZLNFpzdGk3bldtOW9nenc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=FD436AD43C1DB0646B569EAEEEC28120D99DDD8B522F5F28%2D859494E82181A864F6EF6169F1F89E9E243D34FBBA867E3CB8AE4967B265556D&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVPWUVYbnBXZHdkQ2xiMUI4OXY2MTR4UFZ0VnRTUE9mWWhIczlFb3lJdDNxbiUyRndsUkJ1YlhDeHVQenAlMkJQUTJQUiUyRnR5a3NkZVgzbmRCeFpPMnNodHhLb05VJTJGTjdsQUVzVlhoazdLbFlEUGswSDFKYkVSMmJxY1IzRVdPWmRyJTJCUEpOcjVsQ2ZDR0JscmFtbGZndm9ObCUyQnQ3ZUpNTTFNSWk1YzBOSHhIVnRha0tYRFhiNWJUNndqSnVuQ0pqaUdPczJDb2d6OHZ4UE1YZG5TMWE2TVpJVVlCSjNwYnNqd0RpMEMxZ2NiaU1WUlRDTVVlVG9pTkE0dGhQdnl6aklyU3ZuYmo0SDVwRDUxdGNLU3I5ZzJRQmhkd1ZzalBaZWFVYm83YlJ2TXB5Z2ZRcURGWDJqZmo2cGYlMkI5dDBNZXJ6cWE3Z09yN0N0d1Jsb3d2Z3RNN2Z2M2JCSnFCOEJqWjVjVg&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2Dd06c%2De000%2D76e3%2Df120cc58e173"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQA7mTw30hvuRoB3jTM3rCRjAVzLuNLTn_7QsYr_NJy8ma4?e=Z4cyed&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+      "locations": [
+        "report/20-chapter-two/22-entrevistas.md:113"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUk2akFHRUY5bEY3eEVZSTZReGNxaFVYYWl6OTVucEx4dUJKV3hRWDhFVEpYOGd5RXZSN0ZNVHBSK1dzVWZFVXViOTVWTVl3Ukc4VUJSejY0YkoxZ1IvZWRqZUxyTDE2YXdQbE1aUWxwRnZPQlVtTjI0QUIxS0ZObjdseEMwYlZxd0FBQUJpb1g1Qk5jbmlDMVBMRzJLOUtraWp6WmN4MHUxQlp4dm89In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1JNmpBR0VGOWxGN3hFWUk2UXhjcWhVWGFpejk1bnBMeHVCSld4UVg4RVRKWDhneUV2UjdGTVRwUitXc1VmRVV1UT09IiwieSI6IkFBQUFNTDk1Vk1Zd1JHOFVCUno2NGJKMWdSL2VkamVMckwxNmF3UGxNWlFscEZ2T0JVbU4yNEFCMUtGTm43bHhDMGJWcXc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=4C713937341A9C808DC5D45DEFE7F11582D6342EAE6FF4BD%2D56AC96AC5771A188E020A590B90E9543E5DEE5F5591A77C8274A5E6DC01005F6&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVBU1k2bklIN3o1UG53UVNvNEg0RmdNdEhxdGNrMVlBRkNzUHpkcGZSUUtVZTJOTlJCVWxrek1HWFBhSEE2UVB1ZVZGZzBDaDMwMFd5V21TZUtoVmVVWmk2T0d4V2dSSVlrMFpScFpOMzU0Um03aXZxTlJscUtQSVo4ckJCZUNoc1c5M1VyS3B2Y2VyY3RqSVpVaGJRM2x6YzNyY2hibzFWUEpueTBpOU16cUpwUURqTXJzYVF6a0psSmttbVp6dE1JYnlrWUN4TTRsS2VBcm5vc0ppTDcxMzlYZEFRNEE2R2x5UVZTeE0lMkJxUGJlcSUyRndidmZJSno3UFFqcHAwJTJCUXlsb1lZVzZrejFGUG9LS0QlMkZzVVdiNVglMkJ1b0wza3VzNWVhSTNJN0VCT2ZlQ0dGOE9adEZjb3lkVWdwVFpxT1I3Ump4NVE3QW1ra1QyNXRNeVowTGhBcDhLTHJsSngwZyUzRCUzRA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2D9072%2De000%2D76e3%2Df6a371ff460d"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQBilX5veLGqTqC8ge0Z80C6AZOQAVVrLkBm6hlFPV9koI4?e=yxCXuz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+      "locations": [
+        "report/20-chapter-two/22-entrevistas.md:134"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQURCWG1ETTVaZ2paWHFDM3dCV0YwWHlsbnBYQWlub2w5ditaVnFhQjRlbXVLVmVaNHFhRVFPMW1CV0ZtQlJEQjYrbzN2cGMvVTAvUzdTWXlIaTZJWWtBcittUU83QUJ3andYZDNwWnNYSVBqY1RBWkhJUHBNN016SEhwbVZncFdTUUFBQUJnY2M1RGdtVVdzWmVodTVhR01zbjFqWmpCbEQ3MmF1Wms9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1EQlhtRE01WmdqWlhxQzN3QldGMFh5bG5wWEFpbm9sOXYrWlZxYUI0ZW11S1ZlWjRxYUVRTzFtQldGbUJSREI2dz09IiwieSI6IkFBQUFNT28zdnBjL1UwL1M3U1l5SGk2SVlrQXIrbVFPN0FCd2p3WGQzcFpzWElQamNUQVpISVBwTTdNekhIcG1WZ3BXU1E9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=F35FD3481058A688CA3692E867940969F668C3226F4D4FC7%2DBDF8BE68D115488064BA7F883BEE4452460D0C65C83CDD8AF68B05F441486143&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVPZkglMkJXVXFzVXRQbUYyV2RuS29IZmY5TU5GaUZ1dmVvTXllNVk2QW1CUVZTejFibkZaSEd4dmc2ZXJLU2VIY0VJYiUyRnIxTmNnOWllODNHJTJCcWhWMlZkMjglMkJvU1ZYUnFyMzhBbWhKdmk5b3IxZ0k4VWxGcXklMkJscnJKb1hlZlBST0p4UmVDakN4OUxORUxRTiUyQkFRbCUyRlpLcHdXYURZVGdLUk5SZllDNU1Qb25iRjIlMkJtdmt4bFp3SjJuVGxnUXkxNG1EV1I3WGYxZG9CbWhqdHY4WWQ4cUtHWkolMkJlTmRldE84UVVHRk1MTGdJQ2FDR0RLMWhxUWFzTGZCJTJCJTJCc0tjaTklMkZ4QTRYY0VLdkZPSXA5aW0lMkYzeTRPOXRNUW8xJTJGJTJGbWZDSVBub3UzYXZ4eEMlMkJVY0olMkZ4eXZtRml3WnZPWUZRaiUyQjJmUHBCc2F3VzVzYXpCMU9CdmFMd1NmVkJhVktrcTZ3JTNEJTNE&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2D606e%2De000%2D76e3%2Df60e43a7894c"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQDlNf-extLYQKFHupoZ22aCATzPIGBZMMI3y3gea6Do8Cc?e=14eYo4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+      "locations": [
+        "report/20-chapter-two/22-entrevistas.md:152"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQURiWTBrSmhuOVRXaGloay8xeUtMVDZTNngrTkI2RUNiWjU2ZXptQWp6YmNySkl4dDdhdEpWT1FZUlEyYjg4eld0NWZOOWh6RFNQR1BrNHJqMHl3bFJwMDRUQWtMMk1jN0RlMXc3K1lPMDZpS3lzTEhNN2FTaVhBbStKa1UvM1VDUUFBQUJqZy9VU2dBclFPUnJ3NkFvcHBsdVk3QnRCSG5hSjBVb2M9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1EYlkwa0pobjlUV2hpaGsvMXlLTFQ2UzZ4K05CNkVDYlo1NmV6bUFqemJjckpJeHQ3YXRKVk9RWVJRMmI4OHpXZz09IiwieSI6IkFBQUFNTjVmTjloekRTUEdQazRyajB5d2xScDA0VEFrTDJNYzdEZTF3NytZTzA2aUt5c0xITTdhU2lYQW0rSmtVLzNVQ1E9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=54426AAE0E911F3AECDBCEC2044AE1D5AD7F9833EF4479B5%2D2DD6053E063CB80943D4D791A7D089781E141A6DCF12FE246A20C4DA4395E700&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVGQXJ2cUl3cGI1SnJBcGs0ZHZUbWhyUjlReiUyRnZjMUp6dWVxTXo0S1JjOU9WMXdqWlYyMTFVbGFTa1lIeUFjQzBZbzRmMHFkeVhrQjFVaHhtZW1odWlJUmoxTm9wZ2tRT2oxakl5WnB4STJYVWZDUU9XZHdNdVRIVXlKYzlLdHk5QURrZHhlSVNiZ2YxQTRFZiUyRkx3TGF1eiUyRiUyRmtLSTZqdmh2dFVwZE5pWDZjeTI0c2hOUnBnWmFXc0ZMa3o5OVNZUkVRUTF0UkI3RDNrSFhlNFo4S2U2eWx6UVB0RjR5cnh2NEZHTVFmRVlqZ200RUVBSmJHREx5aGtiSnBZcEJJT0lieTFDeUppV2xUUU9CJTJCMWRKWGw5VlZubnlETHQzUjFJcVNiRm83Wm1XaEs0QjJ0cjJMaTFiRHhhY1hhVkRHRE51YWdhUVBxdjJWc2JNNWJ3SnNKWVJxVjVuS21BZyUzRCUzRA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2D706b%2De000%2D3696%2Dd7ef537a329e"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQDdGkgM0zNvSKqsmHnPdZ8pAfVOkRax_0SMdCOlm96YeT8?e=7RNaaQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+      "locations": [
+        "report/20-chapter-two/22-entrevistas.md:170"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUJoK1pjVmNEWlIxNzZFQ2xzaVJHSXMwZU5OeEVKaGZvWkFXRUtjWnhySFFXTzZ0ZkhVNXVPN2laQ1A1eW5JeFIxUS9YMEFHT2xqM1JtQUI5TWdNUGMwd3B2MUtqTTA4SmFYeGFYNnRaUnpTWGsvOHVDQUFNOWlYRUFwOU4zTnpFd0FBQUJndGZQWWhXYkw1WGlHbUpxOVl1bk1xTmZJbG1lN3FHYjg9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1CaCtaY1ZjRFpSMTc2RUNsc2lSR0lzMGVOTnhFSmhmb1pBV0VLY1p4ckhRV082dGZIVTV1TzdpWkNQNXluSXhSdz09IiwieSI6IkFBQUFNRlEvWDBBR09sajNSbUFCOU1nTVBjMHdwdjFLak0wOEphWHhhWDZ0WlJ6U1hrLzh1Q0FBTTlpWEVBcDlOM056RXc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=E56066881B7E09932C59F725879BBFCCE042F394D268E1E1%2D9DCDE056CE320E5E620CC7CDBBCF3F2F13A7A0F1C99A5F1A76DA3C0AA8B3ADCD&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVQUzQyTm15c0gxQ29TWTc3bGx4YkhwN2pMMjlpdVVGelY5bXloZXA2R09mRSUyRiUyRkN2S3dldmlzY3gwS3FZSjVGWkFrM0Zud0FVTllycWpxNHBrUXA0OVNibmN4N1dKM1VJZ0FkVTJFTXdtNTBrNElDNzY2OEElMkY3WTNMYVZhTk55dGNhaExnRW1pNGN1bXFKQ2RjREJoSGxxd092WlBJWlhUTld1UENPR1ZGcWg3R1VrTjNQbE95TFluQnJsUXZjWXZYYnVqWVJsamRWcmRmd2xHR250MUhNT0d3JTJCTHFDVEUxcWZnbVdsQ0w0ZEc0aGhxdkVNY0xYUlVlYXdVanc4N2JXOEJnM2FZQ0olMkJ5ZXNlQzBYQTYlMkY5SUlzd3pINnJGeUYzdm1mblpvQSUyQnBVcVZ0TjQxNnpqJTJGWEJuUlk4U2dzeUtwVSUyRjJYU1VYdGtub2QxNXVRSjh3WFlLdkF3JTNE&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2Df079%2De000%2D76e3%2Df8e9cce25507"
+    },
+    {
+      "url": "https://trello.com/b/2CSflHnr",
+      "locations": [
+        "report/30-chapter-three/33-product-backlog.md:67"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://trello.com/b/2CSflHnr"
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/tree/01adf182c409005f550bc88eafdd055625116dc5",
+      "locations": [
+        "report/30-chapter-three/33-product-backlog.md:79",
+        "report/80-annexes/81-annexes.md:12"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/tree/01adf182c409005f550bc88eafdd055625116dc5",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/commits/01adf182c409005f550bc88eafdd055625116dc5",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/tree/53badd467edd274128be7d89b087023b05e2eccd",
+      "locations": [
+        "report/30-chapter-three/33-product-backlog.md:79",
+        "report/80-annexes/81-annexes.md:13"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/tree/53badd467edd274128be7d89b087023b05e2eccd",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commits/53badd467edd274128be7d89b087023b05e2eccd",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/tree/13db8d940ea800ee84b1956cb3ac7c2c101d8227",
+      "locations": [
+        "report/30-chapter-three/33-product-backlog.md:79",
+        "report/80-annexes/81-annexes.md:14"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/tree/13db8d940ea800ee84b1956cb3ac7c2c101d8227",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commits/13db8d940ea800ee84b1956cb3ac7c2c101d8227",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs",
+      "locations": [
+        "report/30-chapter-three/33-product-backlog.md:79",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:805",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:987"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQCPQT4LsLiRR4JCkfWa232UAVSPK-NeCDNGllI7seUJNVs?e=dTaqom&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+      "locations": [
+        "report/40-chapter-four/45-web-applications-prototyping.md:5"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUxCM2hlcW54NnNUdkpvQVJpYk1MS2hWMk5RaTIzak1Ka0VXMTl6VlJHZDdDN2NLSmZOamlFclBMLzI3QXF6dWY4R24rem00UEYzOHNqZjM5VFo4UG5XL2hQR00wWmlhWVNnbWdlbW9QZ2M4Q1VUcjlyNkZUSzdhRW9JOFRxWDI2d0FBQUJqcGFhTHFMMVg0bHVuV056MDg4TTVDRmI1RlM1cmYvdms9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1MQjNoZXFueDZzVHZKb0FSaWJNTEtoVjJOUWkyM2pNSmtFVzE5elZSR2Q3QzdjS0pmTmppRXJQTC8yN0FxenVmdz09IiwieSI6IkFBQUFNTUduK3ptNFBGMzhzamYzOVRaOFBuVy9oUEdNMFppYVlTZ21nZW1vUGdjOENVVHI5cjZGVEs3YUVvSThUcVgyNnc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=6A5C259710C9BAECDA95D1C692B521B02A99B26D95E788F1%2DB71D7A467C8EE86F8E524C531AFF7C2E51141B247E15FF587B55F8EDC9ED4FCB&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVGJTJCdGVxcDBkOXBQcVhXTGNaUzhtNnp3dThlZkpDdHFnUEZNcHMySGlaTlUlMkY4NEE3WDZtOXdXV0lDOHVuc2o0dHFzeEFSY2Z3V3ZRNmdnUW9wcWNJM1lHJTJGR3ZUMzB2ZURlQVY3ZFA1c2ZvJTJCTXE4MllvVUEwbW5EQ3MlMkZqaTF1VlE1T2l6MmZYN3NwYUJ0b3Nhd3NKV1JOb1lvSmE2JTJCYjJRSnRGU2Zyd3IzJTJCd3dDZk4xZUFNSTdUaUE5MlNScDZQTHpCbDBZcUk1eHM4SkZPV1NJMzNEZ1B1UnZQdVYyRmxCZjUzUTh1QVA5Qm9RbkxackFpcSUyRlJac2M1bWI0WVRuejBKck9hYzN6dDREcURVa1ZvUFlrSHFESFhpeFQ4VCUyRnNtTG9kZ0xieTV5SENWSiUyQmZaUzhaWTdIVHlNZThnZEdLQmxtdWklMkZIYmFqME9hblVMazc5WW83b0ZQOXlzMVklM0Q&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d30653a2%2D2085%2De000%2D76e3%2Dfc63fa0c581e"
+    },
+    {
+      "url": "https://trello.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:17"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://trello.com/"
+    },
+    {
+      "url": "https://docs.github.com/en/issues",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:18"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://docs.github.com/en/issues"
+    },
+    {
+      "url": "https://uxpressia.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:36",
+        "report/70-literature/71-bibliography.md:63"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://uxpressia.com/"
+    },
+    {
+      "url": "https://miro.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:37",
+        "report/50-chapter-five/51-software-configuration-management.md:55"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://miro.com/"
+    },
+    {
+      "url": "https://cucumber.io/docs/gherkin/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:38"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://cucumber.io/docs/gherkin/"
+    },
+    {
+      "url": "https://www.figma.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:54"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.figma.com/"
+    },
+    {
+      "url": "https://www.lucidchart.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:56",
+        "report/50-chapter-five/51-software-configuration-management.md:99"
+      ],
+      "status": "http_error",
+      "http": 403,
+      "final_url": "https://www.lucidchart.com/"
+    },
+    {
+      "url": "https://material.angular.io/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:57"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://material.angular.dev/"
+    },
+    {
+      "url": "https://m3.material.io/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:58",
+        "report/70-literature/71-bibliography.md:29"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://m3.material.io/"
+    },
+    {
+      "url": "https://angular.dev/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:77"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://angular.dev/"
+    },
+    {
+      "url": "https://www.typescriptlang.org/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:78"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.typescriptlang.org/"
+    },
+    {
+      "url": "https://www.java.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:79"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.java.com/en/"
+    },
+    {
+      "url": "https://spring.io/projects/spring-boot",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:80"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://spring.io/projects/spring-boot/"
+    },
+    {
+      "url": "https://spring.io/projects/spring-data-jpa",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:81"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://spring.io/projects/spring-data-jpa/"
+    },
+    {
+      "url": "https://code.visualstudio.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:82"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://code.visualstudio.com/"
+    },
+    {
+      "url": "https://www.jetbrains.com/idea/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:83"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.jetbrains.com/idea/"
+    },
+    {
+      "url": "https://nodejs.org/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:84"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://nodejs.org/en"
+    },
+    {
+      "url": "https://www.npmjs.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:85"
+      ],
+      "status": "http_error",
+      "http": 403,
+      "final_url": "https://www.npmjs.com/"
+    },
+    {
+      "url": "https://structurizr.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:98"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://structurizr.com/"
+    },
+    {
+      "url": "https://www.mysql.com/products/workbench/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:100"
+      ],
+      "status": "http_error",
+      "http": 403,
+      "final_url": "https://www.mysql.com/products/workbench/"
+    },
+    {
+      "url": "https://www.markdownguide.org/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:119"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.markdownguide.org/"
+    },
+    {
+      "url": "https://swagger.io/specification/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:120"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://swagger.io/specification/"
+    },
+    {
+      "url": "https://swagger.io/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:121"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://swagger.io/"
+    },
+    {
+      "url": "https://git-scm.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:133"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://git-scm.com/"
+    },
+    {
+      "url": "https://github.com/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:134"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://github.com/"
+    },
+    {
+      "url": "https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:163",
+        "report/50-chapter-five/51-software-configuration-management.md:428",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:486",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:922",
+        "report/50-chapter-five/53-validation-interviews.md:384"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/87b3ec15-9caa-4c99-a88b-d61961d2e89c",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:165"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/user-attachments/assets/87b3ec15-9caa-4c99-a88b-d61961d2e89c"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/58229ef4-7fb6-4070-b245-ce89d18eedf0",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:169"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/user-attachments/assets/58229ef4-7fb6-4070-b245-ce89d18eedf0"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/d1c5bd44-d8aa-45b5-9120-ea35d56b9945",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:173"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/user-attachments/assets/d1c5bd44-d8aa-45b5-9120-ea35d56b9945"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/db69ab32-a093-4110-88ee-683fa27a2888",
+      "locations": [
+        "report/50-chapter-five/51-software-configuration-management.md:175"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/user-attachments/assets/db69ab32-a093-4110-88ee-683fa27a2888"
+    },
+    {
+      "url": "https://trello.com/b/uWEShiCR/sprint-codebrokers",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:66"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://trello.com/b/uWEShiCR/sprint-codebrokers"
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:270"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop"
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:272"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop"
+    },
+    {
+      "url": "https://trello.com/invite/b/6ac828aceaa0c53fc0e4235d/ATTI73a3e020cdfa31f843e5d02719051bfd102F8A9B/sprint-2",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:345"
+      ],
+      "status": "manual_review",
+      "http": 200,
+      "final_url": "https://trello.com/invite/accept-board"
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:379",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:505",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:700"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://vitalink-frontend.vercel.app/",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:462",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:509",
+        "report/50-chapter-five/53-validation-interviews.md:387"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://vitalink-frontend.vercel.app/"
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:675"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pulls/3",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:675"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pulls/6",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:675"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/contents/README.md?ref=main",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:675"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/contents/README.md?ref=main",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:699",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:807",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:966",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:987"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:788",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:962"
+      ],
+      "status": "authentication_required",
+      "http": 401,
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/"
+    },
+    {
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:804",
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:987"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html"
+    },
+    {
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:822"
+      ],
+      "status": "authentication_required",
+      "http": 401,
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com"
+    },
+    {
+      "url": "https://vitalink-frontend-963x.onrender.com/",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:939"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://vitalink-frontend-963x.onrender.com/"
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:981"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commits/7d77b42",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:981"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commits/a99d9a4",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:981"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8",
+      "github_api": {
+        "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pulls/8",
+        "http": 200
+      }
+    },
+    {
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:983"
+      ],
+      "status": "authentication_required",
+      "http": 401,
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1"
+    },
+    {
+      "url": "https://1drv.ms/v/c/9e13d0eade016b07/IQAqH7X7AYghQ47YV-ZZ7aDXAZGFm_isOtLDK3q0cBdUYrs?e=QaZCrS",
+      "locations": [
+        "report/50-chapter-five/53-validation-interviews.md:202"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://onedrive.live.com/?qt=allmyphotos&photosData=%2fshare%2f9E13D0EADE016B07!sfbb51f2a880143218ed857e659eda0d7%3fithint%3dvideo%26e%3dQaZCrS%26migratedtospo%3dtrue&cid=9E13D0EADE016B07&id=9E13D0EADE016B07!sfbb51f2a880143218ed857e659eda0d7&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQAJFavVDORkSraHA3bw9rVTAXQ_TWlbOHQPbGsZiEqWq5s?e=EpfTOw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+      "locations": [
+        "report/50-chapter-five/53-validation-interviews.md:331"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQU1CakZVTEtKQ25IT3pHREdmRFltZWxJM2N2dHFCZUcwZDVDY0ZERE1IbSt5Uy9NNEd4OWNYbFZ3dkc0MkVJVGhuZU1KZjhIZFVxR0Fpa0NmOWFVcTdHdVA2L3VwNnVHWTBSdXlYT1k0VnlOTHc1YnVyUHNEenVWUHRnOElyWm94Z0FBQUJnR1lmYXY1NW5sMkZUQUo2TGJsNVhlVnpTS0srTlIvVVk9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1NQmpGVUxLSkNuSE96R0RHZkRZbWVsSTNjdnRxQmVHMGQ1Q2NGRERNSG0reVMvTTRHeDljWGxWd3ZHNDJFSVRoZz09IiwieSI6IkFBQUFNSGVNSmY4SGRVcUdBaWtDZjlhVXE3R3VQNi91cDZ1R1kwUnV5WE9ZNFZ5Tkx3NWJ1clBzRHp1VlB0ZzhJclpveGc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=B73CCEC46DBA97C22F19FDB1C370AC3BFF0B80C39AA7EF28%2D4A82E0A5EDA3833ED7B74BAC61310D3468E7824EAB235F4544D60A9937BDB569&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVKYlZvaWFIY1FoRnJ1M1F1aVhQblhPJTJCSDJrOU5FOWMlMkJoWk96djFRNjJNUno0d1BnY0ZuTU4yYUtpYXZLck95JTJGNWYzVkRmQXZRSzlVQ054MnlWbXVTS0ltNDdMc2Q0S0F3WmRMRVElMkZTbmRYOXEwTGZKdTlqR0tFd2xnS1dKNXdSaHRDVnFlRVR0RktvYlpDR3lWMmllSnBzJTJCZzBBWmxUNUdmcVpvWmFvJTJGb05DVnpPcmtFTDBSOXB0enc0YUZDJTJCMTFWWE5NaDFlN29mbFAwbnJkdEdueU52dHd0UzlXOTlzZ3Z1NUdLbDZvTFEyT0kwMUZweFZZMzElMkJOdkRzQTZNc0pNOW95d3dMWFdrWHB6VFhmJTJCbyUyRnR5TDZ4MG1yRThJeTc2bEFKSnFFU3ZxY0RqWEd1RWg0VXlORmJUTFp6RVRDTHl5T1d2YmxtVTBURzU2NTIxM1dFSmxwUXoxSXRzJTNE&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d70653a2%2De08d%2De000%2D76e3%2Df06944ab33bf"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQA1z0yuuBWNT68OJPFQLltoAefx8zCo_Q9I8aBkc9vQ1t8?e=KXAjCA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+      "locations": [
+        "report/50-chapter-five/54-video-about-the-product.md:7"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQVBScGhlenpUSlRZa1VUZm5VWThVKzc1VmFmWlVwRm9TdnlRaG9oYktLbXNNc2xlRmZxa2Y2bVNqTjVMOVMxdW5VaFMwVHU1c2RLMzJWWE5yNFhQd1M0aWcyU2EwVm1GWDc5TmJTWXhMdTVXMDlWN09TNHd2aFAvcmV1MGxMVFpyQUFBQUJoVGlRRGR2Y0tySEQrVVJ2WlJZQi9TQ0doNHl4SXB2YUE9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1QUnBoZXp6VEpUWWtVVGZuVVk4VSs3NVZhZlpVcEZvU3Z5UWhvaGJLS21zTXNsZUZmcWtmNm1Tak41TDlTMXVuUT09IiwieSI6IkFBQUFNRWhTMFR1NXNkSzMyVlhOcjRYUHdTNGlnMlNhMFZtRlg3OU5iU1l4THU1VzA5VjdPUzR3dmhQL3JldTBsTFRackE9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=FBCE77BDF09D46087D7BAC4E383EB980E9EEA112C304864F%2D880230604765C69A121DA7E7F41BA52C60917B7072E4DC2F32057201DB23D280&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVIaFJEQTI5elBoTWpCS3M1Q2szZVltbVhKcVdHbmElMkZOb2FvbiUyRmZLcGVxS3l1S1M3JTJCa0VvT2ZWVnJqM3VWM0cyZ3Y2QzBnQW13S1BkNjJJZmc0S1VTbmc1amppNmRIUlVEWXU0NmZUSm96JTJCR1dVWnhhclRlSWpmRmhVajc4WTlFMkdPU0RNek9odE9nSHhtSUp2UVh4JTJCemtXZzVXJTJCWm5PUUthYnRudyUyRjFKVXFWOTBVajAlMkJmeHg3SndnOGZ5c1hOTVExcjNXenF3STB3Qm8ySkdxbSUyRjJRMSUyRmsxY2tQVXpUelVPcGdQM1olMkY1YVJDNFlmSzlMYmNTeGhSd2x3cFMzS1ZBZlRQY2toMVI3ZVU1Y01iOEhJcVUzb3NtTW5LZVhOZmx3MEklMkZsZVgzRjFSYkRwJTJGcG1XazgxVzNPZ1pGd3RQdVF3S3oxc3BzTTR6eGV2MTdvWlg0YXdTMTR5cnVaUw&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=d70653a2%2Dc0b3%2De000%2D76e3%2Df715918cccb9"
+    },
+    {
+      "url": "https://youtu.be/5JlglHJSMBs",
+      "locations": [
+        "report/60-conclusions/62-video-about-the-team.md:5"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.youtube.com/watch?v=5JlglHJSMBs&feature=youtu.be"
+    },
+    {
+      "url": "https://angular.dev/style-guide",
+      "locations": [
+        "report/70-literature/71-bibliography.md:5"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://angular.dev/style-guide"
+    },
+    {
+      "url": "https://angular.dev/guide/routing",
+      "locations": [
+        "report/70-literature/71-bibliography.md:7"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://angular.dev/guide/routing"
+    },
+    {
+      "url": "https://c4model.com/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:9"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://c4model.com/"
+    },
+    {
+      "url": "https://www.carepredict.com/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:11"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.carepredict.com/"
+    },
+    {
+      "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:13"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.conventionalcommits.org/en/v1.0.0/"
+    },
+    {
+      "url": "https://cucumber.io/docs/gherkin/reference/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:15"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://cucumber.io/docs/gherkin/reference/"
+    },
+    {
+      "url": "https://docs.docker.com/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:17"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://docs.docker.com/"
+    },
+    {
+      "url": "https://www.doctoralia.pe/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:19"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.doctoralia.pe/"
+    },
+    {
+      "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:21"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://nvie.com/posts/a-successful-git-branching-model/"
+    },
+    {
+      "url": "https://google.github.io/styleguide/javaguide.html",
+      "locations": [
+        "report/70-literature/71-bibliography.md:25"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://google.github.io/styleguide/javaguide.html"
+    },
+    {
+      "url": "https://google.github.io/styleguide/tsguide.html",
+      "locations": [
+        "report/70-literature/71-bibliography.md:27"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://google.github.io/styleguide/tsguide.html"
+    },
+    {
+      "url": "https://www.iduam.com/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:33"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.iduam.com/"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:35"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    {
+      "url": "https://www.omg.org/spec/UML/2.5.1/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:37"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.omg.org/spec/UML/2.5.1/"
+    },
+    {
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "locations": [
+        "report/70-literature/71-bibliography.md:39"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://spec.openapis.org/oas/latest.html"
+    },
+    {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+      "locations": [
+        "report/70-literature/71-bibliography.md:41"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health"
+    },
+    {
+      "url": "https://docs.pingcap.com/tidbcloud/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:43"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://docs.pingcap.com/tidbcloud/"
+    },
+    {
+      "url": "https://semver.org/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:45"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://semver.org/"
+    },
+    {
+      "url": "https://render.com/docs",
+      "locations": [
+        "report/70-literature/71-bibliography.md:47"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://render.com/docs"
+    },
+    {
+      "url": "https://resend.com/docs/api-reference/emails/send-email",
+      "locations": [
+        "report/70-literature/71-bibliography.md:49"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://resend.com/docs/api-reference/emails/send-email"
+    },
+    {
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "locations": [
+        "report/70-literature/71-bibliography.md:51"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://scrumguides.org/scrum-guide.html"
+    },
+    {
+      "url": "https://swagger.io/tools/swagger-ui/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:53"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://swagger.io/open-source/swagger-ui/"
+    },
+    {
+      "url": "https://docs.spring.io/spring-boot/index.html",
+      "locations": [
+        "report/70-literature/71-bibliography.md:55"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://docs.spring.io/spring-boot/index.html"
+    },
+    {
+      "url": "https://docs.spring.io/spring-data/jpa/reference/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:57"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://docs.spring.io/spring-data/jpa/reference/"
+    },
+    {
+      "url": "https://docs.spring.io/spring-security/reference/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:59"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://docs.spring.io/spring-security/reference/"
+    },
+    {
+      "url": "https://springdoc.org/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:61"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://springdoc.org/"
+    },
+    {
+      "url": "https://www.w3.org/TR/2018/REC-WCAG21-20180605/",
+      "locations": [
+        "report/70-literature/71-bibliography.md:65"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://www.w3.org/TR/2018/REC-WCAG21-20180605/"
+    },
+    {
+      "url": "https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8",
+      "locations": [
+        "report/50-chapter-five/53-validation-interviews.md:244",
+        "report/50-chapter-five/53-validation-interviews.md:286"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8"
+    }
+  ],
+  "removed_remote_images": [
+    {
+      "url": "https://github.com/user-attachments/assets/d8598c6e-ed64-4820-969b-50886e083cee",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:282"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/user-attachments/assets/d8598c6e-ed64-4820-969b-50886e083cee"
+    },
+    {
+      "url": "https://github.com/user-attachments/assets/808a3a26-b034-455b-86cf-4a86e6345715",
+      "locations": [
+        "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md:283"
+      ],
+      "status": "http_error",
+      "http": 504,
+      "final_url": "https://github.com/user-attachments/assets/808a3a26-b034-455b-86cf-4a86e6345715"
+    }
+  ],
+  "pdf_source": {
+    "pages": 163,
+    "uri_annotations": 0,
+    "note": "PDF text was inspected separately; wrapped printed URLs are not machine-extracted as complete targets. HTTP inventory covers current Markdown sources; historical-only references are outside this inventory."
+  }
+}

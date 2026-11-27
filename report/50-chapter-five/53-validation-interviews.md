@@ -241,7 +241,7 @@ Antes de adoptar la plataforma, indicó que le gustaría conocer qué tan sencil
 
 **Video de la entrevista:**
 
-[Ver entrevista 2](https://1drv.ms/v/c/9e13d0eade016b07/IQAqH7X7AYghQ47YV-ZZ7aDXAZGFm_isOtLDK3q0cBdUYrs?e=QaZCrS)
+[Ver entrevista 2](https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8)
 
 **Resumen de la entrevista**
 
@@ -283,7 +283,7 @@ Antes de adoptar VitaLink indicó que necesitaría conocer con mayor detalle có
 
 **Video de la entrevista:**
 
-[Ver entrevista 3](https://1drv.ms/v/c/9e13d0eade016b07/IQAqH7X7AYghQ47YV-ZZ7aDXAZGFm_isOtLDK3q0cBdUYrs?e=QaZCrS)
+[Ver entrevista 3](https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8)
 
 **Resumen de la entrevista**
 
@@ -381,10 +381,10 @@ Los problemas identificados se obtuvieron a partir de las dificultades, dudas y 
 | **Producto evaluado** | VitaLink |
 
 **Landing Page de referencia en AV2:**
-https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/
+<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 **Frontend Web Application de referencia en AV2:**
-https://vitalink-frontend.vercel.app/
+<https://vitalink-frontend.vercel.app/>
 
 ---
 

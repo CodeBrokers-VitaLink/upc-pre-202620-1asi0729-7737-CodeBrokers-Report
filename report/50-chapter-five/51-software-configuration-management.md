@@ -74,15 +74,15 @@ Para la gestión de dependencias de la Frontend Web Application se utilizarán N
 
 Enlaces:
 
-- https://angular.dev/
-- https://www.typescriptlang.org/
-- https://www.java.com/
-- https://spring.io/projects/spring-boot
-- https://spring.io/projects/spring-data-jpa
-- https://code.visualstudio.com/
-- https://www.jetbrains.com/idea/
-- https://nodejs.org/
-- https://www.npmjs.com/
+- <https://angular.dev/>
+- <https://www.typescriptlang.org/>
+- <https://www.java.com/>
+- <https://spring.io/projects/spring-boot>
+- <https://spring.io/projects/spring-data-jpa>
+- <https://code.visualstudio.com/>
+- <https://www.jetbrains.com/idea/>
+- <https://nodejs.org/>
+- <https://www.npmjs.com/>
 
 
 #### Software Architecture and Database Design
@@ -95,9 +95,9 @@ Para el diseño y modelado de la base de datos se utilizará MySQL Workbench, pe
 
 Enlaces:
 
-- https://structurizr.com/
-- https://www.lucidchart.com/
-- https://www.mysql.com/products/workbench/
+- <https://structurizr.com/>
+- <https://www.lucidchart.com/>
+- <https://www.mysql.com/products/workbench/>
 
 
 #### Software Documentation
@@ -109,16 +109,16 @@ Para la documentación de los RESTful Web Services se utilizará OpenAPI Specifi
 Repositorios actuales del proyecto:
 
 - Project Report Repository:
-  https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report
+  <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report>
 
 - Landing Page Repository:
-  https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page
+  <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page>
 
 Enlaces:
 
-- https://www.markdownguide.org/
-- https://swagger.io/specification/
-- https://swagger.io/
+- <https://www.markdownguide.org/>
+- <https://swagger.io/specification/>
+- <https://swagger.io/>
 
 #### Software Version Control
 
@@ -160,11 +160,11 @@ Los principales tipos de commits utilizados fueron:
 - **feat:** Utilizado para la incorporación de nuevas funcionalidades o componentes dentro del proyecto.
 
 
-Enlace de la Landing Page desplegada mediante GitHub Pages: [https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/]
+Enlace de la Landing Page desplegada mediante GitHub Pages: <https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/87b3ec15-9caa-4c99-a88b-d61961d2e89c" />
 
-Repositorio GitHub de la Landing Page: [https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page]
+Repositorio GitHub de la Landing Page: <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page>
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/58229ef4-7fb6-4070-b245-ce89d18eedf0" />
 
@@ -425,7 +425,7 @@ La Landing Page fue desplegada mediante GitHub Pages utilizando la rama configur
 
 Enlace de despliegue:
 
-https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/
+<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 Para la gestión del código desplegado se mantiene una separación entre desarrollo y publicación, permitiendo realizar modificaciones mediante ramas independientes antes de integrarlas a la versión estable.
 
