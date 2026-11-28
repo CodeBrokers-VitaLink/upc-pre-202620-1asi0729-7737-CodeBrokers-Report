@@ -667,11 +667,11 @@ El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según
 
 | Story Id | Historia comprometida | SP | Estado comunicado | Equipo de verificación |
 |---|---|---:|---|---|
-| TS-02 | Listado de alertas | 3 | Terminada | Equipo CodeBrokers |
-| TS-04 | Transición de estado de una alerta | 3 | Terminada | Equipo CodeBrokers |
-| TS-05 | Observaciones sobre una alerta | 2 | Terminada | Equipo CodeBrokers |
-| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada | Equipo CodeBrokers |
-| **Total** | **4 de 4 historias comprometidas** | **13** | **Terminadas, según confirmación del coordinador.** | **Equipo CodeBrokers** |
+| TS-02 | Listado de alertas | 3 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| TS-04 | Transición de estado de una alerta | 3 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| TS-05 | Observaciones sobre una alerta | 2 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| **Total** | **4 de 4 historias comprometidas** | **13** | **Terminadas, según confirmación del coordinador.** | **Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas** |
 
 **Integrantes del equipo de verificación:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli. Yazid coordina el seguimiento y comunica el cierre; la responsabilidad de revisión se comparte con el equipo de backend y frontend, conforme a la aclaración del coordinador.
 
