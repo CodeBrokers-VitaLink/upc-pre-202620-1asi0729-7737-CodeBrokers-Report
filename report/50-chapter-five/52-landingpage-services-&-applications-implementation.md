@@ -804,7 +804,126 @@ Las ramas `improvement/*` se integraron a `develop` y luego a `main` con *merges
 #### 5.2.3.5. Execution Evidence for Sprint Review
 Durante el Sprint 3, el equipo avanzó en la integración de la Frontend Web Application de VitaLink con los servicios RESTful desarrollados mediante Java y Spring Boot.
 
-La solución contempla funcionalidades de autenticación, registro de usuarios, consulta de pacientes, visualización de mediciones y gestión de alertas. Para evidenciar su ejecución, se realizarán pruebas de los principales flujos correspondientes a los roles de familiar y profesional de salud, verificando la comunicación entre el Frontend y Backend desplegados.
+La solución contempla funcionalidades de autenticación, registro de usuarios, consulta de pacientes, visualización de mediciones y gestión de alertas. Las evidencias siguientes complementan el registro histórico del Sprint 3 con una comprobación del despliegue aportada por Yazid Said Conde el 28/11/2026. La recarga fue realizada y confirmada por el usuario; la revisión documental relaciona las capturas de la interfaz y las respuestas de la API.
+
+##### 5.2.3.5.1. Paneles por rol y consumo del backend
+
+**Entorno de referencia:** frontend publicado en Render y backend RESTful de VitaLink. Las capturas muestran un panel de cuidado profesional y un panel de cuidado familiar asociados al mismo paciente de prueba. No documentan el formulario de inicio de sesión ni una prueba de denegación de acceso entre roles.
+
+| Caso | Comprobación | Resultado documentado | Evidencias |
+|---|---|---|---|
+| FE-01 | Identificar las vistas profesional y familiar. | Ambos paneles muestran a Maruja Sanchez con el mismo identificador de paciente. | E-01 y E-02. |
+| FE-02 | Consultar mediciones desde el backend desplegado. | Network muestra GET /api/v1/records y HTTP 200; el JSON contiene una glucosa de 64 mg/dL, coincidente con el panel profesional. El origen registrado es simulation. | E-01, E-03 y E-04. |
+| FE-03 | Relacionar una observación médica entre API y panel familiar. | Coinciden el paciente, la profesional Valeria Mendoza Castro y el texto «Tomar agua». | E-05, E-06 y E-07. |
+| FE-04 | Volver a consultar la observación después de recargar. | Según confirmación de Yazid, E-06 y E-07 se tomaron tras recargar. Se conserva el mismo ID de observación, texto y fecha de atención de E-05. | E-05 a E-07. |
+
+**Datos usados para relacionar las capturas**
+
+- Paciente: `P-7ef3e990-dae2-40cd-be31-ce5c380e73b7`.
+- Observación: `a2941995-c424-4b69-915f-d508dfe0bc18`.
+- Texto: «Tomar agua»; profesional: Valeria Mendoza Castro.
+- Atención: `2026-11-28T21:37:27.879742Z`, correspondiente a las 4:37 p. m. de Lima que muestra la interfaz.
+
+La medición de glucosa tiene origen `simulation` y una nota de simulación inicial ingresada por el familiar; no se presenta como dato capturado por un dispositivo médico real.
+
+##### 5.2.3.5.2. Secuencia para reproducir la consulta y persistencia
+
+1. Acceder con cuentas de prueba de profesional y familiar vinculadas al mismo paciente y abrir sus respectivos paneles.
+2. Abrir Network, recargar y seleccionar `records`. Comprobar en Headers el método GET, la URL del backend y HTTP 200. Relacionar el JSON de Response con el ID del paciente y sus mediciones visibles.
+3. Registrar una observación desde la cuenta profesional y consultar `observations` desde el panel familiar. Identificar su ID, autor, texto y fecha de atención.
+4. Recargar el panel familiar, seleccionar la nueva respuesta de `observations` y comparar los mismos campos. Comprobar también que el texto y la atención siguen visibles en la interfaz.
+
+**Resultado y alcance:** las capturas respaldan el consumo de la API y la visualización de una observación médica entre las vistas, con conservación tras recarga confirmada por el usuario. No incluyen el request de creación o actualización, una transición de estados de una alerta identificada ni el recorrido de autenticación. Esos escenarios se distinguen de la comprobación de observaciones aquí documentada.
+
+##### 5.2.3.5.3. Capturas de la comprobación
+
+```{=latex}
+\clearpage
+```
+
+**E-01. Panel profesional con paciente y mediciones.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-doctor-panel.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-02. Panel familiar antes de visualizar la observación médica.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-family-before-observation.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-03. Network: consulta GET de records al backend Render con respuesta HTTP 200.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-records-headers.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-04. Response de records: paciente y medición simulada coincidentes con el panel.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-records-response.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-05. Respuesta inicial de observations con texto y fecha de atención.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-observation-before-reload.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-06. Respuesta de observations desde el panel familiar después de recargar, según confirmación del usuario.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-observation-after-reload.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-07. Panel familiar después de recargar: observación y atención visibles.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-family-observation-after-reload.png}
+\end{center}
+```
+
+##### Evidencias históricas complementarias
+
+Las imágenes siguientes se conservan como registro previo del backend y no sustituyen la secuencia documentada en FE-01 a FE-04.
 
 \par
 \vspace{0.3cm}
