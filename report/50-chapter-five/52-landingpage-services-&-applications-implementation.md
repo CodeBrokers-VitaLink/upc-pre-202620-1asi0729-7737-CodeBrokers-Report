@@ -640,9 +640,9 @@ La imagen representa a los cinco integrantes del grupo; no es una captura de la 
 
 1. Trabajar TS-02, TS-04, TS-05 y TS-11 como alcance comprometido del Sprint 3, con un total de 13 SP.
 2. Orientar el trabajo al listado de alertas, la transición de estados, el registro de observaciones y el control de acceso a los datos de salud.
-3. Centralizar la coordinación de la reunión y el registro de acuerdos en Yazid Said Conde.
+3. Centralizar la coordinación de la reunión, el registro de acuerdos y la verificación del cumplimiento de las historias en Yazid Said Conde.
 
-El coordinador confirmó posteriormente que se terminaron las cuatro historias comprometidas. Este resultado se registra en 5.2.3.3 como cierre comunicado por el equipo. No se infiere una ejecución independiente de todos los escenarios de aceptación a partir de esa declaración.
+Yazid Said Conde, responsable de verificar el cumplimiento, confirmó que se terminaron las cuatro historias comprometidas. El cierre comunicado por el equipo y su trazabilidad técnica se registran en 5.2.3.3. La confirmación del responsable se distingue de los resultados de pruebas reproducibles adjuntos al informe.
 
 Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso por rol y vínculo con el paciente: HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno. Estos criterios permiten contrastar el resultado comunicado con la evidencia técnica y de pruebas.
 
@@ -659,19 +659,30 @@ El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según
 
 **Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
 
-**Coordinación de la reunión y acuerdos:** Yazid Said Conde (BL4Z3K4D). Los cinco integrantes participaron en la reunión de planificación mediante Microsoft Teams, según la confirmación del coordinador registrada en 5.2.3.1.
+**Coordinación de la reunión, acuerdos y verificación del cumplimiento:** Yazid Said Conde (BL4Z3K4D). Los cinco integrantes participaron en la reunión de planificación mediante Microsoft Teams, según la confirmación del coordinador registrada en 5.2.3.1.
 
 #### 5.2.3.3. Sprint Backlog 3
 
 **Alcance y cierre comunicado:** el equipo comprometió TS-02, TS-04, TS-05 y TS-11 (13 SP). Yazid Said Conde confirmó que las cuatro historias fueron terminadas. La siguiente tabla registra ese resultado por historia, según la declaración del coordinador.
 
-| Story Id | Historia comprometida | SP | Resultado comunicado |
-|---|---|---:|---|
-| TS-02 | Listado de alertas | 3 | Terminada, según confirmación del coordinador. |
-| TS-04 | Transición de estado de una alerta | 3 | Terminada, según confirmación del coordinador. |
-| TS-05 | Observaciones sobre una alerta | 2 | Terminada, según confirmación del coordinador. |
-| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada, según confirmación del coordinador. |
-| **Total** | **4 de 4 historias comprometidas** | **13** | **13 de 13 SP completados, según el equipo.** |
+| Story Id | Historia comprometida | SP | Estado comunicado | Responsable de verificar el cumplimiento |
+|---|---|---:|---|---|
+| TS-02 | Listado de alertas | 3 | Terminada | Yazid Said Conde |
+| TS-04 | Transición de estado de una alerta | 3 | Terminada | Yazid Said Conde |
+| TS-05 | Observaciones sobre una alerta | 2 | Terminada | Yazid Said Conde |
+| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada | Yazid Said Conde |
+| **Total** | **4 de 4 historias comprometidas** | **13** | **Terminadas, según confirmación del responsable.** | **Yazid Said Conde** |
+
+**Trazabilidad documental del cierre**
+
+| Historia | Evidencia técnica escrita en 5.2.3.4 | Relación con el alcance |
+|---|---|---|
+| TS-02 | Backend PR #4, commit `ef9c516`; Frontend PR #6, commit `6be0699`. | Módulo Care y conexión del frontend con los servicios de consulta. |
+| TS-04 | Backend PR #4, commit `ef9c516`. | Gestión de alertas e intervenciones; contrato de cambio de estado descrito en 5.2.3.6. |
+| TS-05 | Backend PR #4, commit `ef9c516`. | Registro de observaciones e historial de intervenciones descritos en 5.2.3.6. |
+| TS-11 | Backend PR #3, commits `1505a3d` y `b0d0d7b`; PR #4 para el contexto Care. | Sesiones bearer, seguridad y acceso a registros de cuidado. |
+
+**Fuente del estado:** confirmación directa de Yazid Said Conde como responsable de verificar el cumplimiento de las cuatro historias. Los PR y commits aportan evidencia de implementación; sus descripciones no sustituyen los resultados de cada escenario de aceptación.
 
 **Desglose técnico para contraste:** la tabla de tareas que sigue conserva las referencias locales `S3-P01` a `S3-P08`; no son identificadores de Trello. No se proporcionaron las asignaciones individuales, las horas ni los estados de esas tareas. Por ello, se mantiene su carácter de propuesta de desglose y verificación, separado del cierre de historias confirmado por el equipo.
 
@@ -724,9 +735,9 @@ Además, se configuró el despliegue en Render y TiDB Cloud y se actualizaron lo
 - Frontend Web Application: https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend
 - Landing Page: https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page
 
-**Commits del Sprint 3:**
+**Commits utilizados como antecedentes técnicos del Sprint 3:**
 
-La tabla muestra los commits de implementación de los tres repositorios en el orden en que se hicieron. No incluye los commits de *merge*, que aparecen en la tabla de Pull Requests. Los commits de este Sprint no tienen cuerpo de mensaje; por eso esa columna aparece con un guion.
+La tabla muestra los commits de implementación de los tres repositorios en el orden en que se hicieron. No incluye los commits de *merge*, que aparecen en la tabla de Pull Requests. Los commits citados no tienen cuerpo de mensaje; por eso esa columna aparece con un guion. La reunión se registra el 12/11/2026 a las 8:00 p. m.; los cambios fechados antes de esa reunión se presentan como antecedentes técnicos disponibles y conservan sus fechas originales. No se atribuye su creación a acuerdos posteriores.
 
 ```{=latex}
 \begin{landscape}
@@ -769,7 +780,7 @@ La tabla muestra los commits de implementación de los tres repositorios en el o
 \end{landscape}
 ```
 
-**Pull Requests integrados en el Sprint 3:**
+**Pull Requests utilizados para la trazabilidad técnica del Sprint 3:**
 
 | Repository | Pull Request | Branch (origen → destino) | Autor (GitHub) | Merged on | Contenido |
 |---|---|---|---|---|---|
