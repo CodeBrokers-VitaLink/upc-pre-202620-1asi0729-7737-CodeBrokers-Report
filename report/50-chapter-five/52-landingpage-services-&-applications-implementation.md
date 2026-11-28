@@ -950,6 +950,18 @@ Durante el Sprint 3, VitaLink cuenta con tres productos digitales publicados de 
 
 Esta distribución permite separar la presentación pública del producto, la experiencia de los usuarios y el procesamiento de las operaciones del negocio.
 
+##### Identificación de URL y comprobación de acceso
+
+Las tres URL de publicación se identifican en los apartados de Landing Page, Frontend y Backend que siguen. La siguiente comprobación se realizó el 28/11/2026 mediante solicitudes HTTP GET anónimas. En el caso del backend se consultó Swagger UI como página de acceso a su documentación.
+
+| Producto | Acceso consultado | Resultado de la comprobación |
+|---|---|---|
+| Landing Page | [GitHub Pages](https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/) | HTTP 200. El servidor respondió a la solicitud. |
+| Frontend Web Application | [Aplicación en Render](https://vitalink-frontend-963x.onrender.com/) | HTTP 200. El servidor respondió a la solicitud. |
+| Backend RESTful API | [Swagger UI en Render](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) | Tiempo de espera agotado en dos intentos. Disponibilidad no confirmada en esta comprobación. |
+
+HTTP 200 confirma la respuesta de la URL consultada; no acredita los flujos autenticados ni el funcionamiento de los botones de la Landing Page. El tiempo de espera de Swagger se conserva como resultado de la comprobación, sin concluir que la URL sea incorrecta.
+
 ##### Landing Page
 
 La Landing Page se encuentra publicada mediante GitHub Pages y presenta la propuesta de valor de VitaLink para sus segmentos objetivo.
@@ -966,6 +978,84 @@ Contiene información dirigida a familiares y proveedores de salud, así como en
 \noindent
 \includegraphics[width=\linewidth, height=0.75\textheight, keepaspectratio]{assets/LandingFamilia.png}
 \par
+
+##### Matriz de revisión responsive de la Landing Page
+
+**Fuente y alcance:** cinco capturas proporcionadas por Yazid Said Conde e incorporadas al informe el 28/11/2026. Las resoluciones corresponden al viewport indicado en la barra de emulación, no al tamaño del archivo PNG. Las imágenes muestran la vista en español para médicos. La fecha de captura, el navegador y su versión no aparecen identificados en los archivos aportados.
+
+Se revisó visualmente la disposición del encabezado, los textos, los accesos y las imágenes presentes en cada captura. Los resultados describen el área visible; no acreditan el comportamiento de toda la página, la apertura del menú ni la navegación al pulsar los botones.
+
+| Caso | Resolución (px) | Resultado visual | Observación de accesos y contenido |
+|---|---|---|---|
+| R-01 | 360 × 800 | Conforme en el área visible. | Encabezado compacto con menú, idioma y selector de audiencia. Título y descripción distribuidos en varias líneas; los dos botones se apilan y se leen completos. |
+| R-02 | 390 × 844 | Conforme en el área visible. | Se mantiene la disposición móvil. Los botones «Unirme como proveedor» y «Solicitar información técnica» aparecen completos y separados. |
+| R-03 | 768 × 1024 | Evidencia parcial. | Se observan encabezado compacto, botones en una fila e imagen debajo del texto. El título principal no aparece en la captura; se necesita repetirla desde el inicio para distinguir desplazamiento de un posible problema de visualización. |
+| R-04 | 1366 × 768 | Conforme en el área visible. | Menú horizontal, contenido en dos columnas e imagen a la derecha. Ambos accesos principales se mantienen dentro del área visible. |
+| R-05 | 1920 × 1080 | Conforme en el área visible. | Contenido centrado, dos columnas y comienzo de la sección siguiente. Menú, selector de audiencia, idiomas y botones son visibles. |
+
+**Resultado de la revisión:** las capturas evidencian cambios de disposición entre móvil, tableta y escritorio. No se aprecian recortes laterales del contenido mostrado. La captura de tableta requiere una comprobación adicional del título; las capturas estáticas no permiten descartar desbordamiento horizontal en otras secciones ni confirmar el destino de los accesos. Queda pendiente probar los clics, el menú desplegable, el cambio de audiencia e idioma y el recorrido completo de la página.
+
+**Capturas por resolución**
+
+```{=latex}
+\clearpage
+```
+
+**R-01 · 360 × 800 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-360x800.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-02 · 390 × 844 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-390x844.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-03 · 768 × 1024 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-768x1024.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-04 · 1366 × 768 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-1366x768.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-05 · 1920 × 1080 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-1920x1080.png}
+\end{center}
+```
 
 ##### Frontend Web Application
 
