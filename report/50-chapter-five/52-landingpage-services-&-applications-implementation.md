@@ -962,6 +962,94 @@ En el Sprint 3 se documentaron por primera vez los RESTful Web Services de VitaL
 - Swagger UI: https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html
 - Especificación OpenAPI (JSON): https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs
 
+##### 5.2.3.6.1. Comprobación HTTP del despliegue público
+
+**Entorno:** backend publicado en Render. **Fecha:** 28/11/2026, 17:05 (hora de Lima). Se enviaron diez peticiones HTTP al despliegue público; no se ejecutaron contra localhost. Las consultas no incluyeron tokens ni credenciales y no crearon ni modificaron registros. La petición POST de inicio de sesión utilizó un cuerpo vacío para comprobar la validación de entrada.
+
+**Accesos comprobados:** [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) y [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs), ambos con HTTP 200. El contrato descargado declara OpenAPI 3.1.0, versión de API 1.0.0 y autenticación bearer de formato opaque. La respuesta HTML de Swagger confirma acceso a la página; no equivale a una prueba interactiva de todos sus controles.
+
+| Caso | Petición pública | HTTP real | Respuesta y vínculo con OpenAPI |
+|---|---|---:|---|
+| API-01 | GET /swagger-ui/index.html | 200 | Página HTML de Swagger UI accesible. |
+| API-02 | GET /v3/api-docs | 200 | Contrato OpenAPI 3.1.0; 24 rutas y 30 operaciones. |
+| API-03 | GET /api/v1/clinics | 200 | Lista JSON de tres clínicas; operationId: clinics. |
+| API-04 | GET /api/v1/doctors | 200 | Lista JSON de médicos; operationId: doctors. |
+| API-05 | GET /api/v1/users/me | 401 | Sin sesión: se exige iniciar sesión; operationId: me. |
+| API-06 | GET /api/v1/alerts | 401 | Sin sesión: acceso denegado; operationId: alerts. |
+| API-07 | GET /api/v1/records | 401 | Sin sesión: acceso denegado; operationId: records. |
+| API-08 | GET /api/v1/patients | 401 | Sin sesión: acceso denegado; operationId: patients. |
+| API-09 | POST /api/v1/auth/sign-in | 400 | Body vacío: validación de email y password; operationId: signIn. |
+| API-10 | GET /api/v1/medical-registry/AUDIT-NOT-A-LICENSE | 400 | Colegiatura de prueba inválida; operationId: find. |
+
+**Ejemplos de respuestas reales guardadas**
+
+Consulta de catálogo (`GET /api/v1/clinics`, HTTP 200):
+
+```json
+[
+  {
+    "id": "CL-01",
+    "name": "Clínica Central"
+  },
+  {
+    "id": "CL-02",
+    "name": "Clínica San José"
+  },
+  {
+    "id": "CL-03",
+    "name": "Clínica Vida"
+  }
+]
+```
+
+Acceso sin sesión (`GET /api/v1/users/me`, HTTP 401; el mismo cuerpo se obtuvo al consultar alerts, records y patients sin token):
+
+```json
+{
+  "status": 401,
+  "detail": "Debes iniciar sesión."
+}
+```
+
+Inicio de sesión con body `{}` (`POST /api/v1/auth/sign-in`, HTTP 400):
+
+```json
+{
+  "detail": "email: must not be blank; password: must not be blank",
+  "instance": "/api/v1/auth/sign-in",
+  "status": 400,
+  "title": "Bad Request"
+}
+```
+
+Colegiatura inválida (`GET /api/v1/medical-registry/AUDIT-NOT-A-LICENSE`, HTTP 400):
+
+```json
+{
+  "detail": "El número de colegiatura no es válido.",
+  "instance": "/api/v1/medical-registry/AUDIT-NOT-A-LICENSE",
+  "status": 400,
+  "title": "Bad Request"
+}
+```
+
+**Contraste con el contrato:** el OpenAPI descargado permite relacionar las peticiones con sus operationId y esquemas. Sin embargo, esas operaciones solo declaran respuestas exitosas; los errores 400 y 401 observados no están descritos en sus respuestas OpenAPI. Además, sign-up declara 200 en ese contrato, mientras la tabla histórica del informe indica 201; esa operación no se ejecutó en esta revisión. Estas diferencias se registran para actualizar las anotaciones del backend, sin sustituirlas por resultados esperados.
+
+##### 5.2.3.6.2. Colección reproducible y separación de entornos
+
+Se incorpora al repositorio la carpeta `docs/api` con estos archivos:
+
+- `vitalink-public.postman_collection.json`: diez peticiones, pruebas de código HTTP y ejemplos con los cuerpos reales de las respuestas públicas obtenidas.
+- `vitalink-public.postman_environment.json`: variable baseUrl del despliegue Render comprobado.
+- `vitalink-local.postman_environment.json`: variable baseUrl de localhost:8080, preparada para uso local y marcada como no ejecutada.
+- `public-results.json`: fecha de cada petición, método, URL, código obtenido, cuerpo, encabezados seleccionados, codificación y bytes originales en Base64.
+- `openapi-public.json`: copia del contrato obtenido del despliegue en esta comprobación.
+- `README.md`: instrucciones de importación y reproducción. El script `scripts/check_public_api.py` repite la captura HTTP y exporta la colección.
+
+Para reproducir, importar la colección y seleccionar explícitamente el entorno público o local. Los ejemplos guardados pertenecen exclusivamente al despliegue público. No se presentan resultados locales como pruebas del servicio publicado.
+
+**Cobertura pendiente:** los HTTP 401 comprueban protección sin sesión, no éxito autenticado por rol. La creación de cuentas, el registro familiar de Enrollment, los cambios de estado y las restricciones entre cuentas no se ejecutaron con esta colección. Las capturas autenticadas aportadas por el equipo para records y observations se documentan por separado en 5.2.3.5. El conjunto de estas evidencias no implica que se hayan ejecutado las 30 operaciones del contrato.
+
 **Repositorio de Web Services:** https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend
 
 **Commits relacionados con la documentación:**
@@ -1079,7 +1167,7 @@ Las tres URL de publicación se identifican en los apartados de Landing Page, Fr
 | Frontend Web Application | [Aplicación en Render](https://vitalink-frontend-963x.onrender.com/) | HTTP 200. El servidor respondió a la solicitud. |
 | Backend RESTful API | [Swagger UI en Render](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) | Tiempo de espera agotado en dos intentos. Disponibilidad no confirmada en esta comprobación. |
 
-HTTP 200 confirma la respuesta de la URL consultada; no acredita los flujos autenticados ni el funcionamiento de los botones de la Landing Page. El tiempo de espera de Swagger se conserva como resultado de la comprobación, sin concluir que la URL sea incorrecta.
+HTTP 200 confirma la respuesta de la URL consultada; no acredita los flujos autenticados ni el funcionamiento de los botones de la Landing Page. El tiempo de espera de Swagger se conserva como resultado de la comprobación, sin concluir que la URL sea incorrecta. En una comprobación posterior del mismo día, Swagger UI y OpenAPI respondieron HTTP 200; los resultados y la colección están registrados en 5.2.3.6.1 y 5.2.3.6.2.
 
 ##### Landing Page
 
