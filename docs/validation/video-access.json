@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-11-28T22:20:49.872827+00:00",
+  "scope": "Anonymous HTTP access; no playback, transcript or task timestamps verified",
+  "results": [
+    {
+      "url": "https://1drv.ms/v/c/9e13d0eade016b07/IQAqH7X7AYghQ47YV-ZZ7aDXAZGFm_isOtLDK3q0cBdUYrs?e=QaZCrS",
+      "locations": [
+        "V-SAM"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://onedrive.live.com/?qt=allmyphotos&photosData=%2fshare%2f9E13D0EADE016B07!sfbb51f2a880143218ed857e659eda0d7%3fithint%3dvideo%26e%3dQaZCrS%26migratedtospo%3dtrue&cid=9E13D0EADE016B07&id=9E13D0EADE016B07!sfbb51f2a880143218ed857e659eda0d7&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT"
+    },
+    {
+      "url": "https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8",
+      "locations": [
+        "V-WAL",
+        "V-JES"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8"
+    },
+    {
+      "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQAJFavVDORkSraHA3bw9rVTAXQ_TWlbOHQPbGsZiEqWq5s?e=EpfTOw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+      "locations": [
+        "V-FAT"
+      ],
+      "status": "authentication_required",
+      "http": 200,
+      "final_url": "https://login.microsoftonline.com:443/0e0cb060-09ad-49f5-a005-68b9b49aa1f6/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQU5nemZzTTY3N3JYTm8ybTJNWGpSYS9MWnpZdFk4WVQ5OVJpMXJDQmMxZGtONjhINHltVXZMK0g2YnlSOE9MaHBKSHlqQ2FVdkl6RWVaOUFHUWd5UlZyNDloNmUvWVBRaVcyZmVSc3R5VDlvUzZHcWZtODI5MDkzQ1lBRWRGeEFTZ0FBQUJqalNjNHAzQmpKdzJINXY4N1dkZzdHRmhoclM5NGJUeEk9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1OZ3pmc002NzdyWE5vMm0yTVhqUmEvTFp6WXRZOFlUOTlSaTFyQ0JjMWRrTjY4SDR5bVV2TCtINmJ5UjhPTGhwQT09IiwieSI6IkFBQUFNSkh5akNhVXZJekVlWjlBR1FneVJWcjQ5aDZlL1lQUWlXMmZlUnN0eVQ5b1M2R3FmbTgyOTA5M0NZQUVkRnhBU2c9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=B5A214539966853D1A9B5B39BDF16BB50F0D87692E763505%2D6857F883600D360C12CFA2979DCBE0740BD31A3FB89A83CB8087175D046B7464&redirect%5Furi=https%3A%2F%2Fupcedupe%2Dmy%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFBTXFRQUFBQUJSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVHSnVxZCUyQlpRWUJJbVltdWN2THBzdUUlMkZNQlFSZTJueU1FdWMwckVTczV0YnFYUSUyQlducVNKbENFRXR4SG9VanJXejlVdnREMDMlMkJoejFNaWdBRGpxeXJmVkpMVFJWNWNaWG1OMFphZ0tBYmRvNHJ4bmZhc0kzYlJYQWRoQlg3cWt0Qzl1ZFR6R3Q4N2c0Q3U1c0ZndGZWaW4lMkIlMkZjRnoxWjh4eGw5RHRpOXlnc2dwJTJGazZ5YzZRSlNJVWpsalk1dHJkQklXUEViODM5am10aVg0MDdhNXdSdkRKMFFjV1FOeWhaVmxBWDN2blEzUWF0RG1iZFNaOVlOOTFTS3pFYVlldFBXNE4yQ1VTZG1tJTJCQ2RlNk5RZWdiSEhWU05CdCUyQiUyRmROcTFLbHEwNWRSellJQiUyRk5CN1c3eiUyQlM3SCUyRmtJYlJ2dXhDV0dMZ0QwUUJZYk5vRkFRUjg2TyUyQkpwdU1DU3M0ZyUzRCUzRA&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=bf6653a2%2D90c6%2De000%2D76e3%2Dfaf1095f511a"
+    }
+  ]
+}

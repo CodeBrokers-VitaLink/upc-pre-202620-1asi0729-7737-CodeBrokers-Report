@@ -46,7 +46,7 @@ El equipo CodeBrokers está conformado por cinco integrantes, enfocados en el de
     \textbf{Integrante 2: Martinez Gaona, Pablo} \newline
     \textbf{Código de estudiante:} U202120011 \newline
     \textbf{Carrera:} Ingeniería de Software \newline
-    \textbf{Descripción:} Estudiante de Ingeniería de Software de 24 años, adaptable a distintas situaciones y con buen desempeño en el trabajo en equipo. Maneja los lenguajes C++, C y Python, y busca profundizar en ciencia de datos e inteligencia artificial. \newline
+    \textbf{Descripción:} Estudiante de Ingeniería de Software de 24 años, adaptable a distintas situaciones y con buen desempeño en el trabajo en equipo. Maneja los lenguajes C++, C y Python, y busca profundizar en ciencia de datos. \newline
     \textbf{Aporte al equipo:} Contribución al desarrollo del proyecto mediante conocimientos en programación, adaptabilidad y trabajo en equipo, participando en la implementación de soluciones tecnológicas y en el soporte algorítmico.
     &
     \raisebox{-\height}{\includegraphics[width=\linewidth]{assets/f2.jpeg}}

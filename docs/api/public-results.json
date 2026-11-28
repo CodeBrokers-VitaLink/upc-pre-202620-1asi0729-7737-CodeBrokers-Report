@@ -1,0 +1,320 @@
+{
+  "base_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com",
+  "environment": "Public deployment, not localhost",
+  "scope": "Anonymous requests; no authenticated success or mutation checks",
+  "results": [
+    {
+      "id": "API-01",
+      "name": "Swagger UI",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/swagger-ui/index.html",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+      "request_headers": {
+        "Accept": "text/html",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 200,
+      "checked_at": "2026-11-28T22:05:12.205172+00:00",
+      "http_status": 200,
+      "reason": "OK",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+      "body": "<!-- HTML for static distribution bundle build -->\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <title>Swagger UI</title>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"./swagger-ui.css\" />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"index.css\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"./favicon-32x32.png\" sizes=\"32x32\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"./favicon-16x16.png\" sizes=\"16x16\" />\n  </head>\n\n  <body>\n    <div id=\"swagger-ui\"></div>\n    <script src=\"./swagger-ui-bundle.js\" charset=\"UTF-8\"> </script>\n    <script src=\"./swagger-ui-standalone-preset.js\" charset=\"UTF-8\"> </script>\n    <script src=\"./swagger-initializer.js\" charset=\"UTF-8\"> </script>\n  </body>\n</html>\n",
+      "body_encoding": "utf-8",
+      "raw_body_base64": "PCEtLSBIVE1MIGZvciBzdGF0aWMgZGlzdHJpYnV0aW9uIGJ1bmRsZSBidWlsZCAtLT4KPCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KICA8aGVhZD4KICAgIDxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KICAgIDx0aXRsZT5Td2FnZ2VyIFVJPC90aXRsZT4KICAgIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgdHlwZT0idGV4dC9jc3MiIGhyZWY9Ii4vc3dhZ2dlci11aS5jc3MiIC8+CiAgICA8bGluayByZWw9InN0eWxlc2hlZXQiIHR5cGU9InRleHQvY3NzIiBocmVmPSJpbmRleC5jc3MiIC8+CiAgICA8bGluayByZWw9Imljb24iIHR5cGU9ImltYWdlL3BuZyIgaHJlZj0iLi9mYXZpY29uLTMyeDMyLnBuZyIgc2l6ZXM9IjMyeDMyIiAvPgogICAgPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS9wbmciIGhyZWY9Ii4vZmF2aWNvbi0xNngxNi5wbmciIHNpemVzPSIxNngxNiIgLz4KICA8L2hlYWQ+CgogIDxib2R5PgogICAgPGRpdiBpZD0ic3dhZ2dlci11aSI+PC9kaXY+CiAgICA8c2NyaXB0IHNyYz0iLi9zd2FnZ2VyLXVpLWJ1bmRsZS5qcyIgY2hhcnNldD0iVVRGLTgiPiA8L3NjcmlwdD4KICAgIDxzY3JpcHQgc3JjPSIuL3N3YWdnZXItdWktc3RhbmRhbG9uZS1wcmVzZXQuanMiIGNoYXJzZXQ9IlVURi04Ij4gPC9zY3JpcHQ+CiAgICA8c2NyaXB0IHNyYz0iLi9zd2FnZ2VyLWluaXRpYWxpemVyLmpzIiBjaGFyc2V0PSJVVEYtOCI+IDwvc2NyaXB0PgogIDwvYm9keT4KPC9odG1sPgo=",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "text/html",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 299
+    },
+    {
+      "id": "API-02",
+      "name": "OpenAPI JSON",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/v3/api-docs",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 200,
+      "checked_at": "2026-11-28T22:05:12.205619+00:00",
+      "http_status": 200,
+      "reason": "OK",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs",
+      "body": "{\"openapi\":\"3.1.0\",\"info\":{\"title\":\"VitaLink API\",\"description\":\"IAM, Providers y Care. Datos de demostración; no representa un servicio de emergencias.\",\"version\":\"1.0.0\"},\"servers\":[{\"url\":\"https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com\",\"description\":\"Generated server url\"}],\"paths\":{\"/api/v1/records\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"records\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/RecordResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"createRecord\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreateRecordResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RecordResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"patients\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/PatientResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"createPatient\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreatePatientResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/PatientResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients/{id}/observations\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"list\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/ObservationResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"create\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreateObservationResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/ObservationResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients/{id}/observations/{observationId}/attend\":{\"post\":{\"tags\":[\"Care\"],\"operationId\":\"attend\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}},{\"name\":\"observationId\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/ObservationResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/enrollment/families\":{\"post\":{\"tags\":[\"Enrollment\"],\"operationId\":\"register\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/RegisterFamilyResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/FamilyEnrollmentResource\"}}}}}}},\"/api/v1/care-relationships\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"relationships\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/RelationshipResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"invite\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/InvitePatientResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RelationshipResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/care-relationships/{id}/{decision}\":{\"post\":{\"tags\":[\"Care\"],\"operationId\":\"respond\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}},{\"name\":\"decision\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RelationshipResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/auth/sign-up\":{\"post\":{\"tags\":[\"IAM\"],\"operationId\":\"signUp\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/SignUpResource\"}}},\"required\":true},\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"object\"}}}}}}},\"/api/v1/auth/sign-out\":{\"post\":{\"tags\":[\"IAM\"],\"operationId\":\"signOut\",\"parameters\":[{\"name\":\"Authorization\",\"in\":\"header\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"204\":{\"description\":\"No Content\"}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/auth/sign-in\":{\"post\":{\"tags\":[\"IAM\"],\"operationId\":\"signIn\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/SignInResource\"}}},\"required\":true},\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/SessionResource\"}}}}}}},\"/api/v1/alerts\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"alerts\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"help\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreateHelpAlertResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/notifications/{id}/read\":{\"patch\":{\"tags\":[\"Care\"],\"operationId\":\"read\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/NotificationResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/alerts/{id}\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"alert\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]},\"patch\":{\"tags\":[\"Care\"],\"operationId\":\"update\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/ChangeAlertStatusResource\"}}},\"required\":true},\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/users/{id}\":{\"get\":{\"tags\":[\"IAM\"],\"operationId\":\"byId\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/UserResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/users/me\":{\"get\":{\"tags\":[\"IAM\"],\"operationId\":\"me\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/UserResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients/{id}\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"patient\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/PatientResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/notifications\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"list_1\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/NotificationResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/medical-registry\":{\"get\":{\"tags\":[\"Medical registry (fictional)\"],\"operationId\":\"list_2\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/RegisteredDoctorResource\"}}}}}}}},\"/api/v1/medical-registry/{license}\":{\"get\":{\"tags\":[\"Medical registry (fictional)\"],\"operationId\":\"find\",\"parameters\":[{\"name\":\"license\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RegisteredDoctorResource\"}}}}}}},\"/api/v1/measurementRanges\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"ranges\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/MeasurementRangeResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/interventions\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"interventions\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/InterventionResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/doctors\":{\"get\":{\"tags\":[\"Providers\"],\"operationId\":\"doctors\",\"parameters\":[{\"name\":\"practiceType\",\"in\":\"query\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"name\":\"clinicId\",\"in\":\"query\",\"required\":false,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/DoctorResource\"}}}}}}}},\"/api/v1/clinics\":{\"get\":{\"tags\":[\"Providers\"],\"operationId\":\"clinics\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/ClinicResource\"}}}}}}}},\"/api/v1/caregivers\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"caregivers\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/CaregiverResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}}},\"components\":{\"schemas\":{\"CreateRecordResource\":{\"type\":\"object\",\"properties\":{\"patientId\":{\"type\":\"string\",\"minLength\":1},\"type\":{\"type\":\"string\",\"minLength\":1},\"value\":{},\"unit\":{\"type\":\"string\",\"maxLength\":30,\"minLength\":0},\"note\":{\"type\":\"string\",\"maxLength\":2000,\"minLength\":0}},\"required\":[\"patientId\",\"type\",\"value\"]},\"RecordResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"type\":{\"type\":\"string\"},\"value\":{},\"unit\":{\"type\":\"string\"},\"recordedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"origin\":{\"type\":\"string\"},\"providerId\":{\"type\":\"string\"},\"providerName\":{\"type\":\"string\"},\"note\":{\"type\":\"string\"}}},\"CreatePatientResource\":{\"type\":\"object\",\"properties\":{\"givenName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"age\":{\"type\":\"integer\",\"format\":\"int32\",\"maximum\":120,\"minimum\":0},\"location\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyIds\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"minLength\":1},\"minItems\":1,\"uniqueItems\":true}},\"required\":[\"familyIds\",\"familyName\",\"givenName\",\"location\"]},\"PatientResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"givenName\":{\"type\":\"string\"},\"familyName\":{\"type\":\"string\"},\"age\":{\"type\":\"integer\",\"format\":\"int32\"},\"location\":{\"type\":\"string\"},\"providerId\":{\"type\":\"string\"},\"familyIds\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"uniqueItems\":true},\"lastRecordAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"outdated\":{\"type\":\"boolean\"},\"hospital\":{\"type\":\"string\"},\"userId\":{\"type\":\"string\"},\"familyDisplayName\":{\"type\":\"string\"}}},\"CreateObservationResource\":{\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\",\"maxLength\":2000,\"minLength\":0}},\"required\":[\"text\"]},\"ObservationResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\"},\"doctorName\":{\"type\":\"string\"},\"text\":{\"type\":\"string\"},\"createdAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"attendedAt\":{\"type\":\"string\",\"format\":\"date-time\"}}},\"InitialVitalSignsResource\":{\"type\":\"object\",\"properties\":{\"heartRate\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":300,\"minimum\":20},\"oxygen\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":100,\"minimum\":1},\"glucose\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":1000,\"minimum\":20},\"systolic\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":300,\"minimum\":40},\"diastolic\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":200,\"minimum\":20}},\"required\":[\"diastolic\",\"glucose\",\"heartRate\",\"oxygen\",\"systolic\"]},\"PatientEnrollmentResource\":{\"type\":\"object\",\"properties\":{\"givenName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"age\":{\"type\":\"integer\",\"format\":\"int32\",\"maximum\":120,\"minimum\":0},\"location\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyDisplayName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"serviceType\":{\"type\":\"string\",\"minLength\":1,\"pattern\":\"clinic|independent\"},\"clinicId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\",\"minLength\":1},\"consent\":{\"type\":\"boolean\"},\"initialVitals\":{\"$ref\":\"#/components/schemas/InitialVitalSignsResource\"}},\"required\":[\"age\",\"consent\",\"doctorId\",\"familyName\",\"givenName\",\"initialVitals\",\"location\",\"serviceType\"]},\"RegisterFamilyResource\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"email\":{\"type\":\"string\",\"format\":\"email\",\"maxLength\":200,\"minLength\":0},\"password\":{\"type\":\"string\",\"maxLength\":72,\"minLength\":8},\"phone\":{\"type\":\"string\",\"maxLength\":30,\"minLength\":0},\"patient\":{\"$ref\":\"#/components/schemas/PatientEnrollmentResource\"}},\"required\":[\"email\",\"name\",\"password\",\"patient\",\"phone\"]},\"FamilyEnrollmentResource\":{\"type\":\"object\",\"properties\":{\"userId\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"}}},\"InvitePatientResource\":{\"type\":\"object\",\"properties\":{\"patientId\":{\"type\":\"string\",\"minLength\":1}},\"required\":[\"patientId\"]},\"RelationshipResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\"},\"doctorName\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"invitedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"expiresAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"acceptedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"endedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"authorizedByUserId\":{\"type\":\"string\"}}},\"SignUpResource\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"email\":{\"type\":\"string\",\"format\":\"email\",\"maxLength\":200,\"minLength\":0},\"password\":{\"type\":\"string\",\"maxLength\":72,\"minLength\":8},\"role\":{\"type\":\"string\",\"minLength\":1,\"pattern\":\"doctor|family|patient\"},\"phone\":{\"type\":\"string\",\"maxLength\":30,\"minLength\":0},\"specialty\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"professionalLicense\":{\"type\":\"string\",\"maxLength\":10,\"minLength\":0},\"practiceType\":{\"type\":\"string\"},\"clinicId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\"},\"serviceType\":{\"type\":\"string\"},\"age\":{\"type\":\"integer\",\"format\":\"int32\",\"maximum\":120,\"minimum\":0},\"location\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"consent\":{\"type\":\"boolean\"}},\"required\":[\"email\",\"name\",\"password\",\"phone\",\"role\"]},\"SignInResource\":{\"type\":\"object\",\"properties\":{\"email\":{\"type\":\"string\",\"format\":\"email\",\"minLength\":1},\"password\":{\"type\":\"string\",\"maxLength\":72,\"minLength\":0}},\"required\":[\"email\",\"password\"]},\"SessionResource\":{\"type\":\"object\",\"properties\":{\"token\":{\"type\":\"string\"},\"tokenType\":{\"type\":\"string\"},\"expiresAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"user\":{\"$ref\":\"#/components/schemas/UserResource\"}}},\"UserResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"email\":{\"type\":\"string\"},\"role\":{\"type\":\"string\"},\"phone\":{\"type\":\"string\"},\"hospital\":{\"type\":\"string\"},\"practiceType\":{\"type\":\"string\"},\"clinicId\":{\"type\":\"string\"},\"specialty\":{\"type\":\"string\"},\"professionalLicense\":{\"type\":\"string\"}}},\"CreateHelpAlertResource\":{\"type\":\"object\",\"properties\":{\"patientId\":{\"type\":\"string\",\"minLength\":1}},\"required\":[\"patientId\"]},\"AlertResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"type\":{\"type\":\"string\"},\"severity\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"raisedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"recordId\":{\"type\":\"string\"},\"version\":{\"type\":\"integer\",\"format\":\"int64\"}}},\"NotificationResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"recipientId\":{\"type\":\"string\"},\"observationId\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"doctorName\":{\"type\":\"string\"},\"createdAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"readAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"emailStatus\":{\"type\":\"string\"},\"emailAttempts\":{\"type\":\"integer\",\"format\":\"int32\"}}},\"ChangeAlertStatusResource\":{\"type\":\"object\",\"properties\":{\"status\":{\"type\":\"string\",\"enum\":[\"PENDING\",\"IN_REVIEW\",\"ATTENDED\"]},\"note\":{\"type\":\"string\",\"maxLength\":2000,\"minLength\":0},\"expectedVersion\":{\"type\":\"integer\",\"format\":\"int64\"}},\"required\":[\"status\"]},\"RegisteredDoctorResource\":{\"type\":\"object\",\"properties\":{\"professionalLicense\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"}}},\"MeasurementRangeResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"unit\":{\"type\":\"string\"},\"normalMin\":{\"type\":\"number\",\"format\":\"double\"},\"normalMax\":{\"type\":\"number\",\"format\":\"double\"},\"dangerBelow\":{\"type\":\"number\",\"format\":\"double\"},\"dangerFrom\":{\"type\":\"number\",\"format\":\"double\"},\"dangerAtOrBelow\":{\"type\":\"number\",\"format\":\"double\"},\"systolic\":{\"$ref\":\"#/components/schemas/NumericRangeResource\"},\"diastolic\":{\"$ref\":\"#/components/schemas/NumericRangeResource\"}}},\"NumericRangeResource\":{\"type\":\"object\",\"properties\":{\"normalMin\":{\"type\":\"number\",\"format\":\"double\"},\"normalMax\":{\"type\":\"number\",\"format\":\"double\"},\"dangerBelow\":{\"type\":\"number\",\"format\":\"double\"},\"dangerFrom\":{\"type\":\"number\",\"format\":\"double\"},\"dangerAtOrBelow\":{\"type\":\"number\",\"format\":\"double\"}}},\"InterventionResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"alertId\":{\"type\":\"string\"},\"actorId\":{\"type\":\"string\"},\"actor\":{\"type\":\"string\"},\"role\":{\"type\":\"string\"},\"from\":{\"type\":\"string\"},\"to\":{\"type\":\"string\"},\"at\":{\"type\":\"string\",\"format\":\"date-time\"},\"note\":{\"type\":\"string\"}}},\"DoctorResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"specialty\":{\"type\":\"string\"},\"practiceType\":{\"type\":\"string\"},\"clinicId\":{\"type\":\"string\"},\"verificationStatus\":{\"type\":\"string\"}}},\"ClinicResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"}}},\"CaregiverResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"phone\":{\"type\":\"string\"},\"email\":{\"type\":\"string\"},\"patientIds\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}}}}},\"securitySchemes\":{\"bearerAuth\":{\"type\":\"http\",\"scheme\":\"bearer\",\"bearerFormat\":\"opaque\"}}}}",
+      "body_encoding": "utf-8",
+      "raw_body_base64": "eyJvcGVuYXBpIjoiMy4xLjAiLCJpbmZvIjp7InRpdGxlIjoiVml0YUxpbmsgQVBJIiwiZGVzY3JpcHRpb24iOiJJQU0sIFByb3ZpZGVycyB5IENhcmUuIERhdG9zIGRlIGRlbW9zdHJhY2nDs247IG5vIHJlcHJlc2VudGEgdW4gc2VydmljaW8gZGUgZW1lcmdlbmNpYXMuIiwidmVyc2lvbiI6IjEuMC4wIn0sInNlcnZlcnMiOlt7InVybCI6Imh0dHBzOi8vdXBjLXByZS0yMDI2MjAtMWFzaTA3MjktNzczNy1jb2RlYnJva2Vycy5vbnJlbmRlci5jb20iLCJkZXNjcmlwdGlvbiI6IkdlbmVyYXRlZCBzZXJ2ZXIgdXJsIn1dLCJwYXRocyI6eyIvYXBpL3YxL3JlY29yZHMiOnsiZ2V0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6InJlY29yZHMiLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsidHlwZSI6ImFycmF5IiwiaXRlbXMiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1JlY29yZFJlc291cmNlIn19fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19LCJwb3N0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6ImNyZWF0ZVJlY29yZCIsInJlcXVlc3RCb2R5Ijp7ImNvbnRlbnQiOnsiYXBwbGljYXRpb24vanNvbiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL0NyZWF0ZVJlY29yZFJlc291cmNlIn19fSwicmVxdWlyZWQiOnRydWV9LCJyZXNwb25zZXMiOnsiMjAxIjp7ImRlc2NyaXB0aW9uIjoiQ3JlYXRlZCIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvUmVjb3JkUmVzb3VyY2UifX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfX0sIi9hcGkvdjEvcGF0aWVudHMiOnsiZ2V0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6InBhdGllbnRzIiwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7InR5cGUiOiJhcnJheSIsIml0ZW1zIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9QYXRpZW50UmVzb3VyY2UifX19fX19LCJzZWN1cml0eSI6W3siYmVhcmVyQXV0aCI6W119XX0sInBvc3QiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoiY3JlYXRlUGF0aWVudCIsInJlcXVlc3RCb2R5Ijp7ImNvbnRlbnQiOnsiYXBwbGljYXRpb24vanNvbiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL0NyZWF0ZVBhdGllbnRSZXNvdXJjZSJ9fX0sInJlcXVpcmVkIjp0cnVlfSwicmVzcG9uc2VzIjp7IjIwMSI6eyJkZXNjcmlwdGlvbiI6IkNyZWF0ZWQiLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1BhdGllbnRSZXNvdXJjZSJ9fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS9wYXRpZW50cy97aWR9L29ic2VydmF0aW9ucyI6eyJnZXQiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoibGlzdCIsInBhcmFtZXRlcnMiOlt7Im5hbWUiOiJpZCIsImluIjoicGF0aCIsInJlcXVpcmVkIjp0cnVlLCJzY2hlbWEiOnsidHlwZSI6InN0cmluZyJ9fV0sInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyJ0eXBlIjoiYXJyYXkiLCJpdGVtcyI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvT2JzZXJ2YXRpb25SZXNvdXJjZSJ9fX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfSwicG9zdCI6eyJ0YWdzIjpbIkNhcmUiXSwib3BlcmF0aW9uSWQiOiJjcmVhdGUiLCJwYXJhbWV0ZXJzIjpbeyJuYW1lIjoiaWQiLCJpbiI6InBhdGgiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX1dLCJyZXF1ZXN0Qm9keSI6eyJjb250ZW50Ijp7ImFwcGxpY2F0aW9uL2pzb24iOnsic2NoZW1hIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9DcmVhdGVPYnNlcnZhdGlvblJlc291cmNlIn19fSwicmVxdWlyZWQiOnRydWV9LCJyZXNwb25zZXMiOnsiMjAxIjp7ImRlc2NyaXB0aW9uIjoiQ3JlYXRlZCIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvT2JzZXJ2YXRpb25SZXNvdXJjZSJ9fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS9wYXRpZW50cy97aWR9L29ic2VydmF0aW9ucy97b2JzZXJ2YXRpb25JZH0vYXR0ZW5kIjp7InBvc3QiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoiYXR0ZW5kIiwicGFyYW1ldGVycyI6W3sibmFtZSI6ImlkIiwiaW4iOiJwYXRoIiwicmVxdWlyZWQiOnRydWUsInNjaGVtYSI6eyJ0eXBlIjoic3RyaW5nIn19LHsibmFtZSI6Im9ic2VydmF0aW9uSWQiLCJpbiI6InBhdGgiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX1dLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL09ic2VydmF0aW9uUmVzb3VyY2UifX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfX0sIi9hcGkvdjEvZW5yb2xsbWVudC9mYW1pbGllcyI6eyJwb3N0Ijp7InRhZ3MiOlsiRW5yb2xsbWVudCJdLCJvcGVyYXRpb25JZCI6InJlZ2lzdGVyIiwicmVxdWVzdEJvZHkiOnsiY29udGVudCI6eyJhcHBsaWNhdGlvbi9qc29uIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvUmVnaXN0ZXJGYW1pbHlSZXNvdXJjZSJ9fX0sInJlcXVpcmVkIjp0cnVlfSwicmVzcG9uc2VzIjp7IjIwMSI6eyJkZXNjcmlwdGlvbiI6IkNyZWF0ZWQiLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL0ZhbWlseUVucm9sbG1lbnRSZXNvdXJjZSJ9fX19fX19LCIvYXBpL3YxL2NhcmUtcmVsYXRpb25zaGlwcyI6eyJnZXQiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoicmVsYXRpb25zaGlwcyIsInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyJ0eXBlIjoiYXJyYXkiLCJpdGVtcyI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvUmVsYXRpb25zaGlwUmVzb3VyY2UifX19fX19LCJzZWN1cml0eSI6W3siYmVhcmVyQXV0aCI6W119XX0sInBvc3QiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoiaW52aXRlIiwicmVxdWVzdEJvZHkiOnsiY29udGVudCI6eyJhcHBsaWNhdGlvbi9qc29uIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvSW52aXRlUGF0aWVudFJlc291cmNlIn19fSwicmVxdWlyZWQiOnRydWV9LCJyZXNwb25zZXMiOnsiMjAxIjp7ImRlc2NyaXB0aW9uIjoiQ3JlYXRlZCIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvUmVsYXRpb25zaGlwUmVzb3VyY2UifX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfX0sIi9hcGkvdjEvY2FyZS1yZWxhdGlvbnNoaXBzL3tpZH0ve2RlY2lzaW9ufSI6eyJwb3N0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6InJlc3BvbmQiLCJwYXJhbWV0ZXJzIjpbeyJuYW1lIjoiaWQiLCJpbiI6InBhdGgiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX0seyJuYW1lIjoiZGVjaXNpb24iLCJpbiI6InBhdGgiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX1dLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1JlbGF0aW9uc2hpcFJlc291cmNlIn19fX19LCJzZWN1cml0eSI6W3siYmVhcmVyQXV0aCI6W119XX19LCIvYXBpL3YxL2F1dGgvc2lnbi11cCI6eyJwb3N0Ijp7InRhZ3MiOlsiSUFNIl0sIm9wZXJhdGlvbklkIjoic2lnblVwIiwicmVxdWVzdEJvZHkiOnsiY29udGVudCI6eyJhcHBsaWNhdGlvbi9qc29uIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvU2lnblVwUmVzb3VyY2UifX19LCJyZXF1aXJlZCI6dHJ1ZX0sInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyJ0eXBlIjoib2JqZWN0In19fX19fX0sIi9hcGkvdjEvYXV0aC9zaWduLW91dCI6eyJwb3N0Ijp7InRhZ3MiOlsiSUFNIl0sIm9wZXJhdGlvbklkIjoic2lnbk91dCIsInBhcmFtZXRlcnMiOlt7Im5hbWUiOiJBdXRob3JpemF0aW9uIiwiaW4iOiJoZWFkZXIiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX1dLCJyZXNwb25zZXMiOnsiMjA0Ijp7ImRlc2NyaXB0aW9uIjoiTm8gQ29udGVudCJ9fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS9hdXRoL3NpZ24taW4iOnsicG9zdCI6eyJ0YWdzIjpbIklBTSJdLCJvcGVyYXRpb25JZCI6InNpZ25JbiIsInJlcXVlc3RCb2R5Ijp7ImNvbnRlbnQiOnsiYXBwbGljYXRpb24vanNvbiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1NpZ25JblJlc291cmNlIn19fSwicmVxdWlyZWQiOnRydWV9LCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1Nlc3Npb25SZXNvdXJjZSJ9fX19fX19LCIvYXBpL3YxL2FsZXJ0cyI6eyJnZXQiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoiYWxlcnRzIiwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7InR5cGUiOiJhcnJheSIsIml0ZW1zIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9BbGVydFJlc291cmNlIn19fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19LCJwb3N0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6ImhlbHAiLCJyZXF1ZXN0Qm9keSI6eyJjb250ZW50Ijp7ImFwcGxpY2F0aW9uL2pzb24iOnsic2NoZW1hIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9DcmVhdGVIZWxwQWxlcnRSZXNvdXJjZSJ9fX0sInJlcXVpcmVkIjp0cnVlfSwicmVzcG9uc2VzIjp7IjIwMSI6eyJkZXNjcmlwdGlvbiI6IkNyZWF0ZWQiLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL0FsZXJ0UmVzb3VyY2UifX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfX0sIi9hcGkvdjEvbm90aWZpY2F0aW9ucy97aWR9L3JlYWQiOnsicGF0Y2giOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoicmVhZCIsInBhcmFtZXRlcnMiOlt7Im5hbWUiOiJpZCIsImluIjoicGF0aCIsInJlcXVpcmVkIjp0cnVlLCJzY2hlbWEiOnsidHlwZSI6InN0cmluZyJ9fV0sInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvTm90aWZpY2F0aW9uUmVzb3VyY2UifX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfX0sIi9hcGkvdjEvYWxlcnRzL3tpZH0iOnsiZ2V0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6ImFsZXJ0IiwicGFyYW1ldGVycyI6W3sibmFtZSI6ImlkIiwiaW4iOiJwYXRoIiwicmVxdWlyZWQiOnRydWUsInNjaGVtYSI6eyJ0eXBlIjoic3RyaW5nIn19XSwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9BbGVydFJlc291cmNlIn19fX19LCJzZWN1cml0eSI6W3siYmVhcmVyQXV0aCI6W119XX0sInBhdGNoIjp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6InVwZGF0ZSIsInBhcmFtZXRlcnMiOlt7Im5hbWUiOiJpZCIsImluIjoicGF0aCIsInJlcXVpcmVkIjp0cnVlLCJzY2hlbWEiOnsidHlwZSI6InN0cmluZyJ9fV0sInJlcXVlc3RCb2R5Ijp7ImNvbnRlbnQiOnsiYXBwbGljYXRpb24vanNvbiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL0NoYW5nZUFsZXJ0U3RhdHVzUmVzb3VyY2UifX19LCJyZXF1aXJlZCI6dHJ1ZX0sInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvQWxlcnRSZXNvdXJjZSJ9fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS91c2Vycy97aWR9Ijp7ImdldCI6eyJ0YWdzIjpbIklBTSJdLCJvcGVyYXRpb25JZCI6ImJ5SWQiLCJwYXJhbWV0ZXJzIjpbeyJuYW1lIjoiaWQiLCJpbiI6InBhdGgiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX1dLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1VzZXJSZXNvdXJjZSJ9fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS91c2Vycy9tZSI6eyJnZXQiOnsidGFncyI6WyJJQU0iXSwib3BlcmF0aW9uSWQiOiJtZSIsInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvVXNlclJlc291cmNlIn19fX19LCJzZWN1cml0eSI6W3siYmVhcmVyQXV0aCI6W119XX19LCIvYXBpL3YxL3BhdGllbnRzL3tpZH0iOnsiZ2V0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6InBhdGllbnQiLCJwYXJhbWV0ZXJzIjpbeyJuYW1lIjoiaWQiLCJpbiI6InBhdGgiLCJyZXF1aXJlZCI6dHJ1ZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX1dLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1BhdGllbnRSZXNvdXJjZSJ9fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS9ub3RpZmljYXRpb25zIjp7ImdldCI6eyJ0YWdzIjpbIkNhcmUiXSwib3BlcmF0aW9uSWQiOiJsaXN0XzEiLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsidHlwZSI6ImFycmF5IiwiaXRlbXMiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL05vdGlmaWNhdGlvblJlc291cmNlIn19fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS9tZWRpY2FsLXJlZ2lzdHJ5Ijp7ImdldCI6eyJ0YWdzIjpbIk1lZGljYWwgcmVnaXN0cnkgKGZpY3Rpb25hbCkiXSwib3BlcmF0aW9uSWQiOiJsaXN0XzIiLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsidHlwZSI6ImFycmF5IiwiaXRlbXMiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1JlZ2lzdGVyZWREb2N0b3JSZXNvdXJjZSJ9fX19fX19fSwiL2FwaS92MS9tZWRpY2FsLXJlZ2lzdHJ5L3tsaWNlbnNlfSI6eyJnZXQiOnsidGFncyI6WyJNZWRpY2FsIHJlZ2lzdHJ5IChmaWN0aW9uYWwpIl0sIm9wZXJhdGlvbklkIjoiZmluZCIsInBhcmFtZXRlcnMiOlt7Im5hbWUiOiJsaWNlbnNlIiwiaW4iOiJwYXRoIiwicmVxdWlyZWQiOnRydWUsInNjaGVtYSI6eyJ0eXBlIjoic3RyaW5nIn19XSwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9SZWdpc3RlcmVkRG9jdG9yUmVzb3VyY2UifX19fX19fSwiL2FwaS92MS9tZWFzdXJlbWVudFJhbmdlcyI6eyJnZXQiOnsidGFncyI6WyJDYXJlIl0sIm9wZXJhdGlvbklkIjoicmFuZ2VzIiwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7InR5cGUiOiJhcnJheSIsIml0ZW1zIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9NZWFzdXJlbWVudFJhbmdlUmVzb3VyY2UifX19fX19LCJzZWN1cml0eSI6W3siYmVhcmVyQXV0aCI6W119XX19LCIvYXBpL3YxL2ludGVydmVudGlvbnMiOnsiZ2V0Ijp7InRhZ3MiOlsiQ2FyZSJdLCJvcGVyYXRpb25JZCI6ImludGVydmVudGlvbnMiLCJyZXNwb25zZXMiOnsiMjAwIjp7ImRlc2NyaXB0aW9uIjoiT0siLCJjb250ZW50Ijp7IiovKiI6eyJzY2hlbWEiOnsidHlwZSI6ImFycmF5IiwiaXRlbXMiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL0ludGVydmVudGlvblJlc291cmNlIn19fX19fSwic2VjdXJpdHkiOlt7ImJlYXJlckF1dGgiOltdfV19fSwiL2FwaS92MS9kb2N0b3JzIjp7ImdldCI6eyJ0YWdzIjpbIlByb3ZpZGVycyJdLCJvcGVyYXRpb25JZCI6ImRvY3RvcnMiLCJwYXJhbWV0ZXJzIjpbeyJuYW1lIjoicHJhY3RpY2VUeXBlIiwiaW4iOiJxdWVyeSIsInJlcXVpcmVkIjpmYWxzZSwic2NoZW1hIjp7InR5cGUiOiJzdHJpbmcifX0seyJuYW1lIjoiY2xpbmljSWQiLCJpbiI6InF1ZXJ5IiwicmVxdWlyZWQiOmZhbHNlLCJzY2hlbWEiOnsidHlwZSI6InN0cmluZyJ9fV0sInJlc3BvbnNlcyI6eyIyMDAiOnsiZGVzY3JpcHRpb24iOiJPSyIsImNvbnRlbnQiOnsiKi8qIjp7InNjaGVtYSI6eyJ0eXBlIjoiYXJyYXkiLCJpdGVtcyI6eyIkcmVmIjoiIy9jb21wb25lbnRzL3NjaGVtYXMvRG9jdG9yUmVzb3VyY2UifX19fX19fX0sIi9hcGkvdjEvY2xpbmljcyI6eyJnZXQiOnsidGFncyI6WyJQcm92aWRlcnMiXSwib3BlcmF0aW9uSWQiOiJjbGluaWNzIiwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7InR5cGUiOiJhcnJheSIsIml0ZW1zIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9DbGluaWNSZXNvdXJjZSJ9fX19fX19fSwiL2FwaS92MS9jYXJlZ2l2ZXJzIjp7ImdldCI6eyJ0YWdzIjpbIkNhcmUiXSwib3BlcmF0aW9uSWQiOiJjYXJlZ2l2ZXJzIiwicmVzcG9uc2VzIjp7IjIwMCI6eyJkZXNjcmlwdGlvbiI6Ik9LIiwiY29udGVudCI6eyIqLyoiOnsic2NoZW1hIjp7InR5cGUiOiJhcnJheSIsIml0ZW1zIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9DYXJlZ2l2ZXJSZXNvdXJjZSJ9fX19fX0sInNlY3VyaXR5IjpbeyJiZWFyZXJBdXRoIjpbXX1dfX19LCJjb21wb25lbnRzIjp7InNjaGVtYXMiOnsiQ3JlYXRlUmVjb3JkUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsicGF0aWVudElkIjp7InR5cGUiOiJzdHJpbmciLCJtaW5MZW5ndGgiOjF9LCJ0eXBlIjp7InR5cGUiOiJzdHJpbmciLCJtaW5MZW5ndGgiOjF9LCJ2YWx1ZSI6e30sInVuaXQiOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MzAsIm1pbkxlbmd0aCI6MH0sIm5vdGUiOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MjAwMCwibWluTGVuZ3RoIjowfX0sInJlcXVpcmVkIjpbInBhdGllbnRJZCIsInR5cGUiLCJ2YWx1ZSJdfSwiUmVjb3JkUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiaWQiOnsidHlwZSI6InN0cmluZyJ9LCJwYXRpZW50SWQiOnsidHlwZSI6InN0cmluZyJ9LCJ0eXBlIjp7InR5cGUiOiJzdHJpbmcifSwidmFsdWUiOnt9LCJ1bml0Ijp7InR5cGUiOiJzdHJpbmcifSwicmVjb3JkZWRBdCI6eyJ0eXBlIjoic3RyaW5nIiwiZm9ybWF0IjoiZGF0ZS10aW1lIn0sIm9yaWdpbiI6eyJ0eXBlIjoic3RyaW5nIn0sInByb3ZpZGVySWQiOnsidHlwZSI6InN0cmluZyJ9LCJwcm92aWRlck5hbWUiOnsidHlwZSI6InN0cmluZyJ9LCJub3RlIjp7InR5cGUiOiJzdHJpbmcifX19LCJDcmVhdGVQYXRpZW50UmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiZ2l2ZW5OYW1lIjp7InR5cGUiOiJzdHJpbmciLCJtYXhMZW5ndGgiOjEwMCwibWluTGVuZ3RoIjowfSwiZmFtaWx5TmFtZSI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjoxMDAsIm1pbkxlbmd0aCI6MH0sImFnZSI6eyJ0eXBlIjoiaW50ZWdlciIsImZvcm1hdCI6ImludDMyIiwibWF4aW11bSI6MTIwLCJtaW5pbXVtIjowfSwibG9jYXRpb24iOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MTAwLCJtaW5MZW5ndGgiOjB9LCJmYW1pbHlJZHMiOnsidHlwZSI6ImFycmF5IiwiaXRlbXMiOnsidHlwZSI6InN0cmluZyIsIm1pbkxlbmd0aCI6MX0sIm1pbkl0ZW1zIjoxLCJ1bmlxdWVJdGVtcyI6dHJ1ZX19LCJyZXF1aXJlZCI6WyJmYW1pbHlJZHMiLCJmYW1pbHlOYW1lIiwiZ2l2ZW5OYW1lIiwibG9jYXRpb24iXX0sIlBhdGllbnRSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sImdpdmVuTmFtZSI6eyJ0eXBlIjoic3RyaW5nIn0sImZhbWlseU5hbWUiOnsidHlwZSI6InN0cmluZyJ9LCJhZ2UiOnsidHlwZSI6ImludGVnZXIiLCJmb3JtYXQiOiJpbnQzMiJ9LCJsb2NhdGlvbiI6eyJ0eXBlIjoic3RyaW5nIn0sInByb3ZpZGVySWQiOnsidHlwZSI6InN0cmluZyJ9LCJmYW1pbHlJZHMiOnsidHlwZSI6ImFycmF5IiwiaXRlbXMiOnsidHlwZSI6InN0cmluZyJ9LCJ1bmlxdWVJdGVtcyI6dHJ1ZX0sImxhc3RSZWNvcmRBdCI6eyJ0eXBlIjoic3RyaW5nIiwiZm9ybWF0IjoiZGF0ZS10aW1lIn0sIm91dGRhdGVkIjp7InR5cGUiOiJib29sZWFuIn0sImhvc3BpdGFsIjp7InR5cGUiOiJzdHJpbmcifSwidXNlcklkIjp7InR5cGUiOiJzdHJpbmcifSwiZmFtaWx5RGlzcGxheU5hbWUiOnsidHlwZSI6InN0cmluZyJ9fX0sIkNyZWF0ZU9ic2VydmF0aW9uUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsidGV4dCI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjoyMDAwLCJtaW5MZW5ndGgiOjB9fSwicmVxdWlyZWQiOlsidGV4dCJdfSwiT2JzZXJ2YXRpb25SZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sInBhdGllbnRJZCI6eyJ0eXBlIjoic3RyaW5nIn0sImRvY3RvcklkIjp7InR5cGUiOiJzdHJpbmcifSwiZG9jdG9yTmFtZSI6eyJ0eXBlIjoic3RyaW5nIn0sInRleHQiOnsidHlwZSI6InN0cmluZyJ9LCJjcmVhdGVkQXQiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImRhdGUtdGltZSJ9LCJhdHRlbmRlZEF0Ijp7InR5cGUiOiJzdHJpbmciLCJmb3JtYXQiOiJkYXRlLXRpbWUifX19LCJJbml0aWFsVml0YWxTaWduc1Jlc291cmNlIjp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImhlYXJ0UmF0ZSI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIiwibWF4aW11bSI6MzAwLCJtaW5pbXVtIjoyMH0sIm94eWdlbiI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIiwibWF4aW11bSI6MTAwLCJtaW5pbXVtIjoxfSwiZ2x1Y29zZSI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIiwibWF4aW11bSI6MTAwMCwibWluaW11bSI6MjB9LCJzeXN0b2xpYyI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIiwibWF4aW11bSI6MzAwLCJtaW5pbXVtIjo0MH0sImRpYXN0b2xpYyI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIiwibWF4aW11bSI6MjAwLCJtaW5pbXVtIjoyMH19LCJyZXF1aXJlZCI6WyJkaWFzdG9saWMiLCJnbHVjb3NlIiwiaGVhcnRSYXRlIiwib3h5Z2VuIiwic3lzdG9saWMiXX0sIlBhdGllbnRFbnJvbGxtZW50UmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiZ2l2ZW5OYW1lIjp7InR5cGUiOiJzdHJpbmciLCJtYXhMZW5ndGgiOjEwMCwibWluTGVuZ3RoIjowfSwiZmFtaWx5TmFtZSI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjoxMDAsIm1pbkxlbmd0aCI6MH0sImFnZSI6eyJ0eXBlIjoiaW50ZWdlciIsImZvcm1hdCI6ImludDMyIiwibWF4aW11bSI6MTIwLCJtaW5pbXVtIjowfSwibG9jYXRpb24iOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MTAwLCJtaW5MZW5ndGgiOjB9LCJmYW1pbHlEaXNwbGF5TmFtZSI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjoxMDAsIm1pbkxlbmd0aCI6MH0sInNlcnZpY2VUeXBlIjp7InR5cGUiOiJzdHJpbmciLCJtaW5MZW5ndGgiOjEsInBhdHRlcm4iOiJjbGluaWN8aW5kZXBlbmRlbnQifSwiY2xpbmljSWQiOnsidHlwZSI6InN0cmluZyJ9LCJkb2N0b3JJZCI6eyJ0eXBlIjoic3RyaW5nIiwibWluTGVuZ3RoIjoxfSwiY29uc2VudCI6eyJ0eXBlIjoiYm9vbGVhbiJ9LCJpbml0aWFsVml0YWxzIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9Jbml0aWFsVml0YWxTaWduc1Jlc291cmNlIn19LCJyZXF1aXJlZCI6WyJhZ2UiLCJjb25zZW50IiwiZG9jdG9ySWQiLCJmYW1pbHlOYW1lIiwiZ2l2ZW5OYW1lIiwiaW5pdGlhbFZpdGFscyIsImxvY2F0aW9uIiwic2VydmljZVR5cGUiXX0sIlJlZ2lzdGVyRmFtaWx5UmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsibmFtZSI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjoxMDAsIm1pbkxlbmd0aCI6MH0sImVtYWlsIjp7InR5cGUiOiJzdHJpbmciLCJmb3JtYXQiOiJlbWFpbCIsIm1heExlbmd0aCI6MjAwLCJtaW5MZW5ndGgiOjB9LCJwYXNzd29yZCI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjo3MiwibWluTGVuZ3RoIjo4fSwicGhvbmUiOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MzAsIm1pbkxlbmd0aCI6MH0sInBhdGllbnQiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL1BhdGllbnRFbnJvbGxtZW50UmVzb3VyY2UifX0sInJlcXVpcmVkIjpbImVtYWlsIiwibmFtZSIsInBhc3N3b3JkIiwicGF0aWVudCIsInBob25lIl19LCJGYW1pbHlFbnJvbGxtZW50UmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsidXNlcklkIjp7InR5cGUiOiJzdHJpbmcifSwicGF0aWVudElkIjp7InR5cGUiOiJzdHJpbmcifX19LCJJbnZpdGVQYXRpZW50UmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsicGF0aWVudElkIjp7InR5cGUiOiJzdHJpbmciLCJtaW5MZW5ndGgiOjF9fSwicmVxdWlyZWQiOlsicGF0aWVudElkIl19LCJSZWxhdGlvbnNoaXBSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sInBhdGllbnRJZCI6eyJ0eXBlIjoic3RyaW5nIn0sImRvY3RvcklkIjp7InR5cGUiOiJzdHJpbmcifSwiZG9jdG9yTmFtZSI6eyJ0eXBlIjoic3RyaW5nIn0sInN0YXR1cyI6eyJ0eXBlIjoic3RyaW5nIn0sImludml0ZWRBdCI6eyJ0eXBlIjoic3RyaW5nIiwiZm9ybWF0IjoiZGF0ZS10aW1lIn0sImV4cGlyZXNBdCI6eyJ0eXBlIjoic3RyaW5nIiwiZm9ybWF0IjoiZGF0ZS10aW1lIn0sImFjY2VwdGVkQXQiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImRhdGUtdGltZSJ9LCJlbmRlZEF0Ijp7InR5cGUiOiJzdHJpbmciLCJmb3JtYXQiOiJkYXRlLXRpbWUifSwiYXV0aG9yaXplZEJ5VXNlcklkIjp7InR5cGUiOiJzdHJpbmcifX19LCJTaWduVXBSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJuYW1lIjp7InR5cGUiOiJzdHJpbmciLCJtYXhMZW5ndGgiOjEwMCwibWluTGVuZ3RoIjowfSwiZW1haWwiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImVtYWlsIiwibWF4TGVuZ3RoIjoyMDAsIm1pbkxlbmd0aCI6MH0sInBhc3N3b3JkIjp7InR5cGUiOiJzdHJpbmciLCJtYXhMZW5ndGgiOjcyLCJtaW5MZW5ndGgiOjh9LCJyb2xlIjp7InR5cGUiOiJzdHJpbmciLCJtaW5MZW5ndGgiOjEsInBhdHRlcm4iOiJkb2N0b3J8ZmFtaWx5fHBhdGllbnQifSwicGhvbmUiOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MzAsIm1pbkxlbmd0aCI6MH0sInNwZWNpYWx0eSI6eyJ0eXBlIjoic3RyaW5nIiwibWF4TGVuZ3RoIjoxMDAsIm1pbkxlbmd0aCI6MH0sInByb2Zlc3Npb25hbExpY2Vuc2UiOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MTAsIm1pbkxlbmd0aCI6MH0sInByYWN0aWNlVHlwZSI6eyJ0eXBlIjoic3RyaW5nIn0sImNsaW5pY0lkIjp7InR5cGUiOiJzdHJpbmcifSwiZG9jdG9ySWQiOnsidHlwZSI6InN0cmluZyJ9LCJzZXJ2aWNlVHlwZSI6eyJ0eXBlIjoic3RyaW5nIn0sImFnZSI6eyJ0eXBlIjoiaW50ZWdlciIsImZvcm1hdCI6ImludDMyIiwibWF4aW11bSI6MTIwLCJtaW5pbXVtIjowfSwibG9jYXRpb24iOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6MTAwLCJtaW5MZW5ndGgiOjB9LCJjb25zZW50Ijp7InR5cGUiOiJib29sZWFuIn19LCJyZXF1aXJlZCI6WyJlbWFpbCIsIm5hbWUiLCJwYXNzd29yZCIsInBob25lIiwicm9sZSJdfSwiU2lnbkluUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiZW1haWwiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImVtYWlsIiwibWluTGVuZ3RoIjoxfSwicGFzc3dvcmQiOnsidHlwZSI6InN0cmluZyIsIm1heExlbmd0aCI6NzIsIm1pbkxlbmd0aCI6MH19LCJyZXF1aXJlZCI6WyJlbWFpbCIsInBhc3N3b3JkIl19LCJTZXNzaW9uUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsidG9rZW4iOnsidHlwZSI6InN0cmluZyJ9LCJ0b2tlblR5cGUiOnsidHlwZSI6InN0cmluZyJ9LCJleHBpcmVzQXQiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImRhdGUtdGltZSJ9LCJ1c2VyIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9Vc2VyUmVzb3VyY2UifX19LCJVc2VyUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiaWQiOnsidHlwZSI6InN0cmluZyJ9LCJuYW1lIjp7InR5cGUiOiJzdHJpbmcifSwiZW1haWwiOnsidHlwZSI6InN0cmluZyJ9LCJyb2xlIjp7InR5cGUiOiJzdHJpbmcifSwicGhvbmUiOnsidHlwZSI6InN0cmluZyJ9LCJob3NwaXRhbCI6eyJ0eXBlIjoic3RyaW5nIn0sInByYWN0aWNlVHlwZSI6eyJ0eXBlIjoic3RyaW5nIn0sImNsaW5pY0lkIjp7InR5cGUiOiJzdHJpbmcifSwic3BlY2lhbHR5Ijp7InR5cGUiOiJzdHJpbmcifSwicHJvZmVzc2lvbmFsTGljZW5zZSI6eyJ0eXBlIjoic3RyaW5nIn19fSwiQ3JlYXRlSGVscEFsZXJ0UmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsicGF0aWVudElkIjp7InR5cGUiOiJzdHJpbmciLCJtaW5MZW5ndGgiOjF9fSwicmVxdWlyZWQiOlsicGF0aWVudElkIl19LCJBbGVydFJlc291cmNlIjp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImlkIjp7InR5cGUiOiJzdHJpbmcifSwicGF0aWVudElkIjp7InR5cGUiOiJzdHJpbmcifSwidHlwZSI6eyJ0eXBlIjoic3RyaW5nIn0sInNldmVyaXR5Ijp7InR5cGUiOiJzdHJpbmcifSwic3RhdHVzIjp7InR5cGUiOiJzdHJpbmcifSwicmFpc2VkQXQiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImRhdGUtdGltZSJ9LCJyZWNvcmRJZCI6eyJ0eXBlIjoic3RyaW5nIn0sInZlcnNpb24iOnsidHlwZSI6ImludGVnZXIiLCJmb3JtYXQiOiJpbnQ2NCJ9fX0sIk5vdGlmaWNhdGlvblJlc291cmNlIjp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImlkIjp7InR5cGUiOiJzdHJpbmcifSwicmVjaXBpZW50SWQiOnsidHlwZSI6InN0cmluZyJ9LCJvYnNlcnZhdGlvbklkIjp7InR5cGUiOiJzdHJpbmcifSwicGF0aWVudElkIjp7InR5cGUiOiJzdHJpbmcifSwiZG9jdG9yTmFtZSI6eyJ0eXBlIjoic3RyaW5nIn0sImNyZWF0ZWRBdCI6eyJ0eXBlIjoic3RyaW5nIiwiZm9ybWF0IjoiZGF0ZS10aW1lIn0sInJlYWRBdCI6eyJ0eXBlIjoic3RyaW5nIiwiZm9ybWF0IjoiZGF0ZS10aW1lIn0sImVtYWlsU3RhdHVzIjp7InR5cGUiOiJzdHJpbmcifSwiZW1haWxBdHRlbXB0cyI6eyJ0eXBlIjoiaW50ZWdlciIsImZvcm1hdCI6ImludDMyIn19fSwiQ2hhbmdlQWxlcnRTdGF0dXNSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJzdGF0dXMiOnsidHlwZSI6InN0cmluZyIsImVudW0iOlsiUEVORElORyIsIklOX1JFVklFVyIsIkFUVEVOREVEIl19LCJub3RlIjp7InR5cGUiOiJzdHJpbmciLCJtYXhMZW5ndGgiOjIwMDAsIm1pbkxlbmd0aCI6MH0sImV4cGVjdGVkVmVyc2lvbiI6eyJ0eXBlIjoiaW50ZWdlciIsImZvcm1hdCI6ImludDY0In19LCJyZXF1aXJlZCI6WyJzdGF0dXMiXX0sIlJlZ2lzdGVyZWREb2N0b3JSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJwcm9mZXNzaW9uYWxMaWNlbnNlIjp7InR5cGUiOiJzdHJpbmcifSwibmFtZSI6eyJ0eXBlIjoic3RyaW5nIn19fSwiTWVhc3VyZW1lbnRSYW5nZVJlc291cmNlIjp7InR5cGUiOiJvYmplY3QiLCJwcm9wZXJ0aWVzIjp7ImlkIjp7InR5cGUiOiJzdHJpbmcifSwidW5pdCI6eyJ0eXBlIjoic3RyaW5nIn0sIm5vcm1hbE1pbiI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIn0sIm5vcm1hbE1heCI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIn0sImRhbmdlckJlbG93Ijp7InR5cGUiOiJudW1iZXIiLCJmb3JtYXQiOiJkb3VibGUifSwiZGFuZ2VyRnJvbSI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIn0sImRhbmdlckF0T3JCZWxvdyI6eyJ0eXBlIjoibnVtYmVyIiwiZm9ybWF0IjoiZG91YmxlIn0sInN5c3RvbGljIjp7IiRyZWYiOiIjL2NvbXBvbmVudHMvc2NoZW1hcy9OdW1lcmljUmFuZ2VSZXNvdXJjZSJ9LCJkaWFzdG9saWMiOnsiJHJlZiI6IiMvY29tcG9uZW50cy9zY2hlbWFzL051bWVyaWNSYW5nZVJlc291cmNlIn19fSwiTnVtZXJpY1JhbmdlUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsibm9ybWFsTWluIjp7InR5cGUiOiJudW1iZXIiLCJmb3JtYXQiOiJkb3VibGUifSwibm9ybWFsTWF4Ijp7InR5cGUiOiJudW1iZXIiLCJmb3JtYXQiOiJkb3VibGUifSwiZGFuZ2VyQmVsb3ciOnsidHlwZSI6Im51bWJlciIsImZvcm1hdCI6ImRvdWJsZSJ9LCJkYW5nZXJGcm9tIjp7InR5cGUiOiJudW1iZXIiLCJmb3JtYXQiOiJkb3VibGUifSwiZGFuZ2VyQXRPckJlbG93Ijp7InR5cGUiOiJudW1iZXIiLCJmb3JtYXQiOiJkb3VibGUifX19LCJJbnRlcnZlbnRpb25SZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sImFsZXJ0SWQiOnsidHlwZSI6InN0cmluZyJ9LCJhY3RvcklkIjp7InR5cGUiOiJzdHJpbmcifSwiYWN0b3IiOnsidHlwZSI6InN0cmluZyJ9LCJyb2xlIjp7InR5cGUiOiJzdHJpbmcifSwiZnJvbSI6eyJ0eXBlIjoic3RyaW5nIn0sInRvIjp7InR5cGUiOiJzdHJpbmcifSwiYXQiOnsidHlwZSI6InN0cmluZyIsImZvcm1hdCI6ImRhdGUtdGltZSJ9LCJub3RlIjp7InR5cGUiOiJzdHJpbmcifX19LCJEb2N0b3JSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sIm5hbWUiOnsidHlwZSI6InN0cmluZyJ9LCJzcGVjaWFsdHkiOnsidHlwZSI6InN0cmluZyJ9LCJwcmFjdGljZVR5cGUiOnsidHlwZSI6InN0cmluZyJ9LCJjbGluaWNJZCI6eyJ0eXBlIjoic3RyaW5nIn0sInZlcmlmaWNhdGlvblN0YXR1cyI6eyJ0eXBlIjoic3RyaW5nIn19fSwiQ2xpbmljUmVzb3VyY2UiOnsidHlwZSI6Im9iamVjdCIsInByb3BlcnRpZXMiOnsiaWQiOnsidHlwZSI6InN0cmluZyJ9LCJuYW1lIjp7InR5cGUiOiJzdHJpbmcifX19LCJDYXJlZ2l2ZXJSZXNvdXJjZSI6eyJ0eXBlIjoib2JqZWN0IiwicHJvcGVydGllcyI6eyJpZCI6eyJ0eXBlIjoic3RyaW5nIn0sIm5hbWUiOnsidHlwZSI6InN0cmluZyJ9LCJwaG9uZSI6eyJ0eXBlIjoic3RyaW5nIn0sImVtYWlsIjp7InR5cGUiOiJzdHJpbmcifSwicGF0aWVudElkcyI6eyJ0eXBlIjoiYXJyYXkiLCJpdGVtcyI6eyJ0eXBlIjoic3RyaW5nIn19fX19LCJzZWN1cml0eVNjaGVtZXMiOnsiYmVhcmVyQXV0aCI6eyJ0eXBlIjoiaHR0cCIsInNjaGVtZSI6ImJlYXJlciIsImJlYXJlckZvcm1hdCI6Im9wYXF1ZSJ9fX19",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/json",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 304
+    },
+    {
+      "id": "API-03",
+      "name": "Providers: clinics",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/clinics",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/clinics",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 200,
+      "checked_at": "2026-11-28T22:05:12.205932+00:00",
+      "http_status": 200,
+      "reason": "OK",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/clinics",
+      "body": "[{\"id\":\"CL-01\",\"name\":\"Clínica Central\"},{\"id\":\"CL-02\",\"name\":\"Clínica San José\"},{\"id\":\"CL-03\",\"name\":\"Clínica Vida\"}]",
+      "body_encoding": "utf-8",
+      "raw_body_base64": "W3siaWQiOiJDTC0wMSIsIm5hbWUiOiJDbMOtbmljYSBDZW50cmFsIn0seyJpZCI6IkNMLTAyIiwibmFtZSI6IkNsw61uaWNhIFNhbiBKb3PDqSJ9LHsiaWQiOiJDTC0wMyIsIm5hbWUiOiJDbMOtbmljYSBWaWRhIn1d",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/json",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 386,
+      "openapi_operation_id": "clinics",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-04",
+      "name": "Providers: doctors",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/doctors",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/doctors",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 200,
+      "checked_at": "2026-11-28T22:05:12.206304+00:00",
+      "http_status": 200,
+      "reason": "OK",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/doctors",
+      "body": "[{\"id\":\"DR-09c05fba-ac55-42cd-9b15-a5fac94ed2cd\",\"name\":\"Yazid Said Conde\",\"specialty\":\"Cirujano\",\"practiceType\":\"clinic\",\"clinicId\":\"CL-01\",\"verificationStatus\":\"pending\"},{\"id\":\"DR-39f45db2-5e59-4ab9-824c-8b9c9c041cc7\",\"name\":\"Mario Irrivaren\",\"specialty\":\"Medicina\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-57bdf4e9-b231-47ae-8469-f31cddf7e8de\",\"name\":\"Yazid Juan Perez\",\"specialty\":\"Oculista\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-78496ff8-32fd-4d21-b2dd-b439b3840064\",\"name\":\"Camila Rojas\",\"specialty\":\"Geriatrica\",\"practiceType\":\"clinic\",\"clinicId\":\"CL-01\",\"verificationStatus\":\"pending\"},{\"id\":\"DR-802baf09-2211-4a11-981c-5da12d9e4759\",\"name\":\"Jimenez\",\"specialty\":\"Doctor\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-853ce15b-1704-4b2f-9e2d-bd551ee0e972\",\"name\":\"Patricio Parodi\",\"specialty\":\"Cirujano\",\"practiceType\":\"clinic\",\"clinicId\":\"CL-03\",\"verificationStatus\":\"pending\"},{\"id\":\"DR-8b1d3d31-1fa7-42ea-9075-b8eed28e6cc1\",\"name\":\"Yazid Said a\",\"specialty\":\"Pediatra\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-fffeb851-1466-42cb-9495-08d683048ea2\",\"name\":\"Valeria Mendoza Castro\",\"specialty\":\"Audiometria\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"}]",
+      "body_encoding": "utf-8",
+      "raw_body_base64": "W3siaWQiOiJEUi0wOWMwNWZiYS1hYzU1LTQyY2QtOWIxNS1hNWZhYzk0ZWQyY2QiLCJuYW1lIjoiWWF6aWQgU2FpZCBDb25kZSIsInNwZWNpYWx0eSI6IkNpcnVqYW5vIiwicHJhY3RpY2VUeXBlIjoiY2xpbmljIiwiY2xpbmljSWQiOiJDTC0wMSIsInZlcmlmaWNhdGlvblN0YXR1cyI6InBlbmRpbmcifSx7ImlkIjoiRFItMzlmNDVkYjItNWU1OS00YWI5LTgyNGMtOGI5YzljMDQxY2M3IiwibmFtZSI6Ik1hcmlvIElycml2YXJlbiIsInNwZWNpYWx0eSI6Ik1lZGljaW5hIiwicHJhY3RpY2VUeXBlIjoiaW5kZXBlbmRlbnQiLCJjbGluaWNJZCI6bnVsbCwidmVyaWZpY2F0aW9uU3RhdHVzIjoicGVuZGluZyJ9LHsiaWQiOiJEUi01N2JkZjRlOS1iMjMxLTQ3YWUtODQ2OS1mMzFjZGRmN2U4ZGUiLCJuYW1lIjoiWWF6aWQgSnVhbiBQZXJleiIsInNwZWNpYWx0eSI6Ik9jdWxpc3RhIiwicHJhY3RpY2VUeXBlIjoiaW5kZXBlbmRlbnQiLCJjbGluaWNJZCI6bnVsbCwidmVyaWZpY2F0aW9uU3RhdHVzIjoicGVuZGluZyJ9LHsiaWQiOiJEUi03ODQ5NmZmOC0zMmZkLTRkMjEtYjJkZC1iNDM5YjM4NDAwNjQiLCJuYW1lIjoiQ2FtaWxhIFJvamFzIiwic3BlY2lhbHR5IjoiR2VyaWF0cmljYSIsInByYWN0aWNlVHlwZSI6ImNsaW5pYyIsImNsaW5pY0lkIjoiQ0wtMDEiLCJ2ZXJpZmljYXRpb25TdGF0dXMiOiJwZW5kaW5nIn0seyJpZCI6IkRSLTgwMmJhZjA5LTIyMTEtNGExMS05ODFjLTVkYTEyZDllNDc1OSIsIm5hbWUiOiJKaW1lbmV6Iiwic3BlY2lhbHR5IjoiRG9jdG9yIiwicHJhY3RpY2VUeXBlIjoiaW5kZXBlbmRlbnQiLCJjbGluaWNJZCI6bnVsbCwidmVyaWZpY2F0aW9uU3RhdHVzIjoicGVuZGluZyJ9LHsiaWQiOiJEUi04NTNjZTE1Yi0xNzA0LTRiMmYtOWUyZC1iZDU1MWVlMGU5NzIiLCJuYW1lIjoiUGF0cmljaW8gUGFyb2RpIiwic3BlY2lhbHR5IjoiQ2lydWphbm8iLCJwcmFjdGljZVR5cGUiOiJjbGluaWMiLCJjbGluaWNJZCI6IkNMLTAzIiwidmVyaWZpY2F0aW9uU3RhdHVzIjoicGVuZGluZyJ9LHsiaWQiOiJEUi04YjFkM2QzMS0xZmE3LTQyZWEtOTA3NS1iOGVlZDI4ZTZjYzEiLCJuYW1lIjoiWWF6aWQgU2FpZCBhIiwic3BlY2lhbHR5IjoiUGVkaWF0cmEiLCJwcmFjdGljZVR5cGUiOiJpbmRlcGVuZGVudCIsImNsaW5pY0lkIjpudWxsLCJ2ZXJpZmljYXRpb25TdGF0dXMiOiJwZW5kaW5nIn0seyJpZCI6IkRSLWZmZmViODUxLTE0NjYtNDJjYi05NDk1LTA4ZDY4MzA0OGVhMiIsIm5hbWUiOiJWYWxlcmlhIE1lbmRvemEgQ2FzdHJvIiwic3BlY2lhbHR5IjoiQXVkaW9tZXRyaWEiLCJwcmFjdGljZVR5cGUiOiJpbmRlcGVuZGVudCIsImNsaW5pY0lkIjpudWxsLCJ2ZXJpZmljYXRpb25TdGF0dXMiOiJwZW5kaW5nIn1d",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/json",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 384,
+      "openapi_operation_id": "doctors",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-05",
+      "name": "IAM: current user without session",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/users/me",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/users/me",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 401,
+      "checked_at": "2026-11-28T22:05:12.504529+00:00",
+      "http_status": 401,
+      "reason": "Unauthorized",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/users/me",
+      "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}",
+      "body_encoding": "iso-8859-1",
+      "raw_body_base64": "eyJzdGF0dXMiOjQwMSwiZGV0YWlsIjoiRGViZXMgaW5pY2lhciBzZXNp824uIn0=",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/problem+json;charset=ISO-8859-1",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 203,
+      "openapi_operation_id": "me",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-06",
+      "name": "Care: alerts without session",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/alerts",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/alerts",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 401,
+      "checked_at": "2026-11-28T22:05:12.510152+00:00",
+      "http_status": 401,
+      "reason": "Unauthorized",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/alerts",
+      "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}",
+      "body_encoding": "iso-8859-1",
+      "raw_body_base64": "eyJzdGF0dXMiOjQwMSwiZGV0YWlsIjoiRGViZXMgaW5pY2lhciBzZXNp824uIn0=",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/problem+json;charset=ISO-8859-1",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 192,
+      "openapi_operation_id": "alerts",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-07",
+      "name": "Care: records without session",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/records",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/records",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 401,
+      "checked_at": "2026-11-28T22:05:12.590211+00:00",
+      "http_status": 401,
+      "reason": "Unauthorized",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/records",
+      "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}",
+      "body_encoding": "iso-8859-1",
+      "raw_body_base64": "eyJzdGF0dXMiOjQwMSwiZGV0YWlsIjoiRGViZXMgaW5pY2lhciBzZXNp824uIn0=",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/problem+json;charset=ISO-8859-1",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 193,
+      "openapi_operation_id": "records",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-08",
+      "name": "Care: patients without session",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/patients",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/patients",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 401,
+      "checked_at": "2026-11-28T22:05:12.592081+00:00",
+      "http_status": 401,
+      "reason": "Unauthorized",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/patients",
+      "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}",
+      "body_encoding": "iso-8859-1",
+      "raw_body_base64": "eyJzdGF0dXMiOjQwMSwiZGV0YWlsIjoiRGViZXMgaW5pY2lhciBzZXNp824uIn0=",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:11 GMT",
+        "Content-Type": "application/problem+json;charset=ISO-8859-1",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 193,
+      "openapi_operation_id": "patients",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-09",
+      "name": "IAM: empty sign-in body",
+      "environment": "public-render",
+      "method": "POST",
+      "path": "/api/v1/auth/sign-in",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/auth/sign-in",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0",
+        "Content-Type": "application/json"
+      },
+      "request_body": {},
+      "expected_status": 400,
+      "checked_at": "2026-11-28T22:05:12.702493+00:00",
+      "http_status": 400,
+      "reason": "Bad Request",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/auth/sign-in",
+      "body": "{\"detail\":\"email: must not be blank; password: must not be blank\",\"instance\":\"/api/v1/auth/sign-in\",\"status\":400,\"title\":\"Bad Request\"}",
+      "body_encoding": "utf-8",
+      "raw_body_base64": "eyJkZXRhaWwiOiJlbWFpbDogbXVzdCBub3QgYmUgYmxhbms7IHBhc3N3b3JkOiBtdXN0IG5vdCBiZSBibGFuayIsImluc3RhbmNlIjoiL2FwaS92MS9hdXRoL3NpZ24taW4iLCJzdGF0dXMiOjQwMCwidGl0bGUiOiJCYWQgUmVxdWVzdCJ9",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:12 GMT",
+        "Content-Type": "application/problem+json",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 209,
+      "openapi_operation_id": "signIn",
+      "openapi_response_codes": [
+        "200"
+      ]
+    },
+    {
+      "id": "API-10",
+      "name": "Providers: invalid demonstration license",
+      "environment": "public-render",
+      "method": "GET",
+      "path": "/api/v1/medical-registry/AUDIT-NOT-A-LICENSE",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/medical-registry/AUDIT-NOT-A-LICENSE",
+      "request_headers": {
+        "Accept": "application/json",
+        "User-Agent": "VitaLink-documentation-check/1.0"
+      },
+      "request_body": null,
+      "expected_status": 400,
+      "checked_at": "2026-11-28T22:05:12.707341+00:00",
+      "http_status": 400,
+      "reason": "Bad Request",
+      "final_url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/medical-registry/AUDIT-NOT-A-LICENSE",
+      "body": "{\"detail\":\"El número de colegiatura no es válido.\",\"instance\":\"/api/v1/medical-registry/AUDIT-NOT-A-LICENSE\",\"status\":400,\"title\":\"Bad Request\"}",
+      "body_encoding": "utf-8",
+      "raw_body_base64": "eyJkZXRhaWwiOiJFbCBuw7ptZXJvIGRlIGNvbGVnaWF0dXJhIG5vIGVzIHbDoWxpZG8uIiwiaW5zdGFuY2UiOiIvYXBpL3YxL21lZGljYWwtcmVnaXN0cnkvQVVESVQtTk9ULUEtTElDRU5TRSIsInN0YXR1cyI6NDAwLCJ0aXRsZSI6IkJhZCBSZXF1ZXN0In0=",
+      "response_headers": {
+        "Date": "Sat, 28 Nov 2026 22:05:12 GMT",
+        "Content-Type": "application/problem+json",
+        "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate"
+      },
+      "outcome": "matched",
+      "elapsed_ms": 194,
+      "openapi_operation_id": "find",
+      "openapi_response_codes": [
+        "200"
+      ]
+    }
+  ]
+}

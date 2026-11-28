@@ -80,7 +80,7 @@ US-25 & Modo de uso extremadamente simple & Como adulto mayor, quiero operar la 
 
 US-26 & Pedir ayuda rápido en una urgencia & Como adulto mayor, quiero un botón de pánico virtual, para pedir ayuda inmediata sin tener que explicar mi situación. & \textbf{Given:} un adulto mayor con la app abierta.\newline \textbf{When:} presiona el botón de SOS.\newline \textbf{Then:} el sistema genera una alerta de prioridad crítica (Prioridad 1) y notifica a médicos y familiares simultáneamente. & EP-03 \newline BG-03 \newline IM-03 \\ \hline
 
-EP-04 & Plataforma de Datos y Alertas (API) & Sostener con datos confiables y trazables el flujo Sentir $\rightarrow$ Analizar $\rightarrow$ Actuar entre wearables, backend e IA. & --- & --- \\ \hline
+EP-04 & Plataforma de Datos y Alertas (API) & Sostener con datos confiables y trazables el flujo Sentir $\rightarrow$ Analizar $\rightarrow$ Actuar entre la aplicación web y el backend. & --- & --- \\ \hline
 
 TS-01 & Ingesta de Telemetría Biométrica & Como Developer, quiero un endpoint que reciba Telemetría Biométrica y genere una alerta automáticamente cuando el valor se desvíe de la Línea Base, para automatizar el triaje clínico. Habilita: US-18, US-19, US-22. & \textbf{Given:} un payload válido con frecuencia cardíaca.\newline \textbf{When:} se envía \texttt{POST /api/v1/telemetry}.\newline \textbf{Then:} el sistema responde 201 y, si hay desviación, crea un registro en la tabla de alertas. & EP-04 \newline BG-03 \newline IM-03 \\ \hline
 

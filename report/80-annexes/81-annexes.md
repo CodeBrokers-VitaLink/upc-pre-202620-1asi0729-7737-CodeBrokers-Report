@@ -20,3 +20,21 @@ Los archivos editables de las figuras de 4.6 a 4.8 se conservan en `assets/diagr
 ## Anexo B. Videos de Exposiciones
 
 La relación de videos de exposición académica en Microsoft Stream o Clipchamp está pendiente de los enlaces autorizados de las entregas. El video de navegación del prototipo y los videos About-the-Product y About-the-Team se referencian en 4.5, 5.4 y 6.2, respectivamente.
+
+
+\newpage
+
+## Anexo C. Registro audiovisual de validación
+
+Los enlaces siguientes corresponden a los registros de 5.3.2. Los intervalos se calcularon a partir del inicio y la duración declarados; no se comprobaron mediante reproducción directa. Una respuesta HTTP 200 de OneDrive acredita acceso a su página, no visualización del video ni duración correcta.
+
+| ID / participante | Fecha consignada | Inicio / duración / fin declarado | Grabación y acceso HTTP del 28/11/2026 |
+|---|---|---|---|
+| V-SAM: Samir Choquehuanca Miranda | 10/11/2026 | 14:45 / 10:00 / 24:45 | [Abrir grabación](https://1drv.ms/v/c/9e13d0eade016b07/IQAqH7X7AYghQ47YV-ZZ7aDXAZGFm_isOtLDK3q0cBdUYrs?e=QaZCrS). Página HTTP 200; reproducción sin verificar. |
+| V-WAL: Walter Junior Navarro | 10/11/2026 | 00:00 / 14:44 / 14:44 | [Abrir grabación](https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8). Página HTTP 200; reproducción sin verificar. |
+| V-JES: Jesus Arrollo | 10/11/2026 | 24:46 / 09:53 / 34:39 | [Abrir grabación](https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8). Página HTTP 200; reproducción sin verificar. |
+| V-FAT: Fatima Flores Almonacid | 10/11/2026, indicada para reconstrucción de ficha | 00:00 / 06:35 / 06:35 | [Abrir grabación](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQAJFavVDORkSraHA3bw9rVTAXQ_TWlbOHQPbGsZiEqWq5s?e=EpfTOw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D). Redirige a inicio de sesión. |
+
+Los tiempos de esta tabla son posiciones dentro del video, no horas del día. Los tres registros familiares apuntan al mismo archivo; deben comprobarse los tramos antes de usarlos como evidencia individual. La disponibilidad de un enlace no acredita el consentimiento de publicación, la identidad, la asistencia o la ejecución de una tarea.
+
+La edición final del video About-the-Product referida en 5.4 mantiene como pauta una duración de uno a tres minutos; ese producto audiovisual es distinto de las grabaciones completas de validación aquí relacionadas.
