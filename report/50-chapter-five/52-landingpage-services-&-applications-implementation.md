@@ -640,9 +640,9 @@ La imagen representa a los cinco integrantes del grupo; no es una captura de la 
 
 1. Trabajar TS-02, TS-04, TS-05 y TS-11 como alcance comprometido del Sprint 3, con un total de 13 SP.
 2. Orientar el trabajo al listado de alertas, la transición de estados, el registro de observaciones y el control de acceso a los datos de salud.
-3. Centralizar la coordinación de la reunión, el registro de acuerdos y la verificación del cumplimiento de las historias en Yazid Said Conde.
+3. Mantener la coordinación de la reunión y el registro de acuerdos en Yazid Said Conde, con participación del equipo de backend y frontend en la verificación del cumplimiento de las historias.
 
-Yazid Said Conde, responsable de verificar el cumplimiento, confirmó que se terminaron las cuatro historias comprometidas. El cierre comunicado por el equipo y su trazabilidad técnica se registran en 5.2.3.3. La confirmación del responsable se distingue de los resultados de pruebas reproducibles adjuntos al informe.
+Yazid Said Conde, coordinador de la verificación conjunta del equipo, confirmó que se terminaron las cuatro historias comprometidas. El cierre comunicado por el equipo y su trazabilidad técnica se registran en 5.2.3.3. La confirmación del responsable se distingue de los resultados de pruebas reproducibles adjuntos al informe.
 
 Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso por rol y vínculo con el paciente: HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno. Estos criterios permiten contrastar el resultado comunicado con la evidencia técnica y de pruebas.
 
@@ -659,19 +659,23 @@ El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según
 
 **Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
 
-**Coordinación de la reunión, acuerdos y verificación del cumplimiento:** Yazid Said Conde (BL4Z3K4D). Los cinco integrantes participaron en la reunión de planificación mediante Microsoft Teams, según la confirmación del coordinador registrada en 5.2.3.1.
+**Coordinación de la reunión y acuerdos:** Yazid Said Conde (BL4Z3K4D). **Verificación del cumplimiento:** participación conjunta de los cinco integrantes, con coordinación de Yazid. Los cinco integrantes participaron en la reunión de planificación mediante Microsoft Teams, según la confirmación del coordinador registrada en 5.2.3.1.
 
 #### 5.2.3.3. Sprint Backlog 3
 
 **Alcance y cierre comunicado:** el equipo comprometió TS-02, TS-04, TS-05 y TS-11 (13 SP). Yazid Said Conde confirmó que las cuatro historias fueron terminadas. La siguiente tabla registra ese resultado por historia, según la declaración del coordinador.
 
-| Story Id | Historia comprometida | SP | Estado comunicado | Responsable de verificar el cumplimiento |
+| Story Id | Historia comprometida | SP | Estado comunicado | Equipo de verificación |
 |---|---|---:|---|---|
-| TS-02 | Listado de alertas | 3 | Terminada | Yazid Said Conde |
-| TS-04 | Transición de estado de una alerta | 3 | Terminada | Yazid Said Conde |
-| TS-05 | Observaciones sobre una alerta | 2 | Terminada | Yazid Said Conde |
-| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada | Yazid Said Conde |
-| **Total** | **4 de 4 historias comprometidas** | **13** | **Terminadas, según confirmación del responsable.** | **Yazid Said Conde** |
+| TS-02 | Listado de alertas | 3 | Terminada | Equipo CodeBrokers |
+| TS-04 | Transición de estado de una alerta | 3 | Terminada | Equipo CodeBrokers |
+| TS-05 | Observaciones sobre una alerta | 2 | Terminada | Equipo CodeBrokers |
+| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada | Equipo CodeBrokers |
+| **Total** | **4 de 4 historias comprometidas** | **13** | **Terminadas, según confirmación del coordinador.** | **Equipo CodeBrokers** |
+
+**Integrantes del equipo de verificación:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli. Yazid coordina el seguimiento y comunica el cierre; la responsabilidad de revisión se comparte con el equipo de backend y frontend, conforme a la aclaración del coordinador.
+
+La participación por áreas se describe en 5.2.3.2 y los aportes de implementación se relacionan con los PR y commits de 5.2.3.4. Esa evidencia fundamenta el contexto técnico de la revisión conjunta, sin atribuir a cada autor la ejecución de pruebas que no estén documentadas.
 
 **Trazabilidad documental del cierre**
 
@@ -682,7 +686,7 @@ El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según
 | TS-05 | Backend PR #4, commit `ef9c516`. | Registro de observaciones e historial de intervenciones descritos en 5.2.3.6. |
 | TS-11 | Backend PR #3, commits `1505a3d` y `b0d0d7b`; PR #4 para el contexto Care. | Sesiones bearer, seguridad y acceso a registros de cuidado. |
 
-**Fuente del estado:** confirmación directa de Yazid Said Conde como responsable de verificar el cumplimiento de las cuatro historias. Los PR y commits aportan evidencia de implementación; sus descripciones no sustituyen los resultados de cada escenario de aceptación.
+**Fuente del estado:** confirmación directa de Yazid Said Conde como coordinador de la verificación compartida con el equipo para las cuatro historias. Los PR y commits aportan evidencia de implementación; sus descripciones no sustituyen los resultados de cada escenario de aceptación.
 
 **Desglose técnico para contraste:** la tabla de tareas que sigue conserva las referencias locales `S3-P01` a `S3-P08`; no son identificadores de Trello. No se proporcionaron las asignaciones individuales, las horas ni los estados de esas tareas. Por ello, se mantiene su carácter de propuesta de desglose y verificación, separado del cierre de historias confirmado por el equipo.
 
