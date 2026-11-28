@@ -1312,6 +1312,35 @@ Se realizo el despliegue mediante Docker, persistencia utilizando TiDB Cloud y v
 
 ### 5.2.4. Sprint 4
 
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Se revisaron las ramas `main` del [frontend (53badd4)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/53badd467edd274128be7d89b087023b05e2eccd) y del [backend (006d93c)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c1a01b1d58428956f0cd87abe5f6206426). Los commits identifican los cambios de cada componente.
+
+| Cambio | Implementación revisada | Evidencia en GitHub |
+|---|---|---|
+| Observaciones médicas y avisos | Angular permite registrar observaciones desde la ficha del paciente y consultar los avisos del usuario. Spring Boot expone las operaciones de registro, consulta, atención y lectura. | Frontend [c47a329](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/c47a329), [PR #8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/8). Backend [7d77b42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42), [PR #8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8). |
+| Validación del registro médico | El formulario consulta la colegiatura. El backend compara el número y el nombre con un catálogo ficticio versionado en JSON antes de crear la cuenta. | Frontend [c47a329](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/c47a329). Backend [7d77b42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42). |
+| Organización de los servicios | El backend separa comandos y consultas de observaciones, persistencia JPA y adaptadores de correo y catálogo. | Backend [a99d9a4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4). |
+| Compatibilidad con TiDB | Se ajustó la consulta de bloqueo del paciente que se ejecuta al guardar una observación. | Backend [3184565](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/3184565), integrado en `main` mediante [006d93c](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c). |
+
+El frontend se integró a `main` mediante el [PR #9](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/9). El [PR #9 del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/9) integró la implementación antes del ajuste de TiDB. Los alcances de ejecución y despliegue se registran en 5.2.4.5 y 5.2.4.7.
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+El 28/11/2026 se probó la aplicación desplegada en Render. Se registraron un médico independiente y un familiar vinculados al mismo paciente ficticio, con cuatro mediciones simuladas.
+
+| Caso | Acción | Resultado observado |
+|---|---|---|
+| E4-01 · Entrada a la aplicación | Desde la landing, abrir «Unirme como proveedor» en Médicos y «Comenzar ahora» en Familiares. | Ambos botones abrieron la raíz de la aplicación en Render, que presenta «Iniciar sesión». |
+| E4-02 · Catálogo médico | En [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html), abrir `GET /api/v1/medical-registry` y ejecutar con `Try it out`. | HTTP 200. El JSON devolvió cinco registros con los campos `professionalLicense` y `name`. El catálogo es ficticio. |
+| E4-03 · Acceso por rol | Validar la colegiatura ficticia, registrar las cuentas e iniciar sesión por separado. | El médico accedió a `/doctor/dashboard` y encontró al paciente en «Pacientes asignados». El familiar accedió a `/family/dashboard` y vio el mismo paciente. |
+| E4-04 · Envío y consulta de una observación | En la ficha del paciente, ingresar «Prueba de Sprint 4: observación ficticia para verificar persistencia.» y pulsar «Enviar observación». Recargar el panel familiar. | El panel médico confirmó el envío. El familiar vio el texto y un aviso interno. La consulta autenticada `GET /api/v1/patients/{id}/observations` devolvió HTTP 200 y el texto guardado. |
+| E4-05 · Atención y persistencia | Pulsar «Marcar paciente como atendido» desde la ficha médica. Volver a iniciar sesión como familiar, recargar su panel y repetir la consulta. | El familiar siguió viendo el texto y el estado «Atendido». El nuevo GET devolvió HTTP 200 con el mismo ID y el campo `attendedAt` registrado. |
+
+La [evidencia HTTP de la consulta](../../docs/api/sprint4-observation-results.json) conserva las respuestas de antes y después de marcar la revisión como atendida. El ID de la observación fue `4a91b3c0-5001-4c49-8c67-26b56845ad2a`. Se registró a las 6:49 p. m. y pasó a atendida a las 6:50 p. m. (hora de Lima).
+
+La aplicación confirmó las dos escrituras en pantalla. Los códigos HTTP registrados corresponden a las consultas ejecutadas en Swagger. El correo figuró en cola en la interfaz y su entrega queda sin verificar. El contrato de las operaciones se detalla en 5.2.4.6.
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 El contrato de la API de VitaLink incorpora el registro de observaciones médicas, las notificaciones por destinatario y el catálogo ficticio de colegiaturas. La revisión cotejó los controllers, resources, servicios y configuración de seguridad del Backend. La integración de estas funciones se identifica en los commits [7d77b42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42) y [a99d9a4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4), incluidos mediante el [PR 8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8). El Anexo A identifica la revisión completa.
@@ -1401,3 +1430,33 @@ caption{Respuesta sin sesión para el perfil IAM, evidencia histórica de 5.2.3.
 end{figure}
 
 Como ejemplo de forma del contrato para Care, un `GET /notifications` autenticado sin avisos devuelve el arreglo vacío `[]`. Cada elemento, cuando existe, referencia una observación e indica `readAt` y `emailStatus`. Este ejemplo se deduce del tipo de retorno del controller y no es una respuesta capturada. La vigencia de la documentación publicada para el release y las capturas de las operaciones nuevas quedan por confirmar.
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+| Producto | Enlace final | Verificación pública del 28/11/2026 |
+|---|---|---|
+| Landing Page | [GitHub Pages](https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/) | Cargó la portada y permitió cambiar al segmento Familiares. Los botones principales de ambos segmentos abrieron el inicio de sesión común. |
+| Frontend Web Application | [Render](https://vitalink-frontend-963x.onrender.com/) | Cargó «Iniciar sesión». Se ejecutaron el registro y el recorrido con los roles médico y familiar, incluida la recarga del panel (E4-03 a E4-05). |
+| Backend RESTful API | [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) · [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs) | Swagger cargó el contrato VitaLink API 1.0.0 y mostró las rutas de observaciones, notificaciones y catálogo médico. La consulta pública del catálogo devolvió HTTP 200 (E4-02). |
+
+Los accesos desde la landing convergen en la misma pantalla pública. Los paneles por rol se abren después de la autenticación.
+
+##### Capturas de referencia del producto
+
+La navegación actual desde la landing se comprobó en un navegador de escritorio a 1280 × 720 px. La matriz responsive de cinco tamaños se conserva en 5.2.3.7. Las figuras de referencia ilustran la [landing móvil](../../assets/landing-responsive-390x844.png) y el [inicio de sesión](../../assets/Frontend_login.png).
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.34\linewidth]{assets/landing-responsive-390x844.png}
+\caption{Landing Page, vista Médicos a 390 × 844 px (captura de 5.2.3.7).}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/Frontend_login.png}
+\caption{VitaLink, pantalla pública de inicio de sesión (captura de referencia).}
+\end{figure}
+```
