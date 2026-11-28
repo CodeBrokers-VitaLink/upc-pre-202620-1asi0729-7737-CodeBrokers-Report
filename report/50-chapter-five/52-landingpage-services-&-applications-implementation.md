@@ -648,19 +648,16 @@ Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
-La matriz incluye a los cinco integrantes con los usernames registrados en los Sprints anteriores. **L** indica liderazgo confirmado y **C** colaboración confirmada; las celdas vacías indican asignación pendiente de evidencia para Sprint 3. El encargo de corrección documental identifica a Kirk como responsable de esta actualización del Report, pero no demuestra un acuerdo de liderazgo de Sprint 3.
+El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según la aclaración del coordinador. La colaboración se registra a nivel de equipo en estas dos áreas.
 
-| Team Member | GitHub Username | Backend & Persistence | WebApp & API Integration | Alert Workflows | QA & Deployment | Sprint Documentation |
-|---|---|---|---|---|---|---|
-| Contreras Panuera, Fernando Fabrizio | FernSkibidi69 |  |  |  |  |  |
-| Martinez Gaona, Pablo | Delzekl |  |  |  |  |  |
-| Quiliano Motta, Kirk Douglas | Kirkcito |  |  |  |  | [PENDIENTE: confirmar L] |
-| Said Conde, Yazid | BL4Z3K4D |  |  |  |  |  |
-| Vargas Manchinelli, Deiby Juan | poluxbinPe |  |  |  |  |  |
+| Área de trabajo | Alcance desarrollado |
+|---|---|
+| **Backend** | Desarrollo de los servicios REST de VitaLink: autenticación, acceso a datos de salud, consulta de alertas, cambios de estado y registro de observaciones. |
+| **Frontend** | Desarrollo de las interfaces de la aplicación web para familiares y profesionales de salud y su conexión con los servicios del backend. |
 
-**Coordinación confirmada:** Yazid Said Conde coordinó la reunión de Microsoft Teams y registró los acuerdos; participaron los cinco integrantes. Esta función no determina por sí sola la distribución de los módulos técnicos de la matriz.
+**Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
 
-La distribución L/C requiere el acta, las tarjetas asignadas o PRs asociados inequívocamente al Sprint 3. Los PRs técnicos consultados identifican módulos y cambios, pero no acreditan por sí solos el reparto de responsabilidades de esta ceremonia. El trabajo documental de Kirk queda identificado como responsabilidad de este encargo, pendiente de ratificación como aspecto del Sprint.
+**Coordinación de la reunión y acuerdos:** Yazid Said Conde (BL4Z3K4D). Los cinco integrantes participaron en la reunión de planificación mediante Microsoft Teams, según la confirmación del coordinador registrada en 5.2.3.1.
 
 #### 5.2.3.3. Sprint Backlog 3
 
