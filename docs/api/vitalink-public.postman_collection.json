@@ -1,0 +1,761 @@
+{
+  "info": {
+    "name": "VitaLink public deployment evidence",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Real anonymous public responses. Only the public environment was executed. Localhost is a separate unexecuted environment. No credentials or tokens."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com"
+    }
+  ],
+  "item": [
+    {
+      "name": "API-01 Swagger UI",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "text/html"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/swagger-ui/index.html"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.205172+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "text/html"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/swagger-ui/index.html"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "<!-- HTML for static distribution bundle build -->\n<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <title>Swagger UI</title>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"./swagger-ui.css\" />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"index.css\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"./favicon-32x32.png\" sizes=\"32x32\" />\n    <link rel=\"icon\" type=\"image/png\" href=\"./favicon-16x16.png\" sizes=\"16x16\" />\n  </head>\n\n  <body>\n    <div id=\"swagger-ui\"></div>\n    <script src=\"./swagger-ui-bundle.js\" charset=\"UTF-8\"> </script>\n    <script src=\"./swagger-ui-standalone-preset.js\" charset=\"UTF-8\"> </script>\n    <script src=\"./swagger-initializer.js\" charset=\"UTF-8\"> </script>\n  </body>\n</html>\n"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-02 OpenAPI JSON",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/v3/api-docs"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.205619+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/v3/api-docs"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"openapi\":\"3.1.0\",\"info\":{\"title\":\"VitaLink API\",\"description\":\"IAM, Providers y Care. Datos de demostración; no representa un servicio de emergencias.\",\"version\":\"1.0.0\"},\"servers\":[{\"url\":\"https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com\",\"description\":\"Generated server url\"}],\"paths\":{\"/api/v1/records\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"records\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/RecordResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"createRecord\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreateRecordResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RecordResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"patients\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/PatientResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"createPatient\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreatePatientResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/PatientResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients/{id}/observations\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"list\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/ObservationResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"create\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreateObservationResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/ObservationResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients/{id}/observations/{observationId}/attend\":{\"post\":{\"tags\":[\"Care\"],\"operationId\":\"attend\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}},{\"name\":\"observationId\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/ObservationResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/enrollment/families\":{\"post\":{\"tags\":[\"Enrollment\"],\"operationId\":\"register\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/RegisterFamilyResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/FamilyEnrollmentResource\"}}}}}}},\"/api/v1/care-relationships\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"relationships\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/RelationshipResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"invite\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/InvitePatientResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RelationshipResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/care-relationships/{id}/{decision}\":{\"post\":{\"tags\":[\"Care\"],\"operationId\":\"respond\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}},{\"name\":\"decision\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RelationshipResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/auth/sign-up\":{\"post\":{\"tags\":[\"IAM\"],\"operationId\":\"signUp\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/SignUpResource\"}}},\"required\":true},\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"object\"}}}}}}},\"/api/v1/auth/sign-out\":{\"post\":{\"tags\":[\"IAM\"],\"operationId\":\"signOut\",\"parameters\":[{\"name\":\"Authorization\",\"in\":\"header\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"204\":{\"description\":\"No Content\"}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/auth/sign-in\":{\"post\":{\"tags\":[\"IAM\"],\"operationId\":\"signIn\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/SignInResource\"}}},\"required\":true},\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/SessionResource\"}}}}}}},\"/api/v1/alerts\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"alerts\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]},\"post\":{\"tags\":[\"Care\"],\"operationId\":\"help\",\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/CreateHelpAlertResource\"}}},\"required\":true},\"responses\":{\"201\":{\"description\":\"Created\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/notifications/{id}/read\":{\"patch\":{\"tags\":[\"Care\"],\"operationId\":\"read\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/NotificationResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/alerts/{id}\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"alert\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]},\"patch\":{\"tags\":[\"Care\"],\"operationId\":\"update\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"requestBody\":{\"content\":{\"application/json\":{\"schema\":{\"$ref\":\"#/components/schemas/ChangeAlertStatusResource\"}}},\"required\":true},\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/AlertResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/users/{id}\":{\"get\":{\"tags\":[\"IAM\"],\"operationId\":\"byId\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/UserResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/users/me\":{\"get\":{\"tags\":[\"IAM\"],\"operationId\":\"me\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/UserResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/patients/{id}\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"patient\",\"parameters\":[{\"name\":\"id\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/PatientResource\"}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/notifications\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"list_1\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/NotificationResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/medical-registry\":{\"get\":{\"tags\":[\"Medical registry (fictional)\"],\"operationId\":\"list_2\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/RegisteredDoctorResource\"}}}}}}}},\"/api/v1/medical-registry/{license}\":{\"get\":{\"tags\":[\"Medical registry (fictional)\"],\"operationId\":\"find\",\"parameters\":[{\"name\":\"license\",\"in\":\"path\",\"required\":true,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"$ref\":\"#/components/schemas/RegisteredDoctorResource\"}}}}}}},\"/api/v1/measurementRanges\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"ranges\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/MeasurementRangeResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/interventions\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"interventions\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/InterventionResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}},\"/api/v1/doctors\":{\"get\":{\"tags\":[\"Providers\"],\"operationId\":\"doctors\",\"parameters\":[{\"name\":\"practiceType\",\"in\":\"query\",\"required\":false,\"schema\":{\"type\":\"string\"}},{\"name\":\"clinicId\",\"in\":\"query\",\"required\":false,\"schema\":{\"type\":\"string\"}}],\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/DoctorResource\"}}}}}}}},\"/api/v1/clinics\":{\"get\":{\"tags\":[\"Providers\"],\"operationId\":\"clinics\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/ClinicResource\"}}}}}}}},\"/api/v1/caregivers\":{\"get\":{\"tags\":[\"Care\"],\"operationId\":\"caregivers\",\"responses\":{\"200\":{\"description\":\"OK\",\"content\":{\"*/*\":{\"schema\":{\"type\":\"array\",\"items\":{\"$ref\":\"#/components/schemas/CaregiverResource\"}}}}}},\"security\":[{\"bearerAuth\":[]}]}}},\"components\":{\"schemas\":{\"CreateRecordResource\":{\"type\":\"object\",\"properties\":{\"patientId\":{\"type\":\"string\",\"minLength\":1},\"type\":{\"type\":\"string\",\"minLength\":1},\"value\":{},\"unit\":{\"type\":\"string\",\"maxLength\":30,\"minLength\":0},\"note\":{\"type\":\"string\",\"maxLength\":2000,\"minLength\":0}},\"required\":[\"patientId\",\"type\",\"value\"]},\"RecordResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"type\":{\"type\":\"string\"},\"value\":{},\"unit\":{\"type\":\"string\"},\"recordedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"origin\":{\"type\":\"string\"},\"providerId\":{\"type\":\"string\"},\"providerName\":{\"type\":\"string\"},\"note\":{\"type\":\"string\"}}},\"CreatePatientResource\":{\"type\":\"object\",\"properties\":{\"givenName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"age\":{\"type\":\"integer\",\"format\":\"int32\",\"maximum\":120,\"minimum\":0},\"location\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyIds\":{\"type\":\"array\",\"items\":{\"type\":\"string\",\"minLength\":1},\"minItems\":1,\"uniqueItems\":true}},\"required\":[\"familyIds\",\"familyName\",\"givenName\",\"location\"]},\"PatientResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"givenName\":{\"type\":\"string\"},\"familyName\":{\"type\":\"string\"},\"age\":{\"type\":\"integer\",\"format\":\"int32\"},\"location\":{\"type\":\"string\"},\"providerId\":{\"type\":\"string\"},\"familyIds\":{\"type\":\"array\",\"items\":{\"type\":\"string\"},\"uniqueItems\":true},\"lastRecordAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"outdated\":{\"type\":\"boolean\"},\"hospital\":{\"type\":\"string\"},\"userId\":{\"type\":\"string\"},\"familyDisplayName\":{\"type\":\"string\"}}},\"CreateObservationResource\":{\"type\":\"object\",\"properties\":{\"text\":{\"type\":\"string\",\"maxLength\":2000,\"minLength\":0}},\"required\":[\"text\"]},\"ObservationResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\"},\"doctorName\":{\"type\":\"string\"},\"text\":{\"type\":\"string\"},\"createdAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"attendedAt\":{\"type\":\"string\",\"format\":\"date-time\"}}},\"InitialVitalSignsResource\":{\"type\":\"object\",\"properties\":{\"heartRate\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":300,\"minimum\":20},\"oxygen\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":100,\"minimum\":1},\"glucose\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":1000,\"minimum\":20},\"systolic\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":300,\"minimum\":40},\"diastolic\":{\"type\":\"number\",\"format\":\"double\",\"maximum\":200,\"minimum\":20}},\"required\":[\"diastolic\",\"glucose\",\"heartRate\",\"oxygen\",\"systolic\"]},\"PatientEnrollmentResource\":{\"type\":\"object\",\"properties\":{\"givenName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"age\":{\"type\":\"integer\",\"format\":\"int32\",\"maximum\":120,\"minimum\":0},\"location\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"familyDisplayName\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"serviceType\":{\"type\":\"string\",\"minLength\":1,\"pattern\":\"clinic|independent\"},\"clinicId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\",\"minLength\":1},\"consent\":{\"type\":\"boolean\"},\"initialVitals\":{\"$ref\":\"#/components/schemas/InitialVitalSignsResource\"}},\"required\":[\"age\",\"consent\",\"doctorId\",\"familyName\",\"givenName\",\"initialVitals\",\"location\",\"serviceType\"]},\"RegisterFamilyResource\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"email\":{\"type\":\"string\",\"format\":\"email\",\"maxLength\":200,\"minLength\":0},\"password\":{\"type\":\"string\",\"maxLength\":72,\"minLength\":8},\"phone\":{\"type\":\"string\",\"maxLength\":30,\"minLength\":0},\"patient\":{\"$ref\":\"#/components/schemas/PatientEnrollmentResource\"}},\"required\":[\"email\",\"name\",\"password\",\"patient\",\"phone\"]},\"FamilyEnrollmentResource\":{\"type\":\"object\",\"properties\":{\"userId\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"}}},\"InvitePatientResource\":{\"type\":\"object\",\"properties\":{\"patientId\":{\"type\":\"string\",\"minLength\":1}},\"required\":[\"patientId\"]},\"RelationshipResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\"},\"doctorName\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"invitedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"expiresAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"acceptedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"endedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"authorizedByUserId\":{\"type\":\"string\"}}},\"SignUpResource\":{\"type\":\"object\",\"properties\":{\"name\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"email\":{\"type\":\"string\",\"format\":\"email\",\"maxLength\":200,\"minLength\":0},\"password\":{\"type\":\"string\",\"maxLength\":72,\"minLength\":8},\"role\":{\"type\":\"string\",\"minLength\":1,\"pattern\":\"doctor|family|patient\"},\"phone\":{\"type\":\"string\",\"maxLength\":30,\"minLength\":0},\"specialty\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"professionalLicense\":{\"type\":\"string\",\"maxLength\":10,\"minLength\":0},\"practiceType\":{\"type\":\"string\"},\"clinicId\":{\"type\":\"string\"},\"doctorId\":{\"type\":\"string\"},\"serviceType\":{\"type\":\"string\"},\"age\":{\"type\":\"integer\",\"format\":\"int32\",\"maximum\":120,\"minimum\":0},\"location\":{\"type\":\"string\",\"maxLength\":100,\"minLength\":0},\"consent\":{\"type\":\"boolean\"}},\"required\":[\"email\",\"name\",\"password\",\"phone\",\"role\"]},\"SignInResource\":{\"type\":\"object\",\"properties\":{\"email\":{\"type\":\"string\",\"format\":\"email\",\"minLength\":1},\"password\":{\"type\":\"string\",\"maxLength\":72,\"minLength\":0}},\"required\":[\"email\",\"password\"]},\"SessionResource\":{\"type\":\"object\",\"properties\":{\"token\":{\"type\":\"string\"},\"tokenType\":{\"type\":\"string\"},\"expiresAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"user\":{\"$ref\":\"#/components/schemas/UserResource\"}}},\"UserResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"email\":{\"type\":\"string\"},\"role\":{\"type\":\"string\"},\"phone\":{\"type\":\"string\"},\"hospital\":{\"type\":\"string\"},\"practiceType\":{\"type\":\"string\"},\"clinicId\":{\"type\":\"string\"},\"specialty\":{\"type\":\"string\"},\"professionalLicense\":{\"type\":\"string\"}}},\"CreateHelpAlertResource\":{\"type\":\"object\",\"properties\":{\"patientId\":{\"type\":\"string\",\"minLength\":1}},\"required\":[\"patientId\"]},\"AlertResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"type\":{\"type\":\"string\"},\"severity\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"raisedAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"recordId\":{\"type\":\"string\"},\"version\":{\"type\":\"integer\",\"format\":\"int64\"}}},\"NotificationResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"recipientId\":{\"type\":\"string\"},\"observationId\":{\"type\":\"string\"},\"patientId\":{\"type\":\"string\"},\"doctorName\":{\"type\":\"string\"},\"createdAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"readAt\":{\"type\":\"string\",\"format\":\"date-time\"},\"emailStatus\":{\"type\":\"string\"},\"emailAttempts\":{\"type\":\"integer\",\"format\":\"int32\"}}},\"ChangeAlertStatusResource\":{\"type\":\"object\",\"properties\":{\"status\":{\"type\":\"string\",\"enum\":[\"PENDING\",\"IN_REVIEW\",\"ATTENDED\"]},\"note\":{\"type\":\"string\",\"maxLength\":2000,\"minLength\":0},\"expectedVersion\":{\"type\":\"integer\",\"format\":\"int64\"}},\"required\":[\"status\"]},\"RegisteredDoctorResource\":{\"type\":\"object\",\"properties\":{\"professionalLicense\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"}}},\"MeasurementRangeResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"unit\":{\"type\":\"string\"},\"normalMin\":{\"type\":\"number\",\"format\":\"double\"},\"normalMax\":{\"type\":\"number\",\"format\":\"double\"},\"dangerBelow\":{\"type\":\"number\",\"format\":\"double\"},\"dangerFrom\":{\"type\":\"number\",\"format\":\"double\"},\"dangerAtOrBelow\":{\"type\":\"number\",\"format\":\"double\"},\"systolic\":{\"$ref\":\"#/components/schemas/NumericRangeResource\"},\"diastolic\":{\"$ref\":\"#/components/schemas/NumericRangeResource\"}}},\"NumericRangeResource\":{\"type\":\"object\",\"properties\":{\"normalMin\":{\"type\":\"number\",\"format\":\"double\"},\"normalMax\":{\"type\":\"number\",\"format\":\"double\"},\"dangerBelow\":{\"type\":\"number\",\"format\":\"double\"},\"dangerFrom\":{\"type\":\"number\",\"format\":\"double\"},\"dangerAtOrBelow\":{\"type\":\"number\",\"format\":\"double\"}}},\"InterventionResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"alertId\":{\"type\":\"string\"},\"actorId\":{\"type\":\"string\"},\"actor\":{\"type\":\"string\"},\"role\":{\"type\":\"string\"},\"from\":{\"type\":\"string\"},\"to\":{\"type\":\"string\"},\"at\":{\"type\":\"string\",\"format\":\"date-time\"},\"note\":{\"type\":\"string\"}}},\"DoctorResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"specialty\":{\"type\":\"string\"},\"practiceType\":{\"type\":\"string\"},\"clinicId\":{\"type\":\"string\"},\"verificationStatus\":{\"type\":\"string\"}}},\"ClinicResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"}}},\"CaregiverResource\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"name\":{\"type\":\"string\"},\"phone\":{\"type\":\"string\"},\"email\":{\"type\":\"string\"},\"patientIds\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}}}}},\"securitySchemes\":{\"bearerAuth\":{\"type\":\"http\",\"scheme\":\"bearer\",\"bearerFormat\":\"opaque\"}}}}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-03 Providers: clinics",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/clinics"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.205932+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/clinics"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "[{\"id\":\"CL-01\",\"name\":\"Clínica Central\"},{\"id\":\"CL-02\",\"name\":\"Clínica San José\"},{\"id\":\"CL-03\",\"name\":\"Clínica Vida\"}]"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-04 Providers: doctors",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/doctors"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.206304+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/doctors"
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "[{\"id\":\"DR-09c05fba-ac55-42cd-9b15-a5fac94ed2cd\",\"name\":\"Yazid Said Conde\",\"specialty\":\"Cirujano\",\"practiceType\":\"clinic\",\"clinicId\":\"CL-01\",\"verificationStatus\":\"pending\"},{\"id\":\"DR-39f45db2-5e59-4ab9-824c-8b9c9c041cc7\",\"name\":\"Mario Irrivaren\",\"specialty\":\"Medicina\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-57bdf4e9-b231-47ae-8469-f31cddf7e8de\",\"name\":\"Yazid Juan Perez\",\"specialty\":\"Oculista\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-78496ff8-32fd-4d21-b2dd-b439b3840064\",\"name\":\"Camila Rojas\",\"specialty\":\"Geriatrica\",\"practiceType\":\"clinic\",\"clinicId\":\"CL-01\",\"verificationStatus\":\"pending\"},{\"id\":\"DR-802baf09-2211-4a11-981c-5da12d9e4759\",\"name\":\"Jimenez\",\"specialty\":\"Doctor\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-853ce15b-1704-4b2f-9e2d-bd551ee0e972\",\"name\":\"Patricio Parodi\",\"specialty\":\"Cirujano\",\"practiceType\":\"clinic\",\"clinicId\":\"CL-03\",\"verificationStatus\":\"pending\"},{\"id\":\"DR-8b1d3d31-1fa7-42ea-9075-b8eed28e6cc1\",\"name\":\"Yazid Said a\",\"specialty\":\"Pediatra\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"},{\"id\":\"DR-fffeb851-1466-42cb-9495-08d683048ea2\",\"name\":\"Valeria Mendoza Castro\",\"specialty\":\"Audiometria\",\"practiceType\":\"independent\",\"clinicId\":null,\"verificationStatus\":\"pending\"}]"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-05 IAM: current user without session",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/users/me"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.504529+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/users/me"
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/problem+json;charset=ISO-8859-1"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(401);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-06 Care: alerts without session",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/alerts"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.510152+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/alerts"
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/problem+json;charset=ISO-8859-1"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(401);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-07 Care: records without session",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/records"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.590211+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/records"
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/problem+json;charset=ISO-8859-1"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(401);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-08 Care: patients without session",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/patients"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.592081+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/patients"
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:11 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/problem+json;charset=ISO-8859-1"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"status\":401,\"detail\":\"Debes iniciar sesión.\"}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(401);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-09 IAM: empty sign-in body",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/sign-in",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.702493+00:00",
+          "originalRequest": {
+            "method": "POST",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/auth/sign-in",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:12 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/problem+json"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"detail\":\"email: must not be blank; password: must not be blank\",\"instance\":\"/api/v1/auth/sign-in\",\"status\":400,\"title\":\"Bad Request\"}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(400);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-10 Providers: invalid demonstration license",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "User-Agent",
+            "value": "VitaLink-documentation-check/1.0"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/medical-registry/AUDIT-NOT-A-LICENSE"
+      },
+      "response": [
+        {
+          "name": "Real public response 2026-11-28T22:05:12.707341+00:00",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "User-Agent",
+                "value": "VitaLink-documentation-check/1.0"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v1/medical-registry/AUDIT-NOT-A-LICENSE"
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Sat, 28 Nov 2026 22:05:12 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/problem+json"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, max-age=0, must-revalidate"
+            }
+          ],
+          "body": "{\"detail\":\"El número de colegiatura no es válido.\",\"instance\":\"/api/v1/medical-registry/AUDIT-NOT-A-LICENSE\",\"status\":400,\"title\":\"Bad Request\"}"
+        }
+      ],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP status\", function () {",
+              "  pm.response.to.have.status(400);",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

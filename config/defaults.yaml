@@ -48,6 +48,8 @@ input-files:
 
 # Aislamiento para evitar colisiones de IDs entre capitulos
 file-scope: true
+filters:
+  - scripts/pdf-links.lua
 
 # Motor PDF moderno con soporte nativo UTF-8
 pdf-engine: lualatex

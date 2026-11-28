@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-28T17:51:10.324277+00:00",
+  "method": "Anonymous HTTP GET; does not verify CTA behavior or authenticated flows",
+  "links": [
+    {
+      "url": "https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/",
+      "locations": [
+        "5.2.3.7"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/"
+    },
+    {
+      "url": "https://vitalink-frontend-963x.onrender.com/",
+      "locations": [
+        "5.2.3.7"
+      ],
+      "status": "reachable",
+      "http": 200,
+      "final_url": "https://vitalink-frontend-963x.onrender.com/"
+    },
+    {
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+      "locations": [
+        "5.2.3.7"
+      ],
+      "status": "unverified",
+      "error": "The read operation timed out",
+      "previous_attempt": {
+        "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+        "locations": [
+          "5.2.3.7"
+        ],
+        "status": "unverified",
+        "error": "The read operation timed out"
+      }
+    }
+  ]
+}

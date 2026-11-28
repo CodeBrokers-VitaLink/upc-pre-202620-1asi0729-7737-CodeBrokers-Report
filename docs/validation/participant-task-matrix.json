@@ -1,0 +1,199 @@
+{
+  "source": "Existing 5.3.2 summaries; no direct playback verification",
+  "legend": {
+    "R": "Behavior reported in existing record, not independently observed",
+    "C": "Participant comment paraphrased from existing summary"
+  },
+  "rows": [
+    {
+      "id": "S-01",
+      "participante": "Samir",
+      "tarea": "T01–T02",
+      "tipo": "C",
+      "resultado_reportado": "Comprendió la conexión entre adulto mayor, familia y personal de salud al explorar la presentación.",
+      "dificultad": "Sin dificultad específica consignada.",
+      "hallazgo_severidad": "—",
+      "decision": "Conservar la organización por audiencia; comprobar comprensión en una nueva sesión."
+    },
+    {
+      "id": "S-02",
+      "participante": "Samir",
+      "tarea": "T04–T05",
+      "tipo": "R",
+      "resultado_reportado": "El resumen registra que identificó a Carmen Morales y leyó unidades, fechas y medición reciente.",
+      "dificultad": "No se registró tiempo ni nivel de ayuda.",
+      "hallazgo_severidad": "—",
+      "decision": "Repetir la tarea con medición de tiempo y asistencia."
+    },
+    {
+      "id": "S-03",
+      "participante": "Samir",
+      "tarea": "T06–T07",
+      "tipo": "R+C",
+      "resultado_reportado": "Distinguió alertas y seguimiento; expresó dudas iniciales sobre generación automática y prioridad.",
+      "dificultad": "Origen y prioridad de alertas.",
+      "hallazgo_severidad": "H1 (2)",
+      "decision": "Explicar origen y prioridad; comprobar que el participante pueda explicarlos."
+    },
+    {
+      "id": "S-04",
+      "participante": "Samir",
+      "tarea": "T05",
+      "tipo": "C",
+      "resultado_reportado": "Propuso un resumen semanal de variación de mediciones.",
+      "dificultad": "Necesidad de interpretar evolución.",
+      "hallazgo_severidad": "H3 (2)",
+      "decision": "Contrastar con el resumen semanal documentado, sin equipararlo a gráficos completos."
+    },
+    {
+      "id": "S-05",
+      "participante": "Samir",
+      "tarea": "T10",
+      "tipo": "C",
+      "resultado_reportado": "Pidió conocer vinculación familiar y protección de información antes de adoptar la solución.",
+      "dificultad": "Visibilidad de privacidad y acceso.",
+      "hallazgo_severidad": "H5 (2)",
+      "decision": "Presentar quién tiene acceso y cómo se autoriza; repetir la pregunta de comprensión."
+    },
+    {
+      "id": "W-01",
+      "participante": "Walter",
+      "tarea": "T01–T02",
+      "tipo": "R+C",
+      "resultado_reportado": "El registro indica que identificó los tipos de usuario y describió el propósito de la plataforma.",
+      "dificultad": "Sin dificultad específica consignada.",
+      "hallazgo_severidad": "—",
+      "decision": "Conservar la diferenciación por audiencia y registrar la explicación en video."
+    },
+    {
+      "id": "W-02",
+      "participante": "Walter",
+      "tarea": "T04–T05",
+      "tipo": "R",
+      "resultado_reportado": "Identificó a Carmen Morales, unidades y fechas; distinguió registros recientes.",
+      "dificultad": "No se registró tiempo ni nivel de ayuda.",
+      "hallazgo_severidad": "—",
+      "decision": "Mantener contexto del paciente y comprobar lectura sin asistencia."
+    },
+    {
+      "id": "W-03",
+      "participante": "Walter",
+      "tarea": "T06–T07",
+      "tipo": "R+C",
+      "resultado_reportado": "Comprendió los estados tras explorar; inicialmente dudó sobre generación y responsable de atención.",
+      "dificultad": "Origen y responsabilidad de las alertas.",
+      "hallazgo_severidad": "H1 (2)",
+      "decision": "Reforzar explicación de origen y responsable; contrastar comprensión."
+    },
+    {
+      "id": "W-04",
+      "participante": "Walter",
+      "tarea": "T05–T06",
+      "tipo": "C",
+      "resultado_reportado": "Solicitó gráficos y mayor detalle de medición, valor, límite, fecha y acciones por alerta.",
+      "dificultad": "Detalle insuficiente y comparación de mediciones.",
+      "hallazgo_severidad": "H2 (3); H3 (2)",
+      "decision": "Priorizar el resumen de alerta; validar por separado tendencias."
+    },
+    {
+      "id": "W-05",
+      "participante": "Walter",
+      "tarea": "T10",
+      "tipo": "C",
+      "resultado_reportado": "Preguntó quién accede a los datos y cómo se protegen.",
+      "dificultad": "Visibilidad de permisos.",
+      "hallazgo_severidad": "H5 (2)",
+      "decision": "Explicar permisos y vínculos en la experiencia familiar."
+    },
+    {
+      "id": "J-01",
+      "participante": "Jesús",
+      "tarea": "T04–T05–T07",
+      "tipo": "R",
+      "resultado_reportado": "El resumen registra lectura de paciente, mediciones, fechas y estados de alerta.",
+      "dificultad": "Sin medida de autonomía o duración de la tarea.",
+      "hallazgo_severidad": "—",
+      "decision": "Repetir con una persona del segmento etario objetivo."
+    },
+    {
+      "id": "J-02",
+      "participante": "Jesús",
+      "tarea": "T05–T06",
+      "tipo": "C",
+      "resultado_reportado": "Expresó dudas sobre registrar una medición y el significado de un valor anormal.",
+      "dificultad": "Necesidad de instrucciones y explicación del origen de alerta.",
+      "hallazgo_severidad": "H1 (2)",
+      "decision": "Separar el resultado de medición de la alerta y añadir instrucciones breves."
+    },
+    {
+      "id": "J-03",
+      "participante": "Jesús",
+      "tarea": "T10",
+      "tipo": "C",
+      "resultado_reportado": "Sugirió textos importantes más grandes y explicaciones junto a símbolos.",
+      "dificultad": "Apoyo visual y legibilidad.",
+      "hallazgo_severidad": "H4 (2)",
+      "decision": "Revisar etiquetas, tamaño y contraste con personas mayores reales."
+    },
+    {
+      "id": "J-04",
+      "participante": "Jesús",
+      "tarea": "T05",
+      "tipo": "C",
+      "resultado_reportado": "Propuso gráficos para observar evolución de mediciones.",
+      "dificultad": "Reconocimiento de tendencias.",
+      "hallazgo_severidad": "H3 (2)",
+      "decision": "Validar comprensión del resumen semanal y la necesidad de gráficos."
+    },
+    {
+      "id": "J-05",
+      "participante": "Jesús",
+      "tarea": "T10",
+      "tipo": "C",
+      "resultado_reportado": "Pidió conocer quién puede visualizar sus mediciones y cómo se protege la información.",
+      "dificultad": "Visibilidad de privacidad.",
+      "hallazgo_severidad": "H5 (2)",
+      "decision": "Hacer comprensible el alcance de acceso dentro del panel."
+    },
+    {
+      "id": "F-01",
+      "participante": "Fátima",
+      "tarea": "T01–T02",
+      "tipo": "C",
+      "resultado_reportado": "Consideró clara la propuesta de monitoreo, alertas y seguimiento profesional en la Landing Page.",
+      "dificultad": "Sin dificultad específica consignada.",
+      "hallazgo_severidad": "—",
+      "decision": "Mantener el mensaje y comprobarlo con más participantes profesionales."
+    },
+    {
+      "id": "F-02",
+      "participante": "Fátima",
+      "tarea": "T06–T08–T09",
+      "tipo": "R",
+      "resultado_reportado": "El resumen registra identificación de prioridades, navegación alerta–paciente y uso de filtros y búsqueda.",
+      "dificultad": "No se midió la reducción del tiempo de atención.",
+      "hallazgo_severidad": "—",
+      "decision": "Repetir la tarea con tiempos y datos de prueba equivalentes."
+    },
+    {
+      "id": "F-03",
+      "participante": "Fátima",
+      "tarea": "T06–T08",
+      "tipo": "C",
+      "resultado_reportado": "Indicó que la lista de alertas presenta poca información antes de decidir sobre un paciente.",
+      "dificultad": "Contexto insuficiente en el listado.",
+      "hallazgo_severidad": "H2 (3)",
+      "decision": "Priorizar resumen útil y acceso al detalle; repetir la decisión de priorización."
+    },
+    {
+      "id": "F-04",
+      "participante": "Fátima",
+      "tarea": "T05–T08",
+      "tipo": "C",
+      "resultado_reportado": "Solicitó gráficos de signos vitales e historial más detallado.",
+      "dificultad": "Comparación de evolución clínica.",
+      "hallazgo_severidad": "H3 (2)",
+      "decision": "Revisar información histórica; no declarar gráficos validados sin nueva prueba."
+    }
+  ]
+}

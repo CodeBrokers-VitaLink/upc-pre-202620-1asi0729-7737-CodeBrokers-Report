@@ -267,9 +267,9 @@ Asimismo, los commits realizados durante la implementación siguieron la convenc
 
 La colaboración del equipo será evidenciada mediante las estadísticas y registros disponibles en GitHub.
 
-Link de commits del repositorio del reporte: [https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop]
+Link de commits del repositorio del reporte: <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop>
 
-Link de commits del repositorio del landing page: [https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop]
+Link de commits del repositorio del landing page: <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop>
 
 Durante el desarrollo del proyecto VitaLink, todos los integrantes del equipo participaron activamente en las diferentes actividades correspondientes al ciclo de desarrollo del producto.
 
@@ -279,8 +279,8 @@ Report:
 
 
 
-<img width="1902" height="944" alt="commitrepor1" src="https://github.com/user-attachments/assets/d8598c6e-ed64-4820-969b-50886e083cee" />
-<img width="1897" height="941" alt="commitrepor3" src="https://github.com/user-attachments/assets/808a3a26-b034-455b-86cf-4a86e6345715" />
+![Commits del reporte](assets/commitrepor1.png){width=100%}
+![Commits del reporte](assets/commitrepor3.png){width=100%}
 
 
 
@@ -376,7 +376,7 @@ El desarrollo fue organizado mediante ramas independientes e integración progre
 
 **Repositorio de la Frontend Web Application:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend>
 
 **Historial de commits:**
 
@@ -459,7 +459,7 @@ La aplicación permite consultar información de las alertas, visualizar su esta
 
 **Frontend Web Application desplegada:**
 
-https://vitalink-frontend.vercel.app/
+<https://vitalink-frontend-963x.onrender.com/>
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
@@ -479,11 +479,11 @@ La Landing Page continúa disponible públicamente mediante GitHub Pages.
 
 **Repositorio:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page>
 
 **URL desplegada:**
 
-https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/
+<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 ![Vitalink_landing.png](assets/Vitalink_landing.png)
 
@@ -502,11 +502,11 @@ El proceso general de despliegue comprendió:
 
 **Repositorio de Frontend Web Application:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend>
 
 **URL desplegada:**
 
-https://vitalink-frontend.vercel.app/
+<https://vitalink-frontend-963x.onrender.com/>
 
 ##### Evidencias
 
@@ -612,44 +612,83 @@ Estas evidencias permitirán identificar los aportes realizados por cada integra
 
 ### 5.2.3. Sprint 3
 
-El Product Backlog de la sección 3.3 es la línea base para identificar historias y Story Points. La documentación de Sprint 2 registra siete historias de interfaz y un compromiso de 19 SP; sus evidencias muestran vistas de la aplicación y una API de demostración, pero no acreditan por sí solas la aceptación final de cada historia. Los repositorios de frontend y backend contienen trabajo posterior de integración, por lo que se separa aquí el contexto técnico observable del compromiso del Sprint 3. [PENDIENTE: incorporar el acta o tablero de Sprint 3 que confirme el alcance y su fecha de corte].
+El Product Backlog de la sección 3.3 es la línea base para identificar historias y Story Points. La documentación de Sprint 2 registra siete historias de interfaz y un compromiso de 19 SP; sus evidencias muestran vistas de la aplicación y una API de demostración, pero no acreditan por sí solas la aceptación final de cada historia. Los repositorios de frontend y backend contienen trabajo posterior de integración, por lo que se separa aquí el contexto técnico observable del compromiso del Sprint 3. La ficha de 5.2.3.1 registra los acuerdos de planificación confirmados por el coordinador del equipo. El cierre de las historias se presenta por separado en 5.2.3.3, con la misma fuente declarada.
 
 #### 5.2.3.1. Sprint Planning 3
 
-La siguiente ficha conserva la estructura de los dos plannings anteriores. Las evidencias de código y PR permiten preparar una propuesta de refinamiento, pero no prueban la celebración de la reunión ni su acuerdo de alcance.
+La siguiente ficha registra la planificación del Sprint 3 a partir de la confirmación de Yazid Said Conde, responsable de coordinar la reunión y registrar los acuerdos. Distingue el compromiso acordado al planificar del resultado comunicado al cierre. Los repositorios y PR de 5.2.3.4 complementan la trazabilidad técnica.
+
+![Representación ilustrativa de los integrantes de CodeBrokers para Sprint Planning 3.](assets/reunion-1.png){width=90%}
+
+La imagen representa a los cinco integrantes del grupo; no es una captura de la reunión ni acredita su asistencia.
 
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | El Sprint 2 documentó interfaces Angular para profesionales y familiares y consumo de una API de demostración. El repositorio posterior del backend documenta módulos IAM, Providers y Care con persistencia JPA; el frontend posterior declara flujos integrados. Estas fuentes describen evolución técnica, no el compromiso acordado en el planning. |
-| **Date / Time / Location** | [PENDIENTE: confirmar fecha, hora y medio con el acta o el equipo]. |
-| **Prepared By** | [PENDIENTE: confirmar responsable de la reunión o acta]. |
-| **Attendees (to planning meeting)** | [PENDIENTE: confirmar asistencia efectiva]. |
+| **Date / Time / Location** | 12/11/2026, 8:00 p. m.. Reunión virtual mediante Microsoft Teams. |
+| **Prepared By** | Yazid Said Conde (BL4Z3K4D), responsable de coordinar la reunión y registrar sus acuerdos. |
+| **Attendees (to planning meeting)** | Fernando Fabrizio Contreras Panuera; Pablo Martinez Gaona; Kirk Douglas Quiliano Motta; Yazid Said Conde; Deiby Juan Vargas Manchinelli. Participó todo el equipo, según confirmación del coordinador. |
 | **Sprint 2 Review Summary** | El Report aporta capturas de paneles médico y familiar, alertas y URL del frontend desplegado en Vercel. Su sección 5.2.2.6 identifica una API de demostración; no hay en esa revisión evidencia de servicios REST definitivos. La aceptación final de las siete historias sigue pendiente de cotejo con el tablero. |
-| **Sprint 2 Retrospective Summary** | [PENDIENTE: incorporar acuerdos e impedimentos reales de la retrospectiva]. |
-| **Sprint 3 Goal** | [PENDIENTE: confirmar objetivo aprobado por el equipo]. Como propuesta de refinamiento: verificar de extremo a extremo la consulta y atención de alertas entre la aplicación Angular y la API persistente, incluidos permisos por rol y evidencia de pruebas. |
-| **Sprint Goal & User Stories** | [PENDIENTE: confirmar IDs comprometidos]. Candidatas para refinamiento: TS-02, TS-04, TS-05 y TS-11, por su relación con alertas, intervenciones y acceso; véase la sección 3.1 y la matriz de trabajo de 5.2.3.3. No equivalen a selección aprobada. |
-| **Sprint 3 Velocity** | [PENDIENTE: calcular velocidad histórica con historias aceptadas o registrar capacidad prevista acordada; no se infiere de Sprint 2]. |
-| **Sum of Story Points** | [PENDIENTE: sumar únicamente las historias comprometidas]. Las cuatro candidatas sumarían 13 SP según la línea base (3 + 3 + 2 + 5), cifra condicional que no constituye compromiso. |
+| **Sprint 2 Retrospective Summary** | Los acuerdos específicos de la retrospectiva del Sprint 2 no fueron proporcionados para esta actualización; no se reconstruyen a partir de los PR. |
+| **Sprint 3 Goal** | Integrar la consulta y atención de alertas entre el frontend y el backend, permitiendo registrar observaciones y controlar el acceso según el rol y la relación con el paciente. |
+| **Sprint Goal & User Stories** | TS-02, TS-04, TS-05 y TS-11, aprobadas según confirmación del equipo. Véase la sección 3.1 para los criterios y 3.3 para sus estimaciones. La aprobación del alcance no implica aceptación de las historias como terminadas. |
+| **Sprint 3 Velocity** | Alcance planificado: 13 SP. Resultado comunicado al cierre: 13 SP completados de 13 SP comprometidos, según el coordinador. Esta cifra corresponde al Sprint 3 y no es un promedio de velocidad histórica. |
+| **Sum of Story Points** | 13 SP correspondientes a las cuatro historias aprobadas: TS-02 (3), TS-04 (3), TS-05 (2) y TS-11 (5), según la línea base de 3.3. |
+| **Fuente de los acuerdos** | Confirmación directa de Yazid Said Conde, coordinador e integrante de CodeBrokers, para la actualización del informe. Los datos de reunión, asistencia, alcance y cierre proceden de su declaración; no se adjuntó un acta contemporánea ni una grabación verificable. |
 
-La propuesta depende de verificar el contrato REST y la persistencia de alertas, la identidad de la sesión y los permisos de médico y familiar. El backend actual documenta sesiones bearer opacas; los criterios de TS-11 en 3.1 todavía describen JWT y deben revisarse con el equipo antes de afirmar que la historia cumple su criterio original.
+**Acuerdos de planificación y seguimiento**
+
+1. Trabajar TS-02, TS-04, TS-05 y TS-11 como alcance comprometido del Sprint 3, con un total de 13 SP.
+2. Orientar el trabajo al listado de alertas, la transición de estados, el registro de observaciones y el control de acceso a los datos de salud.
+3. Mantener la coordinación de la reunión y el registro de acuerdos en Yazid Said Conde, con participación del equipo de backend y frontend en la verificación del cumplimiento de las historias.
+
+Yazid Said Conde, coordinador de la verificación conjunta del equipo, confirmó que se terminaron las cuatro historias comprometidas. El cierre comunicado por el equipo y su trazabilidad técnica se registran en 5.2.3.3. La confirmación del responsable se distingue de los resultados de pruebas reproducibles adjuntos al informe.
+
+Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso por rol y vínculo con el paciente: HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno. Estos criterios permiten contrastar el resultado comunicado con la evidencia técnica y de pruebas.
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
-La matriz incluye a los cinco integrantes con los usernames registrados en los Sprints anteriores. **L** indica liderazgo confirmado y **C** colaboración confirmada; las celdas vacías indican asignación pendiente de evidencia para Sprint 3. El encargo de corrección documental identifica a Kirk como responsable de esta actualización del Report, pero no demuestra un acuerdo de liderazgo de Sprint 3.
+El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según la aclaración del coordinador. La colaboración se registra a nivel de equipo en estas dos áreas.
 
-| Team Member | GitHub Username | Backend & Persistence | WebApp & API Integration | Alert Workflows | QA & Deployment | Sprint Documentation |
-|---|---|---|---|---|---|---|
-| Contreras Panuera, Fernando Fabrizio | FernSkibidi69 |  |  |  |  |  |
-| Martinez Gaona, Pablo | Delzekl |  |  |  |  |  |
-| Quiliano Motta, Kirk Douglas | Kirkcito |  |  |  |  | [PENDIENTE: confirmar L] |
-| Said Conde, Yazid | BL4Z3K4D |  |  |  |  |  |
-| Vargas Manchinelli, Deiby Juan | poluxbinPe |  |  |  |  |  |
+**Distribución propuesta para revisión del equipo.** Los nombres siguientes completan una propuesta de participación; el reparto individual del Sprint 3 debe ser ratificado por sus integrantes.
 
-La distribución L/C requiere el acta, las tarjetas asignadas o PRs asociados inequívocamente al Sprint 3. Los PRs técnicos consultados identifican módulos y cambios, pero no acreditan por sí solos el reparto de responsabilidades de esta ceremonia. El trabajo documental de Kirk queda identificado como responsabilidad de este encargo, pendiente de ratificación como aspecto del Sprint.
+| Área de trabajo | Líder propuesto | Colaboradores propuestos | Alcance |
+|---|---|---|---|
+| **Backend** | Deiby Juan Vargas Manchinelli | Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona y Yazid Said Conde | Servicios REST, autenticación, acceso a datos de salud y operaciones sobre alertas y observaciones. |
+| **Frontend** | Yazid Said Conde | Kirk Douglas Quiliano Motta y Pablo Martinez Gaona | Interfaces para familiares y profesionales de salud e integración con los servicios del backend. |
+
+**Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
+
+**Coordinación de la reunión y acuerdos:** Yazid Said Conde (BL4Z3K4D). **Verificación del cumplimiento:** participación conjunta de los cinco integrantes, con coordinación de Yazid. Los cinco integrantes participaron en la reunión de planificación mediante Microsoft Teams, según la confirmación del coordinador registrada en 5.2.3.1.
 
 #### 5.2.3.3. Sprint Backlog 3
 
-**Estado del compromiso:** [PENDIENTE: contrastar el Sprint Board 3 o acta]. La tabla siguiente es una **propuesta de refinamiento**, no un backlog comprometido ni una relación de trabajo terminado. Conserva los ID, títulos y SP del Product Backlog; los IDs `S3-P01` a `S3-P08` son referencias locales de esta propuesta y no identificadores de Trello. Las horas, responsables y estados del tablero requieren confirmación. No se asigna `Done` a partir de la existencia de código o de una guía de despliegue.
+**Alcance y cierre comunicado:** el equipo comprometió TS-02, TS-04, TS-05 y TS-11 (13 SP). Yazid Said Conde confirmó que las cuatro historias fueron terminadas. La siguiente tabla registra ese resultado por historia, según la declaración del coordinador.
+
+| Story Id | Historia comprometida | SP | Estado comunicado | Equipo de verificación |
+|---|---|---:|---|---|
+| TS-02 | Listado de alertas | 3 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| TS-04 | Transición de estado de una alerta | 3 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| TS-05 | Observaciones sobre una alerta | 2 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada | Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas |
+| **Total** | **4 de 4 historias comprometidas** | **13** | **Terminadas, según confirmación del coordinador.** | **Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas** |
+
+**Integrantes del equipo de verificación:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli. Yazid coordina el seguimiento y comunica el cierre; la responsabilidad de revisión se comparte con el equipo de backend y frontend, conforme a la aclaración del coordinador.
+
+La participación por áreas se describe en 5.2.3.2 y los aportes de implementación se relacionan con los PR y commits de 5.2.3.4. Esa evidencia fundamenta el contexto técnico de la revisión conjunta, sin atribuir a cada autor la ejecución de pruebas que no estén documentadas.
+
+**Trazabilidad documental del cierre**
+
+| Historia | Evidencia técnica escrita en 5.2.3.4 | Relación con el alcance |
+|---|---|---|
+| TS-02 | Backend PR #4, commit `ef9c516`; Frontend PR #6, commit `6be0699`. | Módulo Care y conexión del frontend con los servicios de consulta. |
+| TS-04 | Backend PR #4, commit `ef9c516`. | Gestión de alertas e intervenciones; contrato de cambio de estado descrito en 5.2.3.6. |
+| TS-05 | Backend PR #4, commit `ef9c516`. | Registro de observaciones e historial de intervenciones descritos en 5.2.3.6. |
+| TS-11 | Backend PR #3, commits `1505a3d` y `b0d0d7b`; PR #4 para el contexto Care. | Sesiones bearer, seguridad y acceso a registros de cuidado. |
+
+**Fuente del estado:** confirmación directa de Yazid Said Conde como coordinador de la verificación compartida con el equipo para las cuatro historias. Los PR y commits aportan evidencia de implementación; sus descripciones no sustituyen los resultados de cada escenario de aceptación.
+
+**Desglose técnico para contraste:** la tabla de tareas que sigue conserva las referencias locales `S3-P01` a `S3-P08`; no son identificadores de Trello. No se proporcionaron las asignaciones individuales, las horas ni los estados de esas tareas. Por ello, se mantiene su carácter de propuesta de desglose y verificación, separado del cierre de historias confirmado por el equipo.
 
 ```{=latex}
 \begin{landscape}
@@ -664,8 +703,8 @@ La distribución L/C requiere el acta, las tarjetas asignadas o PRs asociados in
 | Sprint 3 (propuesta) | TS-04 | Transición de estado de una alerta | S3-P04 | Validar persistencia y concurrencia | Probar que el estado queda almacenado y que la WebApp resuelve un conflicto de versión sin perder la intervención. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
 | Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P05 | Verificar registro de observación | Cotejar el endpoint y el registro de notas con el criterio de TS-05 y la intervención del profesional. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
 | Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P06 | Probar trazabilidad de la nota | Comprobar consulta posterior, autor y asociación con la alerta mediante petición y respuesta reproducibles. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P07 | Revisar criterio de autenticación | Acordar la actualización del criterio JWT de 3.1 frente a las sesiones bearer opacas del backend antes de evaluar aceptación. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P08 | Probar límites de acceso | Verificar 401/403 y acceso a pacientes afiliados y no afiliados con sesiones de roles distintos; conservar evidencia de ejecución. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
+| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P07 | Confirmar criterio de autenticación | Confirmar con el equipo la versión del criterio comprometida en Sprint 3 y preparar las pruebas de sesión, rol y vínculo descritas actualmente en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
+| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P08 | Probar límites de acceso | Verificar HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno, además del acceso autorizado por rol y vínculo; conservar evidencia de ejecución conforme a TS-11 en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
 
 ```{=latex}
 \normalsize
@@ -700,9 +739,9 @@ Además, se configuró el despliegue en Render y TiDB Cloud y se actualizaron lo
 - Frontend Web Application: https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend
 - Landing Page: https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page
 
-**Commits del Sprint 3:**
+**Commits utilizados como antecedentes técnicos del Sprint 3:**
 
-La tabla muestra los commits de implementación de los tres repositorios en el orden en que se hicieron. No incluye los commits de *merge*, que aparecen en la tabla de Pull Requests. Los commits de este Sprint no tienen cuerpo de mensaje; por eso esa columna aparece con un guion.
+La tabla muestra los commits de implementación de los tres repositorios en el orden en que se hicieron. No incluye los commits de *merge*, que aparecen en la tabla de Pull Requests. Los commits citados no tienen cuerpo de mensaje; por eso esa columna aparece con un guion. La reunión se registra el 12/11/2026 a las 8:00 p. m.; los cambios fechados antes de esa reunión se presentan como antecedentes técnicos disponibles y conservan sus fechas originales. No se atribuye su creación a acuerdos posteriores.
 
 ```{=latex}
 \begin{landscape}
@@ -745,7 +784,7 @@ La tabla muestra los commits de implementación de los tres repositorios en el o
 \end{landscape}
 ```
 
-**Pull Requests integrados en el Sprint 3:**
+**Pull Requests utilizados para la trazabilidad técnica del Sprint 3:**
 
 | Repository | Pull Request | Branch (origen → destino) | Autor (GitHub) | Merged on | Contenido |
 |---|---|---|---|---|---|
@@ -765,7 +804,126 @@ Las ramas `improvement/*` se integraron a `develop` y luego a `main` con *merges
 #### 5.2.3.5. Execution Evidence for Sprint Review
 Durante el Sprint 3, el equipo avanzó en la integración de la Frontend Web Application de VitaLink con los servicios RESTful desarrollados mediante Java y Spring Boot.
 
-La solución contempla funcionalidades de autenticación, registro de usuarios, consulta de pacientes, visualización de mediciones y gestión de alertas. Para evidenciar su ejecución, se realizarán pruebas de los principales flujos correspondientes a los roles de familiar y profesional de salud, verificando la comunicación entre el Frontend y Backend desplegados.
+La solución contempla funcionalidades de autenticación, registro de usuarios, consulta de pacientes, visualización de mediciones y gestión de alertas. Las evidencias siguientes complementan el registro histórico del Sprint 3 con una comprobación del despliegue aportada por Yazid Said Conde el 28/11/2026. La recarga fue realizada y confirmada por el usuario; la revisión documental relaciona las capturas de la interfaz y las respuestas de la API.
+
+##### 5.2.3.5.1. Paneles por rol y consumo del backend
+
+**Entorno de referencia:** frontend publicado en Render y backend RESTful de VitaLink. Las capturas muestran un panel de cuidado profesional y un panel de cuidado familiar asociados al mismo paciente de prueba. No documentan el formulario de inicio de sesión ni una prueba de denegación de acceso entre roles.
+
+| Caso | Comprobación | Resultado documentado | Evidencias |
+|---|---|---|---|
+| FE-01 | Identificar las vistas profesional y familiar. | Ambos paneles muestran a Maruja Sanchez con el mismo identificador de paciente. | E-01 y E-02. |
+| FE-02 | Consultar mediciones desde el backend desplegado. | Network muestra GET /api/v1/records y HTTP 200; el JSON contiene una glucosa de 64 mg/dL, coincidente con el panel profesional. El origen registrado es simulation. | E-01, E-03 y E-04. |
+| FE-03 | Relacionar una observación médica entre API y panel familiar. | Coinciden el paciente, la profesional Valeria Mendoza Castro y el texto «Tomar agua». | E-05, E-06 y E-07. |
+| FE-04 | Volver a consultar la observación después de recargar. | Según confirmación de Yazid, E-06 y E-07 se tomaron tras recargar. Se conserva el mismo ID de observación, texto y fecha de atención de E-05. | E-05 a E-07. |
+
+**Datos usados para relacionar las capturas**
+
+- Paciente: `P-7ef3e990-dae2-40cd-be31-ce5c380e73b7`.
+- Observación: `a2941995-c424-4b69-915f-d508dfe0bc18`.
+- Texto: «Tomar agua»; profesional: Valeria Mendoza Castro.
+- Atención: `2026-11-28T21:37:27.879742Z`, correspondiente a las 4:37 p. m. de Lima que muestra la interfaz.
+
+La medición de glucosa tiene origen `simulation` y una nota de simulación inicial ingresada por el familiar; no se presenta como dato capturado por un dispositivo médico real.
+
+##### 5.2.3.5.2. Secuencia para reproducir la consulta y persistencia
+
+1. Acceder con cuentas de prueba de profesional y familiar vinculadas al mismo paciente y abrir sus respectivos paneles.
+2. Abrir Network, recargar y seleccionar `records`. Comprobar en Headers el método GET, la URL del backend y HTTP 200. Relacionar el JSON de Response con el ID del paciente y sus mediciones visibles.
+3. Registrar una observación desde la cuenta profesional y consultar `observations` desde el panel familiar. Identificar su ID, autor, texto y fecha de atención.
+4. Recargar el panel familiar, seleccionar la nueva respuesta de `observations` y comparar los mismos campos. Comprobar también que el texto y la atención siguen visibles en la interfaz.
+
+**Resultado y alcance:** las capturas respaldan el consumo de la API y la visualización de una observación médica entre las vistas, con conservación tras recarga confirmada por el usuario. No incluyen el request de creación o actualización, una transición de estados de una alerta identificada ni el recorrido de autenticación. Esos escenarios se distinguen de la comprobación de observaciones aquí documentada.
+
+##### 5.2.3.5.3. Capturas de la comprobación
+
+```{=latex}
+\clearpage
+```
+
+**E-01. Panel profesional con paciente y mediciones.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-doctor-panel.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-02. Panel familiar antes de visualizar la observación médica.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-family-before-observation.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-03. Network: consulta GET de records al backend Render con respuesta HTTP 200.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-records-headers.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-04. Response de records: paciente y medición simulada coincidentes con el panel.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-records-response.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-05. Respuesta inicial de observations con texto y fecha de atención.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-observation-before-reload.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-06. Respuesta de observations desde el panel familiar después de recargar, según confirmación del usuario.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-api-observation-after-reload.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**E-07. Panel familiar después de recargar: observación y atención visibles.**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{assets/frontend-family-observation-after-reload.png}
+\end{center}
+```
+
+##### Evidencias históricas complementarias
+
+Las imágenes siguientes se conservan como registro previo del backend y no sustituyen la secuencia documentada en FE-01 a FE-04.
 
 \par
 \vspace{0.3cm}
@@ -803,6 +961,94 @@ En el Sprint 3 se documentaron por primera vez los RESTful Web Services de VitaL
 
 - Swagger UI: https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html
 - Especificación OpenAPI (JSON): https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs
+
+##### 5.2.3.6.1. Comprobación HTTP del despliegue público
+
+**Entorno:** backend publicado en Render. **Fecha:** 28/11/2026, 17:05. Se enviaron diez peticiones HTTP al despliegue público; no se ejecutaron contra localhost. Las consultas no incluyeron tokens ni credenciales y no crearon ni modificaron registros. La petición POST de inicio de sesión utilizó un cuerpo vacío para comprobar la validación de entrada.
+
+**Accesos comprobados:** [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) y [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs), ambos con HTTP 200. El contrato descargado declara OpenAPI 3.1.0, versión de API 1.0.0 y autenticación bearer de formato opaque. La respuesta HTML de Swagger confirma acceso a la página; no equivale a una prueba interactiva de todos sus controles.
+
+| Caso | Petición pública | HTTP real | Respuesta y vínculo con OpenAPI |
+|---|---|---:|---|
+| API-01 | GET /swagger-ui/index.html | 200 | Página HTML de Swagger UI accesible. |
+| API-02 | GET /v3/api-docs | 200 | Contrato OpenAPI 3.1.0; 24 rutas y 30 operaciones. |
+| API-03 | GET /api/v1/clinics | 200 | Lista JSON de tres clínicas; operationId: clinics. |
+| API-04 | GET /api/v1/doctors | 200 | Lista JSON de médicos; operationId: doctors. |
+| API-05 | GET /api/v1/users/me | 401 | Sin sesión: se exige iniciar sesión; operationId: me. |
+| API-06 | GET /api/v1/alerts | 401 | Sin sesión: acceso denegado; operationId: alerts. |
+| API-07 | GET /api/v1/records | 401 | Sin sesión: acceso denegado; operationId: records. |
+| API-08 | GET /api/v1/patients | 401 | Sin sesión: acceso denegado; operationId: patients. |
+| API-09 | POST /api/v1/auth/sign-in | 400 | Body vacío: validación de email y password; operationId: signIn. |
+| API-10 | GET /api/v1/medical-registry/AUDIT-NOT-A-LICENSE | 400 | Colegiatura de prueba inválida; operationId: find. |
+
+**Ejemplos de respuestas reales guardadas**
+
+Consulta de catálogo (`GET /api/v1/clinics`, HTTP 200):
+
+```json
+[
+  {
+    "id": "CL-01",
+    "name": "Clínica Central"
+  },
+  {
+    "id": "CL-02",
+    "name": "Clínica San José"
+  },
+  {
+    "id": "CL-03",
+    "name": "Clínica Vida"
+  }
+]
+```
+
+Acceso sin sesión (`GET /api/v1/users/me`, HTTP 401; el mismo cuerpo se obtuvo al consultar alerts, records y patients sin token):
+
+```json
+{
+  "status": 401,
+  "detail": "Debes iniciar sesión."
+}
+```
+
+Inicio de sesión con body `{}` (`POST /api/v1/auth/sign-in`, HTTP 400):
+
+```json
+{
+  "detail": "email: must not be blank; password: must not be blank",
+  "instance": "/api/v1/auth/sign-in",
+  "status": 400,
+  "title": "Bad Request"
+}
+```
+
+Colegiatura inválida (`GET /api/v1/medical-registry/AUDIT-NOT-A-LICENSE`, HTTP 400):
+
+```json
+{
+  "detail": "El número de colegiatura no es válido.",
+  "instance": "/api/v1/medical-registry/AUDIT-NOT-A-LICENSE",
+  "status": 400,
+  "title": "Bad Request"
+}
+```
+
+**Contraste con el contrato:** el OpenAPI descargado permite relacionar las peticiones con sus operationId y esquemas. Sin embargo, esas operaciones solo declaran respuestas exitosas; los errores 400 y 401 observados no están descritos en sus respuestas OpenAPI. Además, sign-up declara 200 en ese contrato, mientras la tabla histórica del informe indica 201; esa operación no se ejecutó en esta revisión. Estas diferencias se registran para actualizar las anotaciones del backend, sin sustituirlas por resultados esperados.
+
+##### 5.2.3.6.2. Colección reproducible y separación de entornos
+
+Se incorpora al repositorio la carpeta `docs/api` con estos archivos:
+
+- `vitalink-public.postman_collection.json`: diez peticiones, pruebas de código HTTP y ejemplos con los cuerpos reales de las respuestas públicas obtenidas.
+- `vitalink-public.postman_environment.json`: variable baseUrl del despliegue Render comprobado.
+- `vitalink-local.postman_environment.json`: variable baseUrl de localhost:8080, preparada para uso local y marcada como no ejecutada.
+- `public-results.json`: fecha de cada petición, método, URL, código obtenido, cuerpo, encabezados seleccionados, codificación y bytes originales en Base64.
+- `openapi-public.json`: copia del contrato obtenido del despliegue en esta comprobación.
+- `README.md`: instrucciones de importación y reproducción. El script `scripts/check_public_api.py` repite la captura HTTP y exporta la colección.
+
+Para reproducir, importar la colección y seleccionar explícitamente el entorno público o local. Los ejemplos guardados pertenecen exclusivamente al despliegue público. No se presentan resultados locales como pruebas del servicio publicado.
+
+**Cobertura pendiente:** los HTTP 401 comprueban protección sin sesión, no éxito autenticado por rol. La creación de cuentas, el registro familiar de Enrollment, los cambios de estado y las restricciones entre cuentas no se ejecutaron con esta colección. Las capturas autenticadas aportadas por el equipo para records y observations se documentan por separado en 5.2.3.5. El conjunto de estas evidencias no implica que se hayan ejecutado las 30 operaciones del contrato.
 
 **Repositorio de Web Services:** https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend
 
@@ -911,6 +1157,18 @@ Durante el Sprint 3, VitaLink cuenta con tres productos digitales publicados de 
 
 Esta distribución permite separar la presentación pública del producto, la experiencia de los usuarios y el procesamiento de las operaciones del negocio.
 
+##### Identificación de URL y comprobación de acceso
+
+Las tres URL de publicación se identifican en los apartados de Landing Page, Frontend y Backend que siguen. La siguiente comprobación se realizó el 28/11/2026 mediante solicitudes HTTP GET anónimas. En el caso del backend se consultó Swagger UI como página de acceso a su documentación.
+
+| Producto | Acceso consultado | Resultado de la comprobación |
+|---|---|---|
+| Landing Page | [GitHub Pages](https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/) | HTTP 200. El servidor respondió a la solicitud. |
+| Frontend Web Application | [Aplicación en Render](https://vitalink-frontend-963x.onrender.com/) | HTTP 200. El servidor respondió a la solicitud. |
+| Backend RESTful API | [Swagger UI en Render](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) | Tiempo de espera agotado en dos intentos. Disponibilidad no confirmada en esta comprobación. |
+
+HTTP 200 confirma la respuesta de la URL consultada; no acredita los flujos autenticados ni el funcionamiento de los botones de la Landing Page. El tiempo de espera de Swagger se conserva como resultado de la comprobación, sin concluir que la URL sea incorrecta. En una comprobación posterior del mismo día, Swagger UI y OpenAPI respondieron HTTP 200; los resultados y la colección están registrados en 5.2.3.6.1 y 5.2.3.6.2.
+
 ##### Landing Page
 
 La Landing Page se encuentra publicada mediante GitHub Pages y presenta la propuesta de valor de VitaLink para sus segmentos objetivo.
@@ -919,7 +1177,7 @@ Contiene información dirigida a familiares y proveedores de salud, así como en
 
 **URL pública:**
 
-https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/
+<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
 
 **Evidencia:**
 \par
@@ -927,6 +1185,84 @@ https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-
 \noindent
 \includegraphics[width=\linewidth, height=0.75\textheight, keepaspectratio]{assets/LandingFamilia.png}
 \par
+
+##### Matriz de revisión responsive de la Landing Page
+
+**Fuente y alcance:** cinco capturas proporcionadas por Yazid Said Conde e incorporadas al informe el 28/11/2026. Las resoluciones corresponden al viewport indicado en la barra de emulación, no al tamaño del archivo PNG. Las imágenes muestran la vista en español para médicos. La fecha de captura, el navegador y su versión no aparecen identificados en los archivos aportados.
+
+Se revisó visualmente la disposición del encabezado, los textos, los accesos y las imágenes presentes en cada captura. Los resultados describen el área visible; no acreditan el comportamiento de toda la página, la apertura del menú ni la navegación al pulsar los botones.
+
+| Caso | Resolución (px) | Resultado visual | Observación de accesos y contenido |
+|---|---|---|---|
+| R-01 | 360 × 800 | Conforme en el área visible. | Encabezado compacto con menú, idioma y selector de audiencia. Título y descripción distribuidos en varias líneas; los dos botones se apilan y se leen completos. |
+| R-02 | 390 × 844 | Conforme en el área visible. | Se mantiene la disposición móvil. Los botones «Unirme como proveedor» y «Solicitar información técnica» aparecen completos y separados. |
+| R-03 | 768 × 1024 | Muestra visual de tableta registrada. | Se observan encabezado compacto, selector de audiencia, accesos principales en una fila, indicadores y una imagen debajo del contenido textual. |
+| R-04 | 1366 × 768 | Conforme en el área visible. | Menú horizontal, contenido en dos columnas e imagen a la derecha. Ambos accesos principales se mantienen dentro del área visible. |
+| R-05 | 1920 × 1080 | Conforme en el área visible. | Contenido centrado, dos columnas y comienzo de la sección siguiente. Menú, selector de audiencia, idiomas y botones son visibles. |
+
+**Resultado de la revisión:** las capturas evidencian cambios de disposición entre móvil, tableta y escritorio. No se aprecian recortes laterales del contenido mostrado. Las capturas estáticas documentan las muestras visibles; no permiten verificar la totalidad del contenido, descartar desbordamiento horizontal en otras secciones ni confirmar el destino de los accesos. Queda pendiente probar los clics, el menú desplegable, el cambio de audiencia e idioma y el recorrido completo de la página.
+
+**Capturas por resolución**
+
+```{=latex}
+\clearpage
+```
+
+**R-01 · 360 × 800 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-360x800.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-02 · 390 × 844 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-390x844.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-03 · 768 × 1024 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-768x1024-v2.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-04 · 1366 × 768 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-1366x768.png}
+\end{center}
+```
+
+```{=latex}
+\clearpage
+```
+
+**R-05 · 1920 × 1080 px**
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-1920x1080.png}
+\end{center}
+```
 
 ##### Frontend Web Application
 
@@ -936,7 +1272,7 @@ La aplicación se compila para producción y utiliza la dirección HTTPS del Bac
 
 **URL pública:**
 
-https://vitalink-frontend-963x.onrender.com/
+<https://vitalink-frontend-963x.onrender.com/>
 
 **Evidencias:**
 \par
@@ -959,11 +1295,11 @@ Se realizo el despliegue mediante Docker, persistencia utilizando TiDB Cloud y v
 
 **URL pública:**
 
-https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/
+<https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/>
 
 **Repositorio:**
 
-https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend
+<https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend>
 
 **Evidencias:** 
 \par
@@ -1052,13 +1388,13 @@ En las tablas, todas las rutas son relativas a la base indicada. Las operaciones
 
 La sección 5.2.3.6 conserva capturas reales de Swagger UI para el corte previo. La consulta pública de clínicas muestra el arreglo de objetos `id` y `name`; la consulta sin sesión a `/users/me` muestra el problema 401. Ambas ilustran los contratos de Providers e IAM que se conservaron en el código revisado.
 
-egin{figure}[H]
+\begin{figure}[H]
 centering
 includegraphics[width=0.84linewidth]{assets/Swagger_clinics_response.png}
 caption{Consulta pública de clínicas, evidencia histórica de 5.2.3.6}
 end{figure}
 
-egin{figure}[H]
+\begin{figure}[H]
 centering
 includegraphics[width=0.84linewidth]{assets/Swagger_users_me_401.png}
 caption{Respuesta sin sesión para el perfil IAM, evidencia histórica de 5.2.3.6}
