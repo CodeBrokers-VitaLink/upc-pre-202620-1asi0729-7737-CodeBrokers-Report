@@ -1025,7 +1025,7 @@ Se revisó visualmente la disposición del encabezado, los textos, los accesos y
 \clearpage
 ```
 
-**R-03 · 768 × 1024 px (captura actualizada)**
+**R-03 · 768 × 1024 px**
 
 ```{=latex}
 \begin{center}
