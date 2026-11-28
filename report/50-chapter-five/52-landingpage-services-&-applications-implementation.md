@@ -650,10 +650,12 @@ Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso
 
 El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según la aclaración del coordinador. La colaboración se registra a nivel de equipo en estas dos áreas.
 
-| Área de trabajo | Alcance desarrollado |
-|---|---|
-| **Backend** | Desarrollo de los servicios REST de VitaLink: autenticación, acceso a datos de salud, consulta de alertas, cambios de estado y registro de observaciones. |
-| **Frontend** | Desarrollo de las interfaces de la aplicación web para familiares y profesionales de salud y su conexión con los servicios del backend. |
+**Distribución propuesta para revisión del equipo.** Los nombres siguientes completan una propuesta de participación; el reparto individual del Sprint 3 debe ser ratificado por sus integrantes.
+
+| Área de trabajo | Líder propuesto | Colaboradores propuestos | Alcance |
+|---|---|---|---|
+| **Backend** | Deiby Juan Vargas Manchinelli | Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona y Yazid Said Conde | Servicios REST, autenticación, acceso a datos de salud y operaciones sobre alertas y observaciones. |
+| **Frontend** | Yazid Said Conde | Kirk Douglas Quiliano Motta y Pablo Martinez Gaona | Interfaces para familiares y profesionales de salud e integración con los servicios del backend. |
 
 **Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
 
