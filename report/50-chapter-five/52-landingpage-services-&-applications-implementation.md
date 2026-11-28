@@ -612,26 +612,30 @@ Estas evidencias permitirán identificar los aportes realizados por cada integra
 
 ### 5.2.3. Sprint 3
 
-El Product Backlog de la sección 3.3 es la línea base para identificar historias y Story Points. La documentación de Sprint 2 registra siete historias de interfaz y un compromiso de 19 SP; sus evidencias muestran vistas de la aplicación y una API de demostración, pero no acreditan por sí solas la aceptación final de cada historia. Los repositorios de frontend y backend contienen trabajo posterior de integración, por lo que se separa aquí el contexto técnico observable del compromiso del Sprint 3. [PENDIENTE: incorporar el acta o tablero de Sprint 3 que confirme el alcance y su fecha de corte].
+El Product Backlog de la sección 3.3 es la línea base para identificar historias y Story Points. La documentación de Sprint 2 registra siete historias de interfaz y un compromiso de 19 SP; sus evidencias muestran vistas de la aplicación y una API de demostración, pero no acreditan por sí solas la aceptación final de cada historia. Los repositorios de frontend y backend contienen trabajo posterior de integración, por lo que se separa aquí el contexto técnico observable del compromiso del Sprint 3. El equipo confirmó el alcance indicado en 5.2.3.1; queda pendiente incorporar el acta o tablero que lo respalde y precise su fecha de corte.
 
 #### 5.2.3.1. Sprint Planning 3
 
-La siguiente ficha conserva la estructura de los dos plannings anteriores. Las evidencias de código y PR permiten preparar una propuesta de refinamiento, pero no prueban la celebración de la reunión ni su acuerdo de alcance.
+La siguiente ficha conserva la estructura de los dos plannings anteriores. La fecha, la hora y la aprobación de TS-02, TS-04, TS-05 y TS-11 se registran según la confirmación de Yazid Said Conde, integrante del equipo. Los campos restantes requieren confirmación o respaldo documental; el código y los PR aportan trazabilidad técnica.
+
+![Representación ilustrativa de los integrantes de CodeBrokers para Sprint Planning 3.](assets/reunion-1.png){width=90%}
+
+La imagen representa a los cinco integrantes del grupo; no es una captura de la reunión ni acredita su asistencia.
 
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | El Sprint 2 documentó interfaces Angular para profesionales y familiares y consumo de una API de demostración. El repositorio posterior del backend documenta módulos IAM, Providers y Care con persistencia JPA; el frontend posterior declara flujos integrados. Estas fuentes describen evolución técnica, no el compromiso acordado en el planning. |
-| **Date / Time / Location** | [PENDIENTE: confirmar fecha, hora y medio con el acta o el equipo]. |
+| **Date / Time / Location** | 12/11/2026, 8:00 p. m. (hora de Lima), según confirmación del equipo. Medio de reunión pendiente de confirmar. |
 | **Prepared By** | [PENDIENTE: confirmar responsable de la reunión o acta]. |
 | **Attendees (to planning meeting)** | [PENDIENTE: confirmar asistencia efectiva]. |
 | **Sprint 2 Review Summary** | El Report aporta capturas de paneles médico y familiar, alertas y URL del frontend desplegado en Vercel. Su sección 5.2.2.6 identifica una API de demostración; no hay en esa revisión evidencia de servicios REST definitivos. La aceptación final de las siete historias sigue pendiente de cotejo con el tablero. |
 | **Sprint 2 Retrospective Summary** | [PENDIENTE: incorporar acuerdos e impedimentos reales de la retrospectiva]. |
 | **Sprint 3 Goal** | [PENDIENTE: confirmar objetivo aprobado por el equipo]. Como propuesta de refinamiento: verificar de extremo a extremo la consulta y atención de alertas entre la aplicación Angular y la API persistente, incluidos permisos por rol y evidencia de pruebas. |
-| **Sprint Goal & User Stories** | [PENDIENTE: confirmar IDs comprometidos]. Candidatas para refinamiento: TS-02, TS-04, TS-05 y TS-11, por su relación con alertas, intervenciones y acceso; véase la sección 3.1 y la matriz de trabajo de 5.2.3.3. No equivalen a selección aprobada. |
+| **Sprint Goal & User Stories** | TS-02, TS-04, TS-05 y TS-11, aprobadas según confirmación del equipo. Véase la sección 3.1 para los criterios y 3.3 para sus estimaciones. La aprobación del alcance no implica aceptación de las historias como terminadas. |
 | **Sprint 3 Velocity** | [PENDIENTE: calcular velocidad histórica con historias aceptadas o registrar capacidad prevista acordada; no se infiere de Sprint 2]. |
-| **Sum of Story Points** | [PENDIENTE: sumar únicamente las historias comprometidas]. Las cuatro candidatas sumarían 13 SP según la línea base (3 + 3 + 2 + 5), cifra condicional que no constituye compromiso. |
+| **Sum of Story Points** | 13 SP correspondientes a las cuatro historias aprobadas: TS-02 (3), TS-04 (3), TS-05 (2) y TS-11 (5), según la línea base de 3.3. |
 
-La propuesta depende de verificar el contrato REST y la persistencia de alertas, la identidad de la sesión y los permisos de médico y familiar. El backend actual documenta sesiones bearer opacas; los criterios de TS-11 en 3.1 todavía describen JWT y deben revisarse con el equipo antes de afirmar que la historia cumple su criterio original.
+La propuesta depende de verificar el contrato REST y la persistencia de alertas, la identidad de la sesión y los permisos de médico y familiar. Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso por rol y vínculo con el paciente: HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno. Esta versión del criterio es la referencia para las pruebas; no demuestra qué versión se aprobó en la reunión ni la aceptación de la historia.
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
@@ -649,7 +653,7 @@ La distribución L/C requiere el acta, las tarjetas asignadas o PRs asociados in
 
 #### 5.2.3.3. Sprint Backlog 3
 
-**Estado del compromiso:** [PENDIENTE: contrastar el Sprint Board 3 o acta]. La tabla siguiente es una **propuesta de refinamiento**, no un backlog comprometido ni una relación de trabajo terminado. Conserva los ID, títulos y SP del Product Backlog; los IDs `S3-P01` a `S3-P08` son referencias locales de esta propuesta y no identificadores de Trello. Las horas, responsables y estados del tablero requieren confirmación. No se asigna `Done` a partir de la existencia de código o de una guía de despliegue.
+**Estado del compromiso:** el equipo confirmó la aprobación de TS-02, TS-04, TS-05 y TS-11 (13 SP), como se registra en 5.2.3.1. La tabla siguiente mantiene una **propuesta de desglose en tareas**; sus asignaciones, estimaciones en horas y estados requieren contraste con el Sprint Board 3 o el acta. No constituye una relación de trabajo terminado. Conserva los ID, títulos y SP del Product Backlog; los IDs `S3-P01` a `S3-P08` son referencias locales de esta propuesta y no identificadores de Trello. Las horas, responsables y estados del tablero requieren confirmación. No se asigna `Done` a partir de la existencia de código o de una guía de despliegue.
 
 ```{=latex}
 \begin{landscape}
@@ -664,8 +668,8 @@ La distribución L/C requiere el acta, las tarjetas asignadas o PRs asociados in
 | Sprint 3 (propuesta) | TS-04 | Transición de estado de una alerta | S3-P04 | Validar persistencia y concurrencia | Probar que el estado queda almacenado y que la WebApp resuelve un conflicto de versión sin perder la intervención. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
 | Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P05 | Verificar registro de observación | Cotejar el endpoint y el registro de notas con el criterio de TS-05 y la intervención del profesional. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
 | Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P06 | Probar trazabilidad de la nota | Comprobar consulta posterior, autor y asociación con la alerta mediante petición y respuesta reproducibles. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P07 | Revisar criterio de autenticación | Acordar la actualización del criterio JWT de 3.1 frente a las sesiones bearer opacas del backend antes de evaluar aceptación. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P08 | Probar límites de acceso | Verificar 401/403 y acceso a pacientes afiliados y no afiliados con sesiones de roles distintos; conservar evidencia de ejecución. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
+| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P07 | Confirmar criterio de autenticación | Confirmar con el equipo la versión del criterio comprometida en Sprint 3 y preparar las pruebas de sesión, rol y vínculo descritas actualmente en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
+| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P08 | Probar límites de acceso | Verificar HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno, además del acceso autorizado por rol y vínculo; conservar evidencia de ejecución conforme a TS-11 en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
 
 ```{=latex}
 \normalsize
