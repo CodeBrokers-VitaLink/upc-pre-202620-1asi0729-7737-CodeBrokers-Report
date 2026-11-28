@@ -173,9 +173,9 @@ Los resultados obtenidos durante estas sesiones servirán posteriormente como ba
 
 #### 5.3.2. Registro de Entrevistas
 
-Se conservan cuatro registros de AV2. La ronda histórica reúne tres sesiones del segmento familiar y una del profesional. Para completar la cuota del segmento profesional hacen falta al menos dos sesiones adicionales, siempre que se confirme la reutilización de la sesión registrada. Para acreditar la versión TB2 se requiere confirmar el entorno de cada sesión y si los recorridos se ejecutaron sobre esa versión.
+Se conservan cuatro registros de AV2. La ronda histórica reúne tres sesiones del segmento familiar y una del profesional. La pauta de 5.3.1 prevé de tres a cinco entrevistas por segmento; el registro profesional contiene una, por lo que faltan al menos dos sesiones adicionales si se mantiene esa pauta. Para acreditar la versión TB2 se requiere confirmar el entorno de cada sesión y si los recorridos se ejecutaron sobre esa versión.
 
-Las capturas, enlaces y marcas de tiempo siguientes proceden del registro histórico. Los tres registros familiares remiten al mismo enlace de OneDrive y el segmento profesional tiene un enlace separado de SharePoint. Queda pendiente comprobar el acceso institucional en Stream, cotejar las marcas con las grabaciones y preparar el video consolidado del Anexo C.
+Las capturas, enlaces y marcas de tiempo siguientes proceden del registro histórico. Los tres registros familiares remiten al mismo enlace de OneDrive y el segmento profesional tiene un enlace separado de SharePoint. La comprobación HTTP del 28/11/2026 obtuvo respuesta 200 de las páginas familiares y una redirección a inicio de sesión para Fátima. No se verificó la reproducción de las grabaciones ni se cotejaron sus marcas. El Anexo C reúne los enlaces y rangos declarados para facilitar la revisión.
 
 ##### Segmento 1: Adultos mayores y sus familias que requieren acompañamiento preventivo
 
@@ -270,7 +270,7 @@ Antes de adoptar VitaLink indicó que necesitaría conocer con mayor detalle có
 - **Nombre y apellidos:** Jesus Arrollo
 - **Edad:** 26 años
 - **Distrito:** Surco
-- **Perfil:** Adulto mayor
+- **Rol evaluado:** Adulto mayor (participante de 26 años; evaluación del rol, no participación de una persona mayor).
 - **Segmento objetivo:** Familiares y adultos mayores
 - **Fecha de entrevista:** 10/11/2026
 - **Entrevistador:** Quiliano Motta, Kirk Douglas
@@ -319,9 +319,11 @@ Antes de adoptar VitaLink indicó que quisiera conocer con mayor claridad cómo 
 - **Edad:** 21 años
 - **Distrito:** Surco
 - **Perfil:** Profesional de salud
+- **Fecha de entrevista:** 10/11/2026, fecha indicada por el coordinador para la reconstrucción documental de la ficha.
+- **Hora de inicio:** no documentada.
 - **Entrevistador:** Said Conde, Yazid
-- **Timing:** [0:00]
-- **Duración:** [6:35]
+- **Timing:** 00:00 (posición del video; no corresponde a la hora del día).
+- **Duración:** 06:35 minutos (según el registro histórico).
 
 **Evidencia**
 
@@ -355,11 +357,99 @@ Fátima calificó su experiencia general con VitaLink con una puntuación de **5
 
 
 
+##### 5.3.2.1. Matriz por participante, tarea, resultado y decisión
+
+**Base documental:** los cuatro resúmenes de 5.3.2. Esta matriz reorganiza el registro histórico; no corresponde a nuevas entrevistas ni a una transcripción cotejada con los videos. Las tareas T01 a T11 corresponden, en el mismo orden, a la lista de tareas de 5.3.3: propuesta de valor, audiencias, acceso al panel, estado del adulto mayor, mediciones, prioridad de alertas, estados de alerta, detalle del paciente, filtros y búsqueda, navegación e idioma.
+
+**Cómo leer los resultados:** **R** identifica una conducta descrita en el registro de entrevista y **C** un comentario del participante, parafraseado del resumen. No se presentan como observaciones directas de esta revisión. Las decisiones y relaciones con H1 a H5 son interpretaciones del equipo; la severidad procede de la evaluación histórica de 5.3.3 y no de una puntuación otorgada por el entrevistado. Un guion indica que no se vinculó un problema puntuado, no una severidad cero.
+
+No hay tiempos por tarea ni una clasificación consistente de autonomía, ayuda o bloqueo. Por ello, no se calculan tasas de éxito ni tiempos promedio. Los rangos del Anexo C identifican sesiones completas; no sustituyen una marca de tiempo del hallazgo.
+
+**Participante: Samir**
+
+| ID / tarea | Resultado reportado | Dificultad y severidad histórica | Decisión de seguimiento |
+|---|---|---|---|
+| S-01 / T01–T02 | **C**: Comprendió la conexión entre adulto mayor, familia y personal de salud al explorar la presentación. | Sin dificultad específica consignada. — | Conservar la organización por audiencia; comprobar comprensión en una nueva sesión. |
+| S-02 / T04–T05 | **R**: El resumen registra que identificó a Carmen Morales y leyó unidades, fechas y medición reciente. | No se registró tiempo ni nivel de ayuda. — | Repetir la tarea con medición de tiempo y asistencia. |
+| S-03 / T06–T07 | **R+C**: Distinguió alertas y seguimiento; expresó dudas iniciales sobre generación automática y prioridad. | Origen y prioridad de alertas. H1 (2) | Explicar origen y prioridad; comprobar que el participante pueda explicarlos. |
+| S-04 / T05 | **C**: Propuso un resumen semanal de variación de mediciones. | Necesidad de interpretar evolución. H3 (2) | Contrastar con el resumen semanal documentado, sin equipararlo a gráficos completos. |
+| S-05 / T10 | **C**: Pidió conocer vinculación familiar y protección de información antes de adoptar la solución. | Visibilidad de privacidad y acceso. H5 (2) | Presentar quién tiene acceso y cómo se autoriza; repetir la pregunta de comprensión. |
+
+```{=latex}
+\clearpage
+```
+
+**Participante: Walter**
+
+| ID / tarea | Resultado reportado | Dificultad y severidad histórica | Decisión de seguimiento |
+|---|---|---|---|
+| W-01 / T01–T02 | **R+C**: El registro indica que identificó los tipos de usuario y describió el propósito de la plataforma. | Sin dificultad específica consignada. — | Conservar la diferenciación por audiencia y registrar la explicación en video. |
+| W-02 / T04–T05 | **R**: Identificó a Carmen Morales, unidades y fechas; distinguió registros recientes. | No se registró tiempo ni nivel de ayuda. — | Mantener contexto del paciente y comprobar lectura sin asistencia. |
+| W-03 / T06–T07 | **R+C**: Comprendió los estados tras explorar; inicialmente dudó sobre generación y responsable de atención. | Origen y responsabilidad de las alertas. H1 (2) | Reforzar explicación de origen y responsable; contrastar comprensión. |
+| W-04 / T05–T06 | **C**: Solicitó gráficos y mayor detalle de medición, valor, límite, fecha y acciones por alerta. | Detalle insuficiente y comparación de mediciones. H2 (3); H3 (2) | Priorizar el resumen de alerta; validar por separado tendencias. |
+| W-05 / T10 | **C**: Preguntó quién accede a los datos y cómo se protegen. | Visibilidad de permisos. H5 (2) | Explicar permisos y vínculos en la experiencia familiar. |
+
+```{=latex}
+\clearpage
+```
+
+**Participante: Jesús**
+
+| ID / tarea | Resultado reportado | Dificultad y severidad histórica | Decisión de seguimiento |
+|---|---|---|---|
+| J-01 / T04–T05–T07 | **R**: El resumen registra lectura de paciente, mediciones, fechas y estados de alerta. | Sin medida de autonomía o duración de la tarea. — | Repetir con una persona del segmento etario objetivo. |
+| J-02 / T05–T06 | **C**: Expresó dudas sobre registrar una medición y el significado de un valor anormal. | Necesidad de instrucciones y explicación del origen de alerta. H1 (2) | Separar el resultado de medición de la alerta y añadir instrucciones breves. |
+| J-03 / T10 | **C**: Sugirió textos importantes más grandes y explicaciones junto a símbolos. | Apoyo visual y legibilidad. H4 (2) | Revisar etiquetas, tamaño y contraste con personas mayores reales. |
+| J-04 / T05 | **C**: Propuso gráficos para observar evolución de mediciones. | Reconocimiento de tendencias. H3 (2) | Validar comprensión del resumen semanal y la necesidad de gráficos. |
+| J-05 / T10 | **C**: Pidió conocer quién puede visualizar sus mediciones y cómo se protege la información. | Visibilidad de privacidad. H5 (2) | Hacer comprensible el alcance de acceso dentro del panel. |
+
+```{=latex}
+\clearpage
+```
+
+**Participante: Fátima**
+
+| ID / tarea | Resultado reportado | Dificultad y severidad histórica | Decisión de seguimiento |
+|---|---|---|---|
+| F-01 / T01–T02 | **C**: Consideró clara la propuesta de monitoreo, alertas y seguimiento profesional en la Landing Page. | Sin dificultad específica consignada. — | Mantener el mensaje y comprobarlo con más participantes profesionales. |
+| F-02 / T06–T08–T09 | **R**: El resumen registra identificación de prioridades, navegación alerta–paciente y uso de filtros y búsqueda. | No se midió la reducción del tiempo de atención. — | Repetir la tarea con tiempos y datos de prueba equivalentes. |
+| F-03 / T06–T08 | **C**: Indicó que la lista de alertas presenta poca información antes de decidir sobre un paciente. | Contexto insuficiente en el listado. H2 (3) | Priorizar resumen útil y acceso al detalle; repetir la decisión de priorización. |
+| F-04 / T05–T08 | **C**: Solicitó gráficos de signos vitales e historial más detallado. | Comparación de evolución clínica. H3 (2) | Revisar información histórica; no declarar gráficos validados sin nueva prueba. |
+
+```{=latex}
+\clearpage
+```
+
+##### 5.3.2.2. Trazabilidad entre dificultad, severidad y cambio
+
+Las evidencias técnicas posteriores muestran cobertura funcional; no prueban por sí solas que un cambio se originara en estas entrevistas ni que resolviera la dificultad. No se declara un hallazgo cerrado sin volver a realizar la tarea con usuarios.
+
+| Hallazgo / severidad | Filas de la matriz | Cambio o cobertura documentada | Evidencia y estado de verificación |
+|---|---|---|---|
+| H1: origen de alerta / 2 | S-03, W-03, J-02 | El seguimiento de 5.3.3 describe valor y unidad si existe lectura vinculada. | Cobertura parcial descrita en las revisiones de 3.3. Las capturas de observaciones médicas de 5.2.3.5 no demuestran generación automática de alertas. Repetición con usuarios pendiente. |
+| H2: detalle del listado / 3 | W-04, F-03 | El seguimiento de 5.3.3 documenta tipo, fecha, gravedad, estado y acceso profesional al detalle. | No hay una comparación antes/después del mismo listado ni una nueva validación de priorización. Mantener prioridad alta. |
+| H3: evolución de mediciones / 2 | S-04, W-04, J-04, F-04 | Se documentan resumen semanal y filtro de lecturas en el panel familiar. | Es cobertura parcial, no evidencia de gráficos completos ni de comprensión de tendencias. Ver seguimiento de 5.3.3 y revisión de 3.3. |
+| H4: apoyo visual / 2 | J-03 | El seguimiento técnico describe etiquetas y texto traducido. La matriz responsive de 5.2.3.7 incorpora capturas de cinco tamaños. | Las capturas responsive no sustituyen pruebas de contraste, teclado, lectura ni evaluación con adultos mayores. |
+| H5: privacidad y acceso / 2 | S-05, W-05, J-05 | La API protege recursos sin sesión: las pruebas públicas API-05 a API-08 de 5.2.3.6.1 obtuvieron HTTP 401. | Control técnico comprobado sin sesión; falta comprobar que los participantes comprendan quién accede a sus datos. No se equipara seguridad del backend con claridad de la interfaz. |
+
+```{=latex}
+\clearpage
+```
+
+##### 5.3.2.3. Grabaciones, procedencia y datos por completar
+
+El Anexo C reúne las cuatro entrevistas, sus enlaces y los rangos declarados. Los enlaces se adjuntan como referencias audiovisuales; no se incorporaron archivos de video al repositorio. La comprobación de acceso HTTP se conserva en `docs/validation/video-access.json`, y la matriz editable en `docs/validation/participant-task-matrix.json`.
+
+- Las tres entrevistas familiares remiten al mismo identificador de archivo. Los tiempos declarados son compatibles con segmentos consecutivos, pero falta verificar la reproducción y que cada intervalo corresponda al participante indicado.
+- El video de Fátima redirige a inicio de sesión. Se necesita acceso autorizado para los evaluadores y confirmar su fecha y horario con un registro original. El 10/11/2026 se incorporó como fecha indicada por el coordinador durante la reconstrucción documental; la hora de inicio no figura en el registro.
+- Jesús tiene 26 años y evaluó el rol de adulto mayor, según confirmación del coordinador. Su sesión no acredita participación de una persona mayor real.
+- Para cerrar la trazabilidad, faltan marcas de tiempo por tarea/hallazgo, versión o URL evaluada, dispositivo, nivel de ayuda y una nueva evaluación de las mejoras. La pauta de tres a cinco entrevistas profesionales de 5.3.1 requiere al menos dos sesiones más.
+
 #### 5.3.3. Evaluaciones según heurísticas
 
 Esta sección reúne los hallazgos de la evaluación de AV2 según criterios de **usabilidad, diseño inclusivo y arquitectura de información**. Para cada problema se presenta la evidencia recogida en las entrevistas, su severidad y una recomendación de mejora. El seguimiento para TB2 se presenta al final; las severidades se conservan hasta realizar una nueva evaluación con usuarios.
 
-Los problemas identificados se obtuvieron a partir de las dificultades, dudas y sugerencias manifestadas por los participantes durante la interacción con la Landing Page y la Frontend Web Application.
+Los problemas identificados se obtuvieron a partir de las dificultades, dudas y sugerencias consignadas en los resúmenes de entrevista. La matriz de 5.3.2.1 identifica el origen de cada resultado y 5.3.2.2 vincula hallazgos, severidad y seguimiento técnico; las interpretaciones no se presentan como reproducción directa de las grabaciones.
 
 ##### UX Heuristics & Principles Evaluation
 
@@ -607,7 +697,7 @@ También se recomienda mostrar mensajes de confianza y privacidad en los puntos 
 
 ##### Resultados generales de la evaluación
 
-La evaluación realizada permitió identificar que la experiencia general de VitaLink fue favorable para los participantes. Los usuarios lograron navegar por las principales secciones, comprender la finalidad de la plataforma, identificar mediciones y reconocer los diferentes estados de las alertas.
+Los resúmenes históricos describen una experiencia general favorable y reportan navegación por las principales secciones, comprensión de la finalidad de la plataforma, lectura de mediciones y reconocimiento de estados de alerta. Esta síntesis es una interpretación documental, no una medida de éxito obtenida de una nueva revisión de las grabaciones.
 
 En el segmento familiar, los participantes valoraron especialmente la posibilidad de consultar el estado de un adulto mayor desde una interfaz centralizada, así como la organización y claridad visual de la información.
 
@@ -615,7 +705,7 @@ En el registro del segmento profesional se valoró disponer de pacientes y alert
 
 Las principales oportunidades de mejora identificadas se concentran en proporcionar mayor detalle sobre las alertas, incorporar visualizaciones de evolución de las mediciones, reforzar algunos elementos de accesibilidad y comunicar de forma más visible los mecanismos de privacidad y control de acceso.
 
-No se identificaron problemas de severidad **4**, debido a que ninguno de los participantes quedó impedido de continuar utilizando la plataforma. El problema de mayor prioridad corresponde a la cantidad de información disponible en las alertas, clasificado con severidad **3**, debido a su importancia para la toma de decisiones y priorización de pacientes.
+Los resúmenes no consignan bloqueos completos y la evaluación histórica no asignó severidad **4**. La ausencia de una marca de bloqueo en el registro no sustituye su comprobación en video. El problema de mayor prioridad corresponde a la cantidad de información disponible en las alertas, clasificado con severidad **3**, debido a su importancia para la toma de decisiones y priorización de pacientes.
 
 Los resultados obtenidos servirán como referencia para futuras iteraciones de VitaLink, permitiendo mejorar la experiencia de familiares, adultos mayores y profesionales de salud.
 
