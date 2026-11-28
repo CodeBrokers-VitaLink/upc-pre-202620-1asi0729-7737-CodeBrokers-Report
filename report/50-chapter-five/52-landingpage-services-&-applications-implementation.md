@@ -989,11 +989,11 @@ Se revisó visualmente la disposición del encabezado, los textos, los accesos y
 |---|---|---|---|
 | R-01 | 360 × 800 | Conforme en el área visible. | Encabezado compacto con menú, idioma y selector de audiencia. Título y descripción distribuidos en varias líneas; los dos botones se apilan y se leen completos. |
 | R-02 | 390 × 844 | Conforme en el área visible. | Se mantiene la disposición móvil. Los botones «Unirme como proveedor» y «Solicitar información técnica» aparecen completos y separados. |
-| R-03 | 768 × 1024 | Evidencia parcial. | Se observan encabezado compacto, botones en una fila e imagen debajo del texto. El título principal no aparece en la captura; se necesita repetirla desde el inicio para distinguir desplazamiento de un posible problema de visualización. |
+| R-03 | 768 × 1024 | Evidencia parcial. | Se observan encabezado compacto, botones en una fila e imagen debajo del texto. La captura actualizada muestra «monitoreo de precisión 24/7», pero no la primera parte del título («Optimice el seguimiento preventivo con»). Se requiere comprobar la página desde el inicio y el posible solapamiento con el encabezado. |
 | R-04 | 1366 × 768 | Conforme en el área visible. | Menú horizontal, contenido en dos columnas e imagen a la derecha. Ambos accesos principales se mantienen dentro del área visible. |
 | R-05 | 1920 × 1080 | Conforme en el área visible. | Contenido centrado, dos columnas y comienzo de la sección siguiente. Menú, selector de audiencia, idiomas y botones son visibles. |
 
-**Resultado de la revisión:** las capturas evidencian cambios de disposición entre móvil, tableta y escritorio. No se aprecian recortes laterales del contenido mostrado. La captura de tableta requiere una comprobación adicional del título; las capturas estáticas no permiten descartar desbordamiento horizontal en otras secciones ni confirmar el destino de los accesos. Queda pendiente probar los clics, el menú desplegable, el cambio de audiencia e idioma y el recorrido completo de la página.
+**Resultado de la revisión:** las capturas evidencian cambios de disposición entre móvil, tableta y escritorio. No se aprecian recortes laterales del contenido mostrado. La captura actualizada de tableta sigue mostrando el título incompleto y requiere comprobar el inicio de la página y su relación con el encabezado; las capturas estáticas no permiten descartar desbordamiento horizontal en otras secciones ni confirmar el destino de los accesos. Queda pendiente probar los clics, el menú desplegable, el cambio de audiencia e idioma y el recorrido completo de la página.
 
 **Capturas por resolución**
 
@@ -1025,11 +1025,11 @@ Se revisó visualmente la disposición del encabezado, los textos, los accesos y
 \clearpage
 ```
 
-**R-03 · 768 × 1024 px**
+**R-03 · 768 × 1024 px (captura actualizada)**
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-768x1024.png}
+\includegraphics[width=0.9\linewidth,height=0.7\textheight,keepaspectratio]{assets/landing-responsive-768x1024-v2.png}
 \end{center}
 ```
 
