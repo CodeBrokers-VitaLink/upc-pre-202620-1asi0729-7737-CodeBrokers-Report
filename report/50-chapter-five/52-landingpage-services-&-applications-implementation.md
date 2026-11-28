@@ -625,7 +625,7 @@ La imagen representa a los cinco integrantes del grupo; no es una captura de la 
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | El Sprint 2 documentó interfaces Angular para profesionales y familiares y consumo de una API de demostración. El repositorio posterior del backend documenta módulos IAM, Providers y Care con persistencia JPA; el frontend posterior declara flujos integrados. Estas fuentes describen evolución técnica, no el compromiso acordado en el planning. |
-| **Date / Time / Location** | 12/11/2026, 8:00 p. m. (hora de Lima). Reunión virtual mediante Microsoft Teams. |
+| **Date / Time / Location** | 12/11/2026, 8:00 p. m.. Reunión virtual mediante Microsoft Teams. |
 | **Prepared By** | Yazid Said Conde (BL4Z3K4D), responsable de coordinar la reunión y registrar sus acuerdos. |
 | **Attendees (to planning meeting)** | Fernando Fabrizio Contreras Panuera; Pablo Martinez Gaona; Kirk Douglas Quiliano Motta; Yazid Said Conde; Deiby Juan Vargas Manchinelli. Participó todo el equipo, según confirmación del coordinador. |
 | **Sprint 2 Review Summary** | El Report aporta capturas de paneles médico y familiar, alertas y URL del frontend desplegado en Vercel. Su sección 5.2.2.6 identifica una API de demostración; no hay en esa revisión evidencia de servicios REST definitivos. La aceptación final de las siete historias sigue pendiente de cotejo con el tablero. |
@@ -964,7 +964,7 @@ En el Sprint 3 se documentaron por primera vez los RESTful Web Services de VitaL
 
 ##### 5.2.3.6.1. Comprobación HTTP del despliegue público
 
-**Entorno:** backend publicado en Render. **Fecha:** 28/11/2026, 17:05 (hora de Lima). Se enviaron diez peticiones HTTP al despliegue público; no se ejecutaron contra localhost. Las consultas no incluyeron tokens ni credenciales y no crearon ni modificaron registros. La petición POST de inicio de sesión utilizó un cuerpo vacío para comprobar la validación de entrada.
+**Entorno:** backend publicado en Render. **Fecha:** 28/11/2026, 17:05. Se enviaron diez peticiones HTTP al despliegue público; no se ejecutaron contra localhost. Las consultas no incluyeron tokens ni credenciales y no crearon ni modificaron registros. La petición POST de inicio de sesión utilizó un cuerpo vacío para comprobar la validación de entrada.
 
 **Accesos comprobados:** [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) y [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs), ambos con HTTP 200. El contrato descargado declara OpenAPI 3.1.0, versión de API 1.0.0 y autenticación bearer de formato opaque. La respuesta HTML de Swagger confirma acceso a la página; no equivale a una prueba interactiva de todos sus controles.
 
