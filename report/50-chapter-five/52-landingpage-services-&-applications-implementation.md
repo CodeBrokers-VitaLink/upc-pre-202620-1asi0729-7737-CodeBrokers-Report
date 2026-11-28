@@ -612,11 +612,11 @@ Estas evidencias permitirán identificar los aportes realizados por cada integra
 
 ### 5.2.3. Sprint 3
 
-El Product Backlog de la sección 3.3 es la línea base para identificar historias y Story Points. La documentación de Sprint 2 registra siete historias de interfaz y un compromiso de 19 SP; sus evidencias muestran vistas de la aplicación y una API de demostración, pero no acreditan por sí solas la aceptación final de cada historia. Los repositorios de frontend y backend contienen trabajo posterior de integración, por lo que se separa aquí el contexto técnico observable del compromiso del Sprint 3. El equipo confirmó el alcance indicado en 5.2.3.1; queda pendiente incorporar el acta o tablero que lo respalde y precise su fecha de corte.
+El Product Backlog de la sección 3.3 es la línea base para identificar historias y Story Points. La documentación de Sprint 2 registra siete historias de interfaz y un compromiso de 19 SP; sus evidencias muestran vistas de la aplicación y una API de demostración, pero no acreditan por sí solas la aceptación final de cada historia. Los repositorios de frontend y backend contienen trabajo posterior de integración, por lo que se separa aquí el contexto técnico observable del compromiso del Sprint 3. La ficha de 5.2.3.1 registra los acuerdos de planificación confirmados por el coordinador del equipo. El cierre de las historias se presenta por separado en 5.2.3.3, con la misma fuente declarada.
 
 #### 5.2.3.1. Sprint Planning 3
 
-La siguiente ficha conserva la estructura de los dos plannings anteriores. La fecha, la hora y la aprobación de TS-02, TS-04, TS-05 y TS-11 se registran según la confirmación de Yazid Said Conde, integrante del equipo. Los campos restantes requieren confirmación o respaldo documental; el código y los PR aportan trazabilidad técnica.
+La siguiente ficha registra la planificación del Sprint 3 a partir de la confirmación de Yazid Said Conde, responsable de coordinar la reunión y registrar los acuerdos. Distingue el compromiso acordado al planificar del resultado comunicado al cierre. Los repositorios y PR de 5.2.3.4 complementan la trazabilidad técnica.
 
 ![Representación ilustrativa de los integrantes de CodeBrokers para Sprint Planning 3.](assets/reunion-1.png){width=90%}
 
@@ -625,17 +625,26 @@ La imagen representa a los cinco integrantes del grupo; no es una captura de la 
 | Sprint # | Sprint 3 |
 |---|---|
 | **Sprint Planning Background** | El Sprint 2 documentó interfaces Angular para profesionales y familiares y consumo de una API de demostración. El repositorio posterior del backend documenta módulos IAM, Providers y Care con persistencia JPA; el frontend posterior declara flujos integrados. Estas fuentes describen evolución técnica, no el compromiso acordado en el planning. |
-| **Date / Time / Location** | 12/11/2026, 8:00 p. m. (hora de Lima), según confirmación del equipo. Medio de reunión pendiente de confirmar. |
-| **Prepared By** | [PENDIENTE: confirmar responsable de la reunión o acta]. |
-| **Attendees (to planning meeting)** | [PENDIENTE: confirmar asistencia efectiva]. |
+| **Date / Time / Location** | 12/11/2026, 8:00 p. m. (hora de Lima). Reunión virtual mediante Microsoft Teams. |
+| **Prepared By** | Yazid Said Conde (BL4Z3K4D), responsable de coordinar la reunión y registrar sus acuerdos. |
+| **Attendees (to planning meeting)** | Fernando Fabrizio Contreras Panuera; Pablo Martinez Gaona; Kirk Douglas Quiliano Motta; Yazid Said Conde; Deiby Juan Vargas Manchinelli. Participó todo el equipo, según confirmación del coordinador. |
 | **Sprint 2 Review Summary** | El Report aporta capturas de paneles médico y familiar, alertas y URL del frontend desplegado en Vercel. Su sección 5.2.2.6 identifica una API de demostración; no hay en esa revisión evidencia de servicios REST definitivos. La aceptación final de las siete historias sigue pendiente de cotejo con el tablero. |
-| **Sprint 2 Retrospective Summary** | [PENDIENTE: incorporar acuerdos e impedimentos reales de la retrospectiva]. |
-| **Sprint 3 Goal** | [PENDIENTE: confirmar objetivo aprobado por el equipo]. Como propuesta de refinamiento: verificar de extremo a extremo la consulta y atención de alertas entre la aplicación Angular y la API persistente, incluidos permisos por rol y evidencia de pruebas. |
+| **Sprint 2 Retrospective Summary** | Los acuerdos específicos de la retrospectiva del Sprint 2 no fueron proporcionados para esta actualización; no se reconstruyen a partir de los PR. |
+| **Sprint 3 Goal** | Integrar la consulta y atención de alertas entre el frontend y el backend, permitiendo registrar observaciones y controlar el acceso según el rol y la relación con el paciente. |
 | **Sprint Goal & User Stories** | TS-02, TS-04, TS-05 y TS-11, aprobadas según confirmación del equipo. Véase la sección 3.1 para los criterios y 3.3 para sus estimaciones. La aprobación del alcance no implica aceptación de las historias como terminadas. |
-| **Sprint 3 Velocity** | [PENDIENTE: calcular velocidad histórica con historias aceptadas o registrar capacidad prevista acordada; no se infiere de Sprint 2]. |
+| **Sprint 3 Velocity** | Alcance planificado: 13 SP. Resultado comunicado al cierre: 13 SP completados de 13 SP comprometidos, según el coordinador. Esta cifra corresponde al Sprint 3 y no es un promedio de velocidad histórica. |
 | **Sum of Story Points** | 13 SP correspondientes a las cuatro historias aprobadas: TS-02 (3), TS-04 (3), TS-05 (2) y TS-11 (5), según la línea base de 3.3. |
+| **Fuente de los acuerdos** | Confirmación directa de Yazid Said Conde, coordinador e integrante de CodeBrokers, para la actualización del informe. Los datos de reunión, asistencia, alcance y cierre proceden de su declaración; no se adjuntó un acta contemporánea ni una grabación verificable. |
 
-La propuesta depende de verificar el contrato REST y la persistencia de alertas, la identidad de la sesión y los permisos de médico y familiar. Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso por rol y vínculo con el paciente: HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno. Esta versión del criterio es la referencia para las pruebas; no demuestra qué versión se aprobó en la reunión ni la aceptación de la historia.
+**Acuerdos de planificación y seguimiento**
+
+1. Trabajar TS-02, TS-04, TS-05 y TS-11 como alcance comprometido del Sprint 3, con un total de 13 SP.
+2. Orientar el trabajo al listado de alertas, la transición de estados, el registro de observaciones y el control de acceso a los datos de salud.
+3. Centralizar la coordinación de la reunión y el registro de acuerdos en Yazid Said Conde.
+
+El coordinador confirmó posteriormente que se terminaron las cuatro historias comprometidas. Este resultado se registra en 5.2.3.3 como cierre comunicado por el equipo. No se infiere una ejecución independiente de todos los escenarios de aceptación a partir de esa declaración.
+
+Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso por rol y vínculo con el paciente: HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno. Estos criterios permiten contrastar el resultado comunicado con la evidencia técnica y de pruebas.
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
@@ -649,11 +658,23 @@ La matriz incluye a los cinco integrantes con los usernames registrados en los S
 | Said Conde, Yazid | BL4Z3K4D |  |  |  |  |  |
 | Vargas Manchinelli, Deiby Juan | poluxbinPe |  |  |  |  |  |
 
+**Coordinación confirmada:** Yazid Said Conde coordinó la reunión de Microsoft Teams y registró los acuerdos; participaron los cinco integrantes. Esta función no determina por sí sola la distribución de los módulos técnicos de la matriz.
+
 La distribución L/C requiere el acta, las tarjetas asignadas o PRs asociados inequívocamente al Sprint 3. Los PRs técnicos consultados identifican módulos y cambios, pero no acreditan por sí solos el reparto de responsabilidades de esta ceremonia. El trabajo documental de Kirk queda identificado como responsabilidad de este encargo, pendiente de ratificación como aspecto del Sprint.
 
 #### 5.2.3.3. Sprint Backlog 3
 
-**Estado del compromiso:** el equipo confirmó la aprobación de TS-02, TS-04, TS-05 y TS-11 (13 SP), como se registra en 5.2.3.1. La tabla siguiente mantiene una **propuesta de desglose en tareas**; sus asignaciones, estimaciones en horas y estados requieren contraste con el Sprint Board 3 o el acta. No constituye una relación de trabajo terminado. Conserva los ID, títulos y SP del Product Backlog; los IDs `S3-P01` a `S3-P08` son referencias locales de esta propuesta y no identificadores de Trello. Las horas, responsables y estados del tablero requieren confirmación. No se asigna `Done` a partir de la existencia de código o de una guía de despliegue.
+**Alcance y cierre comunicado:** el equipo comprometió TS-02, TS-04, TS-05 y TS-11 (13 SP). Yazid Said Conde confirmó que las cuatro historias fueron terminadas. La siguiente tabla registra ese resultado por historia, según la declaración del coordinador.
+
+| Story Id | Historia comprometida | SP | Resultado comunicado |
+|---|---|---:|---|
+| TS-02 | Listado de alertas | 3 | Terminada, según confirmación del coordinador. |
+| TS-04 | Transición de estado de una alerta | 3 | Terminada, según confirmación del coordinador. |
+| TS-05 | Observaciones sobre una alerta | 2 | Terminada, según confirmación del coordinador. |
+| TS-11 | Control de acceso a datos de salud (RBAC) | 5 | Terminada, según confirmación del coordinador. |
+| **Total** | **4 de 4 historias comprometidas** | **13** | **13 de 13 SP completados, según el equipo.** |
+
+**Desglose técnico para contraste:** la tabla de tareas que sigue conserva las referencias locales `S3-P01` a `S3-P08`; no son identificadores de Trello. No se proporcionaron las asignaciones individuales, las horas ni los estados de esas tareas. Por ello, se mantiene su carácter de propuesta de desglose y verificación, separado del cierre de historias confirmado por el equipo.
 
 ```{=latex}
 \begin{landscape}
