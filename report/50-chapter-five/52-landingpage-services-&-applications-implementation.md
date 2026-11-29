@@ -1341,6 +1341,26 @@ La [evidencia HTTP de la consulta](../../docs/api/sprint4-observation-results.js
 
 La aplicación confirmó las dos escrituras en pantalla. Los códigos HTTP registrados corresponden a las consultas ejecutadas en Swagger. El correo figuró en cola en la interfaz y su entrega queda sin verificar. El contrato de las operaciones se detalla en 5.2.4.6.
 
+##### Capturas de la prueba de ejecución
+
+Las figuras muestran una segunda ejecución del flujo en Render con un paciente ficticio distinto. El registro HTTP enlazado en esta sección corresponde a la primera ejecución.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/E4-04-panel-medico.png}
+\caption{E4-04. Panel médico con la confirmación de envío y el texto de la observación guardada.}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/E4-05-panel-familiar.png}
+\caption{E4-05. Panel familiar tras recargar, con la misma observación y el estado «Atendido».}
+\end{figure}
+```
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 El contrato de la API de VitaLink incorpora el registro de observaciones médicas, las notificaciones por destinatario y el catálogo ficticio de colegiaturas. La revisión cotejó los controllers, resources, servicios y configuración de seguridad del Backend. La integración de estas funciones se identifica en los commits [7d77b42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42) y [a99d9a4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4), incluidos mediante el [PR 8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8). El Anexo A identifica la revisión completa.
