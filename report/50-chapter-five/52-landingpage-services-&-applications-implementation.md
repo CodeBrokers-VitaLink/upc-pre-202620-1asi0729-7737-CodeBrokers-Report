@@ -1387,6 +1387,21 @@ La planificación se hizo de forma asíncrona en el chat del equipo. Los mensaje
 
 **Trabajo adicional no planificado.** Entre el 28/11 y el 29/11/2026 se agregó la simulación de emergencias con la dirección del paciente y la solicitud de ambulancia controlada por el médico, relacionada con US-26. No formó parte del compromiso y no suma a la velocidad del Sprint; se registra en 5.2.4.3.
 
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Cada aspecto del Sprint 4 tiene un **Leader (L)**, responsable de su resultado, y **Collaborators (C)**, que aportan revisión o insumos. La distribución sigue el reparto fechado de 5.2.4.1 y la autoría registrada en GitHub.
+
+| Team Member | GitHub Username | Observaciones y estados (US-16, US-15) | Avisos (TS-10) | Validación de colegiatura (US-04) | Despliegue y evidencia de ejecución | Requisitos, validación y arquitectura | Gestión del Sprint |
+|---|---|---|---|---|---|---|---|
+| Yazid Said Conde | BL4Z3K4D | L | L | L | C | C | C |
+| Pablo Martinez Gaona | de123kl / Delzekl | C | C | C | L |  |  |
+| Kirk Douglas Quiliano Motta | Kirkcito |  |  |  | C | L | C |
+| Deiby Juan Vargas Manchinelli | poluxbinPe |  |  |  |  | C | L |
+
+**L:** Leader · **C:** Collaborator
+
+Yazid lideró la implementación en el backend y el frontend. Pablo probó el recorrido en Render y documentó la implementación, la ejecución y el despliegue. Kirk actualizó los requisitos, la validación, la arquitectura y la documentación de servicios. Deiby gestionó la planificación, el backlog y la trazabilidad del Sprint.
+
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 Se revisaron las ramas `main` del [frontend (53badd4)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/53badd467edd274128be7d89b087023b05e2eccd) y del [backend (006d93c)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c1a01b1d58428956f0cd87abe5f6206426). Los commits identifican los cambios de cada componente.
