@@ -60,17 +60,11 @@ La Frontend Web Application seguirá los principios de Material Design y utiliza
 
 #### Software Development
 
-La solución VitaLink estará compuesta por una Landing Page, una Frontend Web Application y RESTful Web Services.
+La Landing Page utiliza HTML, CSS y JavaScript. La aplicación web utiliza Angular 22, TypeScript 6, Angular Material y ngx-translate. Para desarrollo local se instalan las dependencias con `npm ci` y se ejecuta `npm start`. El frontend local se abre en `http://localhost:4200` y consulta `http://localhost:8080/api/v1`.
 
-La Landing Page será desarrollada utilizando HTML5, CSS3 y JavaScript, permitiendo construir una interfaz web responsive orientada a comunicar la propuesta de valor de VitaLink.
+El backend utiliza Java 26, Spring Boot 4.0.6, Spring Data JPA, Spring Security y SpringDoc OpenAPI. El repositorio incluye Maven Wrapper y una configuración de Docker Compose para ejecutar la API y MySQL 8.4 en local con `docker compose up --build`. El perfil de producción usa TiDB Cloud.
 
-La Frontend Web Application será desarrollada utilizando Angular Framework junto con TypeScript, además de HTML5 y CSS3 para la estructura y presentación de las interfaces.
-
-Los RESTful Web Services serán desarrollados utilizando Java, Spring Boot Framework y Spring Data JPA, permitiendo implementar la lógica de negocio y gestionar la persistencia de información de VitaLink.
-
-Como entornos de desarrollo se utilizarán Visual Studio Code para el desarrollo de componentes frontend, Landing Page y documentación, e IntelliJ IDEA para el desarrollo de los RESTful Web Services.
-
-Para la gestión de dependencias de la Frontend Web Application se utilizarán Node.js y NPM.
+Los entornos de edición documentados son Visual Studio Code para web e informe, e IntelliJ IDEA para el backend.
 
 Enlaces:
 
@@ -102,17 +96,7 @@ Enlaces:
 
 #### Software Documentation
 
-La documentación general del proyecto será elaborada mediante archivos Markdown almacenados dentro del repositorio público del Project Report en GitHub.
-
-Para la documentación de los RESTful Web Services se utilizará OpenAPI Specification mediante Swagger, permitiendo documentar los endpoints disponibles, métodos HTTP, parámetros, requests y responses correspondientes a los servicios implementados.
-
-Repositorios actuales del proyecto:
-
-- Project Report Repository:
-  <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report>
-
-- Landing Page Repository:
-  <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page>
+El informe se mantiene en Markdown y se convierte a PDF con Pandoc y LuaLaTeX. El contrato REST se consulta en [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) o como [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs).
 
 Enlaces:
 
@@ -135,47 +119,18 @@ El equipo utilizará **GitFlow Workflow** para organizar las ramas de desarrollo
 
 ---
 
-## 5.1.2. Source Code Management
+### 5.1.2. Source Code Management
 
-Para la gestión del código fuente y el seguimiento de modificaciones durante el desarrollo de VitaLink, se utilizará **Git como sistema de control de versiones** y **GitHub como plataforma colaborativa para almacenar, administrar y revisar los repositorios del proyecto**.
+Los cuatro repositorios se gestionan con Git y se alojan en la organización [CodeBrokers-VitaLink](https://github.com/CodeBrokers-VitaLink).
 
-El equipo aplicará una estrategia basada en **Git Flow Workflow**, permitiendo organizar el desarrollo mediante el uso de ramas según el propósito de cada modificación realizada. Esta metodología permite mantener una rama principal con una versión estable del proyecto, mientras que las ramas de desarrollo permiten implementar nuevas funcionalidades y realizar pruebas antes de integrar los cambios al producto final.
+| Repositorio | Contenido versionado |
+|---|---|
+| [Project Report](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report) | Informe Markdown, evidencias, diagramas y configuración de exportación. |
+| [Landing Page](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page) | Sitio estático y accesos para médicos y familiares. |
+| [Frontend Web Application](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend) | Aplicación Angular, recursos de traducción y configuración de Render. |
+| [Backend RESTful API](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend) | Código Java, contrato generado por SpringDoc, Dockerfile y configuración de Render. |
 
-La estructura de ramas utilizada para el desarrollo de la Landing Page de VitaLink es la siguiente:
-
-- **main:** Rama principal que contiene la versión estable del proyecto y representa el estado preparado para despliegue.
-
-- **develop:** Rama utilizada para integrar, validar y probar los cambios desarrollados antes de incorporarlos a la versión estable.
-
-- **feat/family-and-clinical-sections:** Rama creada para desarrollar las secciones relacionadas con familiares y contenido clínico de la Landing Page.
-
-- **feat/pricing-tiers-and-testimonials:** Rama creada para implementar las secciones relacionadas con planes de precios y testimonios de usuarios.
-
-El uso de ramas independientes permite que los integrantes del equipo puedan trabajar de manera paralela sobre funcionalidades específicas sin afectar directamente la versión estable del proyecto. Una vez finalizada y validada una funcionalidad, los cambios son integrados mediante procesos de **merge** hacia la rama correspondiente.
-
-Además, GitHub permite mantener la trazabilidad del desarrollo mediante el historial de commits, facilitando la identificación de los cambios realizados durante la implementación del proyecto. Para la descripción de modificaciones se utilizaron mensajes de commit siguiendo una estructura basada en **Conventional Commits**, permitiendo reconocer fácilmente el propósito de cada actualización.
-
-Los principales tipos de commits utilizados fueron:
-
-- **feat:** Utilizado para la incorporación de nuevas funcionalidades o componentes dentro del proyecto.
-
-
-Enlace de la Landing Page desplegada mediante GitHub Pages: <https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
-
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/87b3ec15-9caa-4c99-a88b-d61961d2e89c" />
-
-Repositorio GitHub de la Landing Page: <https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page>
-
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/58229ef4-7fb6-4070-b245-ce89d18eedf0" />
-
-Repositorio GitHub de los archivos feature
-
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/d1c5bd44-d8aa-45b5-9120-ea35d56b9945" />
-
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/db69ab32-a093-4110-88ee-683fa27a2888" />
-
-
----
+El equipo utiliza un flujo basado en GitFlow. Las ramas `feature/…` parten de `develop` y se integran allí mediante Pull Request. `main` reúne los cambios destinados a publicación. El historial se consulta por commit y PR. Por ejemplo, la integración de observaciones del frontend pasó por el [PR #8 hacia develop](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/8) y el [PR #9 hacia main](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/9).
 
 ### 5.1.3. Source Code Style Guide & Conventions
 
@@ -382,58 +337,14 @@ La aplicación de estas convenciones permitirá mantener una estructura uniforme
 
 ### 5.1.4. Software Deployment Configuration
 
-La configuración de despliegue de VitaLink se organiza según los diferentes componentes que conforman la solución, separando la Landing Page, la aplicación web y los servicios backend. Esta distribución permite mantener una separación clara de responsabilidades entre la interfaz pública, la aplicación de usuario y los servicios internos del sistema.
+| Componente | Plataforma y configuración | Acceso público |
+|---|---|---|
+| Landing Page | GitHub Pages publica el HTML, CSS y JavaScript estáticos del repositorio. | [Landing Page](https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/) |
+| Frontend Web Application | Render Static Site. `npm ci && npm run build` con Node.js 24.21.0. Publica `dist/vitalink-frontend/browser`. | [Aplicación web](https://vitalink-frontend-963x.onrender.com/) |
+| Backend RESTful API | Render Web Service con Docker, perfil `prod` y persistencia en TiDB Cloud. | [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) y [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs) |
 
-Cada componente contará con su propio repositorio y configuración de despliegue, permitiendo administrar de manera independiente su ciclo de desarrollo, pruebas y publicación.
+El [Blueprint del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/53badd467edd274128be7d89b087023b05e2eccd/render.yaml) reescribe `/*` hacia `/index.html` para que Angular resuelva sus rutas al recargar. `environment.production.ts` apunta por HTTPS a la API de Render bajo `/api/v1`.
 
-Actualmente, la primera versión desplegada corresponde a la Landing Page del proyecto, la cual fue publicada utilizando GitHub Pages debido a que está compuesta por archivos estáticos desarrollados con HTML, CSS y JavaScript.
+El [Blueprint del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/006d93c1a01b1d58428956f0cd87abe5f6206426/render.yaml) configura `/v3/api-docs` como comprobación de salud y `DATABASE_DDL_AUTO=validate`. En Render se definen las variables `DATABASE_*` y `FRONTEND_ORIGIN`. Esta última indica el origen HTTPS autorizado del frontend, sin barra final. Las credenciales de TiDB se guardan en el entorno del backend.
 
-Los componentes considerados para la configuración de despliegue son los siguientes:
-
-\begin{longtable}{|p{0.18\textwidth}|p{0.22\textwidth}|p{0.20\textwidth}|p{0.30\textwidth}|}
-\hline
-\textbf{Component} & \textbf{Repository} & \textbf{Deployment platform} & \textbf{Main purpose} \\
-\hline
-
-Landing Page &
-CodeBrokers Landing Page &
-GitHub Pages &
-Presentar la propuesta de valor de VitaLink y comunicar las principales funcionalidades del producto a los usuarios. \\
-\hline
-
-Frontend Web Application &
-CodeBrokers-webapp &
-Render &
-Permitir la interacción de usuarios con la plataforma mediante una aplicación web funcional. \\
-\hline
-
-RESTful Web Services &
-CodeBrokers-platform &
-Render &
-Proporcionar servicios backend mediante APIs REST para la comunicación con la aplicación web. \\
-\hline
-
-Report &
-CodeBrokers Report &
-GitHub &
-Mantener la documentación técnica, evidencias y avances del proyecto. \\
-\hline
-
-\end{longtable}
-
-La Landing Page fue desplegada mediante GitHub Pages utilizando la rama configurada para publicación del repositorio. El servicio permite generar una URL pública accesible desde cualquier navegador, facilitando la validación y demostración del avance desarrollado.
-
-Enlace de despliegue:
-
-<https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/>
-
-Para la gestión del código desplegado se mantiene una separación entre desarrollo y publicación, permitiendo realizar modificaciones mediante ramas independientes antes de integrarlas a la versión estable.
-
-El proceso general de despliegue considera las siguientes etapas:
-
-- Desarrollo de nuevas funcionalidades dentro de ramas específicas.
-- Validación de los cambios realizados.
-- Integración mediante procesos de merge hacia la rama correspondiente.
-- Publicación del contenido actualizado mediante la plataforma de despliegue definida.
-
-La configuración actual permite mantener una estructura organizada del proyecto, facilitando futuras integraciones de la Web Application y los RESTful Web Services durante las siguientes etapas de implementación de VitaLink.
+La [guía de despliegue del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/006d93c1a01b1d58428956f0cd87abe5f6206426/DEPLOYMENT.md) describe las tablas de observaciones y avisos y la configuración de correo con `RESEND_API_KEY` y `MAIL_FROM`. La aplicación consulta los avisos internos mediante la API. La comprobación pública de esta versión se registra en 5.2.4.7.
