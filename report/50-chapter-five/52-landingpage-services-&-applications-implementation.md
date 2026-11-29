@@ -1614,3 +1614,39 @@ La navegación actual desde la landing se comprobó en un navegador de escritori
 \caption{VitaLink, pantalla pública de inicio de sesión (captura de referencia).}
 \end{figure}
 ```
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En el Sprint 4 el equipo mantuvo GitFlow en los tres repositorios. La implementación se concentró en el backend y el frontend, y la documentación se repartió en cuatro partes del informe, cada una en su rama y su PR. La matriz relaciona a cada integrante con su tarea, su rama, su PR o commit, quién lo integró y el resultado.
+
+| Integrante | Tarea o historia | Rama | Commit / PR | Integró | Resultado |
+|---|---|---|---|---|---|
+| Yazid Said | S4-T01 a S4-T03 · observaciones, avisos y colegiatura (US-16, US-15, TS-10, US-04) | `feature/observaciones-notificaciones-validacion-medica` | [Backend PR #8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8), commits `7d77b42` y `a99d9a4` | Yazid Said | Merge en `develop` y `main` el 25/11 |
+| Yazid Said | S4-T04 · interfaz de observaciones y avisos | `feature/observaciones-notificaciones-validacion-medica` | [Frontend PR #8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/8), commit `c47a329` | Yazid Said | Merge en `develop` y `main` el 25/11 |
+| Yazid Said | S4-T05 · compatibilidad con TiDB | `develop` | Commit `3184565`, integrado en `main` con `006d93c` | Yazid Said | Observaciones guardadas en Render el 28/11 |
+| Yazid Said | S4-T12 y S4-T13 · emergencias y tarjetas (no planificadas) | `develop`, `feature/fix-the-frontend` | Commits `0d25ec5`, `8c3cf6c`, `9cdd703`, `2618483`, `515fb6f` y `0f82626` | Yazid Said | Publicado en `main` el 29/11 |
+| Pablo Martinez | S4-T06 y S4-T07 · prueba en Render, implementación y despliegue | `feature/sprint-4-implementation-deployment` | [Report PR #46](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/46) | Pablo Martinez | Merge en `develop` el 28/11 |
+| Kirk Quiliano | S4-T08 · requisitos y validación | `feature/tb2-requirements-validation` | [Report PR #44](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/44) | Kirk Quiliano | Merge en `develop` el 26/11 |
+| Kirk Quiliano | S4-T09 · arquitectura y servicios | `feature/tb2-architecture-final-review` | [Report PR #45](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/45) | Kirk Quiliano | Merge en `develop` el 26/11 |
+| Yazid Said | S4-T10 · enlaces del informe | `feature/fix-links` | Commits del 27/11 y 28/11, integrados con `a1d379a` | Yazid Said | Merge en `develop` y `main` el 28/11 |
+| Deiby Vargas | S4-T11 · gestión del Sprint | `feature/sprint-4-management` | PR hacia `develop` del Report | Equipo | Abierto para revisión el 29/11 |
+
+**Aportes por repositorio.** Al cierre del Sprint 4, el historial registra 222 commits en la rama `main` del Report, 45 en el Backend y 40 en el Frontend, con aportes de todos los integrantes a lo largo del proyecto (vista *Insights → Contributors* en «Project Report Collaboration Insights»). En el Sprint 4 la implementación del código recayó en el coordinador y la documentación en los otros tres integrantes, según el reparto de 5.2.4.1.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth,height=0.8\textheight,keepaspectratio]{assets/sprint4-backend-commits.png}
+\caption{Commits del backend en \texttt{develop} entre el 24/11 y el 29/11/2026.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth,height=0.8\textheight,keepaspectratio]{assets/sprint4-frontend-commits.png}
+\caption{Commits del frontend en \texttt{develop} entre el 24/11 y el 29/11/2026.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{assets/sprint4-report-prs.png}
+\caption{Pull Requests del informe del Sprint 4, uno por parte del reparto.}
+\end{figure}
