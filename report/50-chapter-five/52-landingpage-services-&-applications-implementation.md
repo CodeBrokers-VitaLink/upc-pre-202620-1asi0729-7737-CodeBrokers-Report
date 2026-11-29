@@ -634,7 +634,8 @@ La imagen representa a los cinco integrantes del grupo; no es una captura de la 
 | **Sprint Goal & User Stories** | TS-02, TS-04, TS-05 y TS-11, aprobadas según confirmación del equipo. Véase la sección 3.1 para los criterios y 3.3 para sus estimaciones. La aprobación del alcance no implica aceptación de las historias como terminadas. |
 | **Sprint 3 Velocity** | Alcance planificado: 13 SP. Resultado comunicado al cierre: 13 SP completados de 13 SP comprometidos, según el coordinador. Esta cifra corresponde al Sprint 3 y no es un promedio de velocidad histórica. |
 | **Sum of Story Points** | 13 SP correspondientes a las cuatro historias aprobadas: TS-02 (3), TS-04 (3), TS-05 (2) y TS-11 (5), según la línea base de 3.3. |
-| **Fuente de los acuerdos** | Confirmación directa de Yazid Said Conde, coordinador e integrante de CodeBrokers, para la actualización del informe. Los datos de reunión, asistencia, alcance y cierre proceden de su declaración; no se adjuntó un acta contemporánea ni una grabación verificable. |
+| **Fuente de los acuerdos** | Confirmación directa de Yazid Said Conde, coordinador e integrante de CodeBrokers, para la actualización del informe. Los datos de la reunión del 12/11/2026 proceden de su declaración; no se conserva una grabación de esa sesión. |
+| **Registros fechados del reparto** | Chat del equipo, 02/11/2026, 4:24 p. m.: el coordinador distribuye el backend en partes por integrante, fija el orden de integración y pide crear cada rama desde `develop`. Chat del equipo, 03/11/2026, 3:42 p. m.: se publica la repartición de las secciones del informe del Sprint 3 en cinco bloques, con encuesta de elección. Ambos mensajes son anteriores a los PR del Sprint 3 y se identifican en la sección 5.2.3.8. |
 
 **Acuerdos de planificación y seguimiento**
 
@@ -650,12 +651,19 @@ Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso
 
 El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según la aclaración del coordinador. La colaboración se registra a nivel de equipo en estas dos áreas.
 
-**Distribución propuesta para revisión del equipo.** Los nombres siguientes completan una propuesta de participación; el reparto individual del Sprint 3 debe ser ratificado por sus integrantes.
+**Distribución ejecutada.** La tabla registra el aspecto que cada integrante lideró o en el que colaboró. Se obtiene del reparto del 02/11/2026 y del autor de cada Pull Request y commit en los repositorios; la relación completa de ramas y PR está en 5.2.3.8.
 
-| Área de trabajo | Líder propuesto | Colaboradores propuestos | Alcance |
-|---|---|---|---|
-| **Backend** | Deiby Juan Vargas Manchinelli | Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona y Yazid Said Conde | Servicios REST, autenticación, acceso a datos de salud y operaciones sobre alertas y observaciones. |
-| **Frontend** | Yazid Said Conde | Kirk Douglas Quiliano Motta y Pablo Martinez Gaona | Interfaces para familiares y profesionales de salud e integración con los servicios del backend. |
+| Team Member | GitHub Username | Base e integración del backend | IAM (TS-11) | Care: alertas y observaciones (TS-02, TS-04, TS-05) | Providers y registro | Frontend integrado | Despliegue | Documentación del Sprint |
+|---|---|---|---|---|---|---|---|---|
+| Yazid Said Conde | BL4Z3K4D | L | C |  | C | L | L | C |
+| Deiby Juan Vargas Manchinelli | poluxbinPe | C | L |  |  |  |  | C |
+| Pablo Martinez Gaona | de123kl / Delzekl | C |  | L |  |  |  | C |
+| Fernando Fabrizio Contreras Panuera | FernSkibidi69 | C |  |  | L |  |  | C |
+| Kirk Douglas Quiliano Motta | Kirkcito | C |  |  | C |  |  | L |
+
+**L:** Leader · **C:** Collaborator
+
+Yazid creó la base del backend (PR #1), integró cada parte en `develop` y desplegó el frontend y el backend en Render con TiDB. Deiby aportó IAM (PR #3), Pablo el contexto Care (PR #4), Fernando Providers (PR #5) y Kirk el módulo de registro familiar, integrado en el PR #6. Cada integrante documentó en el informe el bloque que eligió en la repartición del 03/11/2026.
 
 **Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
 
