@@ -1402,6 +1402,50 @@ Cada aspecto del Sprint 4 tiene un **Leader (L)**, responsable de su resultado, 
 
 Yazid lideró la implementación en el backend y el frontend. Pablo probó el recorrido en Render y documentó la implementación, la ejecución y el despliegue. Kirk actualizó los requisitos, la validación, la arquitectura y la documentación de servicios. Deiby gestionó la planificación, el backlog y la trazabilidad del Sprint.
 
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone las historias comprometidas en tareas de implementación y de documentación. Cada tarea se relaciona con su commit o PR; el estado corresponde al merge en `develop` (la hora de los commits está en UTC). La estimación en horas es una referencia registrada al planificar según el alcance de cada tarea, no una medición del tiempo invertido.
+
+```{=latex}
+\begin{landscape}
+\footnotesize
+```
+
+| Sprint # | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---:|---|---|
+| Sprint 4 | US-16, US-15 | Observación y estado de atención | S4-T01 | Observaciones en el backend | Registro, consulta y atención de observaciones por paciente, con bloqueo del paciente al guardar (commits `7d77b42` y `a99d9a4`, Backend PR #8). | 8 | Yazid Said | Done (25/11) |
+| Sprint 4 | TS-10 | Notificaciones diferenciadas por rol | S4-T02 | Avisos por destinatario | Aviso interno al familiar y al médico por cada observación, lectura del aviso y correo en cola (Backend PR #8). | 6 | Yazid Said | Done (25/11) |
+| Sprint 4 | US-04 | Unirme como proveedor de salud | S4-T03 | Validación de colegiatura | Consulta de un catálogo ficticio de colegiaturas antes de crear la cuenta del médico (Backend y Frontend PR #8). | 4 | Yazid Said | Done (25/11) |
+| Sprint 4 | US-16, US-15, TS-10 | Observación, estado y avisos | S4-T04 | Interfaz de observaciones y avisos | Formulario de observación en la ficha del paciente, botón de atención y bandeja de avisos (commit `c47a329`, Frontend PR #8). | 8 | Yazid Said | Done (25/11) |
+| Sprint 4 | US-16 | Agregar una observación | S4-T05 | Compatibilidad con TiDB | Ajuste de la consulta de bloqueo que fallaba al guardar observaciones en TiDB (commit `3184565`). | 2 | Yazid Said | Done (28/11) |
+| Sprint 4 | US-16, US-15 | Observación y estado de atención | S4-T06 | Prueba del recorrido en Render | Ejecución de E4-01 a E4-05 con cuentas ficticias y registro de las respuestas HTTP (5.2.4.5). | 4 | Pablo Martinez | Done (28/11) |
+| Sprint 4 | — | Informe | S4-T07 | Implementación y despliegue | Secciones 5.1, 5.2.4.4, 5.2.4.5 y 5.2.4.7 (Report PR #46). | 6 | Pablo Martinez | Done (28/11) |
+| Sprint 4 | — | Informe | S4-T08 | Requisitos y validación | Capítulos I a III, User Stories, Product Backlog, 5.3, 5.4 y conclusiones (Report PR #44). | 8 | Kirk Quiliano | Done (26/11) |
+| Sprint 4 | — | Informe | S4-T09 | Arquitectura y servicios | Capítulo IV, diagramas C4, de clases y de base de datos, 5.2.4.6, Student Outcome y anexos (Report PR #45). | 8 | Kirk Quiliano | Done (26/11) |
+| Sprint 4 | — | Informe | S4-T10 | Enlaces del informe | Corrección de los enlaces internos y externos del documento (rama `feature/fix-links`). | 3 | Yazid Said | Done (28/11) |
+| Sprint 4 | — | Informe | S4-T11 | Gestión del Sprint | Pendientes del Sprint 3, 5.2.4.1 a 5.2.4.3, 5.2.4.8 y registro de versiones (rama `feature/sprint-4-management`). | 6 | Deiby Vargas | Done (29/11) |
+| Sprint 4 | US-26 | Pedir ayuda rápido en una urgencia | S4-T12 | Simulación de emergencias (no planificada) | Emergencia simulada con la dirección del paciente y solicitud de ambulancia solo para pacientes críticos y confirmada por el médico (commits `0d25ec5`, `8c3cf6c`, `9cdd703` y `2618483`). | 5 | Yazid Said | Done (29/11) |
+| Sprint 4 | US-11 | Resumen inicial de pacientes | S4-T13 | Tarjetas de pacientes (no planificada) | Pacientes en tarjetas con filtros y corrección del panel principal (commits `515fb6f` y `0f82626`). | 3 | Yazid Said | Done (29/11) |
+
+```{=latex}
+\normalsize
+\end{landscape}
+```
+
+**Total estimado:** 71 horas en trece tareas; 63 corresponden al alcance planificado (S4-T01 a S4-T11).
+
+**Estado de las historias**
+
+| Story Id | Historia | SP | Estado al cierre | Evidencia |
+|---|---|---:|---|---|
+| US-16 | Agregar una observación | 2 | Terminada | E4-04 en 5.2.4.5 |
+| US-15 | Marcar como revisada o atendida | 3 | Terminada | E4-05 en 5.2.4.5 |
+| US-04 | Unirme como proveedor de salud | 1 | Terminada | E4-02 y E4-03 en 5.2.4.5 |
+| TS-10 | Notificaciones diferenciadas por rol | 5 | Parcial: avisos internos por destinatario y correo en cola; faltan SMS y push con plantilla por rol y la entrega verificada del correo | 5.2.4.6, `GET /notifications` |
+| **Total** | | **11** | **6 SP terminados de 11 comprometidos** | |
+
+**Sprint Board 4:** el Sprint 4 no usó un tablero de Trello independiente. Las tareas se siguieron con las ramas y los Pull Requests de cada repositorio, que se muestran en 5.2.4.8.
+
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 Se revisaron las ramas `main` del [frontend (53badd4)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/53badd467edd274128be7d89b087023b05e2eccd) y del [backend (006d93c)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c1a01b1d58428956f0cd87abe5f6206426). Los commits identifican los cambios de cada componente.
