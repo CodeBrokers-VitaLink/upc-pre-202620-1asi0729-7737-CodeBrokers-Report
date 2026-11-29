@@ -1320,6 +1320,42 @@ Se realizo el despliegue mediante Docker, persistencia utilizando TiDB Cloud y v
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
+Durante el Sprint 3, el equipo trabajó con GitFlow en tres repositorios: Backend, Frontend y Report. Cada aporte se desarrolló en una rama `feature/*` creada desde `develop` y se integró mediante Pull Request. La matriz relaciona a cada integrante con su tarea, su rama, su PR o commit y quién lo integró.
+
+| Integrante | Tarea o historia | Rama | Commit / PR | Integró | Resultado |
+|---|---|---|---|---|---|
+| Yazid Said | S3-T01 · base del backend | `feature/arquitectura-de-carpetas-base` | [Backend PR #1](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/1) | Yazid Said | Merge en `develop` el 02/11 |
+| Deiby Vargas | S3-T02 · IAM (TS-11) | `feature/iam-authentication` | [Backend PR #3](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3), cinco commits del `8bfd566` al `b0d0d7b` | Yazid Said | Merge en `develop` el 03/11 |
+| Pablo Martinez | S3-T03 · Care (TS-02, TS-04, TS-05) | `feature/clinic-care` | [Backend PR #4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/4), commit `ef9c516` | Pablo Martinez | Merge en `develop` el 03/11 |
+| Fernando Contreras | S3-T04 · Providers | `feature/providers` | [Backend PR #5](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/5), commits `a2932f7` y `38b02d3` | Fernando Contreras | Merge en `develop` el 04/11 |
+| Kirk Quiliano | S3-T05 · registro familiar | `feature/registro-familiar` | Commit `de1d76d` en el [Backend PR #6](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/6) | Yazid Said | Merge en `develop` el 04/11 |
+| Yazid Said | S3-T06 · integración del frontend | `feature/register-integration` | [Frontend PR #6](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6), commit `6be0699` | Yazid Said | Merge en `develop` el 04/11 |
+| Yazid Said | S3-T07 y S3-T08 · despliegue y catálogos | `develop` | Commits `ada664f`, `ccc914f`, `e8bd635`, `ef947f4` y `3bb8f77` | Yazid Said | Publicado en Render del 08/11 al 10/11 |
+| Kirk Quiliano | Informe · 5.2.3.1 a 5.2.3.3 | `feature/53-sprint-3-documentation` | [Report PR #40](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/40) | Kirk Quiliano | Merge en `develop` el 08/11 |
+| Fernando Contreras | Informe · validación y video del producto | `feature/53-validation-and-product-video` | [Report PR #41](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/41) | Fernando Contreras | Merge en `develop` el 13/11 |
+| Deiby Vargas | Informe · 5.2.3.4, 5.2.3.6 y bibliografía | `feature/sprint-3-development-services-evidence` | [Report PR #42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/42) | Yazid Said | Merge en `develop` el 13/11 |
+| Yazid Said | Informe · preguntas de las entrevistas de validación | `feature/validations-interviews` | [Report PR #43](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/43) | Yazid Said | Merge en `develop` el 13/11 |
+
+**Revisión de los PR.** GitHub no registra revisiones formales (*reviews*) en estos PR. La integración se hizo en orden y el coordinador revisó cada parte por mensaje antes de avisar al siguiente integrante, según el reparto del 02/11/2026. Para el Sprint 4 se mantiene la columna «Integró» como evidencia verificable de quién aceptó cada cambio.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{assets/sprint3-backend-prs.png}
+\caption{Pull Requests del backend creados entre el 01/11 y el 14/11/2026, con su autor.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{assets/sprint3-report-prs.png}
+\caption{Pull Requests del informe del Sprint 3, uno por bloque de documentación.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth,height=0.8\textheight,keepaspectratio]{assets/sprint3-frontend-commits.png}
+\caption{Commits del frontend en \texttt{develop} entre el 01/11 y el 14/11/2026.}
+\end{figure}
+
 ### 5.2.4. Sprint 4
 
 #### 5.2.4.4. Development Evidence for Sprint Review
