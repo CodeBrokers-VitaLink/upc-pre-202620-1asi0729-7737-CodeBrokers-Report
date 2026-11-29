@@ -696,7 +696,7 @@ La participación por áreas se describe en 5.2.3.2 y los aportes de implementac
 
 **Fuente del estado:** confirmación directa de Yazid Said Conde como coordinador de la verificación compartida con el equipo para las cuatro historias. Los PR y commits aportan evidencia de implementación; sus descripciones no sustituyen los resultados de cada escenario de aceptación.
 
-**Desglose técnico para contraste:** la tabla de tareas que sigue conserva las referencias locales `S3-P01` a `S3-P08`; no son identificadores de Trello. No se proporcionaron las asignaciones individuales, las horas ni los estados de esas tareas. Por ello, se mantiene su carácter de propuesta de desglose y verificación, separado del cierre de historias confirmado por el equipo.
+**Tareas ejecutadas.** Cada tarea corresponde a un Pull Request o a un grupo de commits identificable en GitHub. La estimación en horas es una referencia registrada al documentar el cierre del Sprint según el alcance de cada PR; no es una medición del tiempo invertido. El estado y la fecha provienen del merge en `develop`.
 
 ```{=latex}
 \begin{landscape}
@@ -704,24 +704,26 @@ La participación por áreas se describe en 5.2.3.2 y los aportes de implementac
 ```
 
 | Sprint # | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
-|---|---|---|---|---|---|---|---|---|
-| Sprint 3 (propuesta) | TS-02 | Listado de alertas | S3-P01 | Verificar contrato de listado | Cotejar filtros, orden, respuesta y permisos del endpoint de alertas con los criterios de 3.1 y las vistas médicas y familiares. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-02 | Listado de alertas | S3-P02 | Probar consulta desde la WebApp | Comprobar solicitudes autenticadas y visualización de alertas en ambas vistas con datos persistidos; adjuntar prueba reproducible. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-04 | Transición de estado de una alerta | S3-P03 | Verificar transición REST | Contrastar estados admitidos, respuesta y marca temporal con el criterio de aceptación de TS-04. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-04 | Transición de estado de una alerta | S3-P04 | Validar persistencia y concurrencia | Probar que el estado queda almacenado y que la WebApp resuelve un conflicto de versión sin perder la intervención. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P05 | Verificar registro de observación | Cotejar el endpoint y el registro de notas con el criterio de TS-05 y la intervención del profesional. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P06 | Probar trazabilidad de la nota | Comprobar consulta posterior, autor y asociación con la alerta mediante petición y respuesta reproducibles. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P07 | Confirmar criterio de autenticación | Confirmar con el equipo la versión del criterio comprometida en Sprint 3 y preparar las pruebas de sesión, rol y vínculo descritas actualmente en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P08 | Probar límites de acceso | Verificar HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno, además del acceso autorizado por rol y vínculo; conservar evidencia de ejecución conforme a TS-11 en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
+|---|---|---|---|---|---|---:|---|---|
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T01 | Base del backend | Proyecto Spring Boot con la estructura por bounded contexts y la configuración compartida (Backend PR #1). | 4 | Yazid Said | Done (02/11) |
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T02 | IAM: usuarios, sesiones y seguridad | Modelo de usuario y sesión, repositorios, servicios, token bearer y endpoints de autenticación (Backend PR #3). | 8 | Deiby Vargas | Done (03/11) |
+| Sprint 3 | TS-02, TS-04, TS-05 | Listado, transición y observaciones de alertas | S3-T03 | Contexto Care | Pacientes, mediciones, alertas con versión, transiciones e intervenciones con nota (Backend PR #4). | 10 | Pablo Martinez | Done (03/11) |
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T04 | Providers: clínicas y médicos | Consulta de clínicas y médicos usada en el registro y en el vínculo con el paciente (Backend PR #5). | 5 | Fernando Contreras | Done (04/11) |
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T05 | Registro familiar | Alta de la cuenta familiar con su paciente y médico asignado (commit `de1d76d`, Backend PR #6). | 5 | Kirk Quiliano | Done (04/11) |
+| Sprint 3 | TS-02 | Listado de alertas | S3-T06 | Integración del frontend con el backend | Registro, inicio de sesión y seguimiento de alertas consumiendo la API (Frontend PR #6). | 8 | Yazid Said | Done (04/11) |
+| Sprint 3 | TS-02, TS-11 | Listado de alertas; RBAC | S3-T07 | Despliegue en Render y TiDB | Publicación del backend y del frontend con la base de datos en TiDB Cloud (commits `ada664f` y `ccc914f`). | 4 | Yazid Said | Done (08/11) |
+| Sprint 3 | TS-02 | Listado de alertas | S3-T08 | Catálogos y validación de mediciones | Catálogo de clínicas, rangos de medición y colores por severidad (commits del 09/11 y 10/11 en ambos repositorios). | 5 | Yazid Said | Done (10/11) |
 
 ```{=latex}
 \normalsize
 \end{landscape}
 ```
 
-**Trazabilidad para el refinamiento:** [Product Backlog y SP](../30-chapter-three/33-product-backlog.md), [criterios de las historias](../30-chapter-three/31-user-stories.md), [PR de IAM del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3), [PR de integración de registro del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6), [README del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md) y [README del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md). Estos recursos demuestran contexto técnico; no acreditan asignación ni aceptación de las tareas propuestas.
+**Total estimado:** 49 horas en ocho tareas. Las historias TS-02, TS-04, TS-05 y TS-11 (13 SP) se apoyan en las tareas S3-T01 a S3-T08.
 
-**Sprint Board 3:** [PENDIENTE: URL y captura fechada del tablero de Sprint 3]. Los enlaces de Trello del Product Backlog y Sprint 1 se encuentran en 3.3 y 5.2.1.3; no se reutiliza su captura como evidencia del Sprint 3.
+**Trazabilidad para el refinamiento:** [Product Backlog y SP](../30-chapter-three/33-product-backlog.md), [criterios de las historias](../30-chapter-three/31-user-stories.md), [PR de IAM del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3), [PR de integración de registro del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6), [README del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md) y [README del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md).
+
+**Sprint Board 3:** el Sprint 3 no usó un tablero de Trello independiente. El seguimiento de las tareas se hizo con las ramas y los Pull Requests de cada repositorio. La lista de PR del backend se muestra en 5.2.3.8. Los enlaces de Trello del Product Backlog y del Sprint 1 se encuentran en 3.3 y 5.2.1.3.
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
