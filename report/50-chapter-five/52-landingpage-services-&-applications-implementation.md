@@ -1358,6 +1358,35 @@ Durante el Sprint 3, el equipo trabajó con GitFlow en tres repositorios: Backen
 
 ### 5.2.4. Sprint 4
 
+El Sprint 4 respondió a la revisión del AV2 y amplió la atención clínica de VitaLink: observaciones del médico sobre el paciente, avisos para médico y familiar, estado de atención visible para ambos y validación de la colegiatura en el registro médico. El equipo trabajó con cuatro integrantes.
+
+#### 5.2.4.1. Sprint Planning 4
+
+La planificación se hizo de forma asíncrona en el chat del equipo. Los mensajes citados en la ficha son el registro fechado de los acuerdos; la sección 5.2.4.8 relaciona cada acuerdo con su rama y su PR.
+
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| **Date** | 25/11/2026, de 10:09 a. m. a 10:33 a. m. (inicio y reparto). Alcance funcional confirmado el 28/11/2026 a las 5:47 p. m. |
+| **Location** | Chat del equipo (WhatsApp), planificación asíncrona. |
+| **Prepared By** | Deiby Juan Vargas Manchinelli (poluxbinPe), a cargo de la gestión del Sprint. |
+| **Attendees (to planning meeting)** | Yazid Said Conde, Kirk Douglas Quiliano Motta, Pablo Martinez Gaona y Deiby Juan Vargas Manchinelli. |
+| **Sprint 3 Review Summary** | Se cerraron TS-02, TS-04, TS-05 y TS-11 (13 SP): IAM con sesiones bearer, contexto Care con alertas, transiciones e intervenciones, y frontend integrado, desplegado en Render con TiDB. El 25/11/2026 el equipo recibió la revisión del AV2 (13.30/20), que observó la falta de registros fechados del Sprint Planning 3 y de una matriz integrante–tarea–PR. |
+| **Sprint 3 Retrospective Summary** | Mantener: integración por partes y en orden mediante PR, y despliegue continuo en Render. Mejorar: registrar cada acuerdo con fecha, relacionar cada PR con su tarea y con quien lo integra, y repartir el informe por partes con responsables explícitos. Estos acuerdos se aplicaron en este Sprint. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | Nuestro enfoque está en que el médico registre observaciones y marque la atención de su paciente, que el médico y el familiar reciban avisos de esas acciones y que solo se registren médicos con una colegiatura válida. Creemos que esto da al familiar un seguimiento claro de la atención y al equipo clínico una constancia auditable. Esto se confirmará cuando el recorrido E4-01 a E4-05 de 5.2.4.5 se ejecute en el despliegue público. |
+| **Sprint 4 Velocity** | Alcance planificado: 11 SP. Completado: 6 SP (US-16, US-15 y US-04). TS-10 queda parcial y vuelve al Product Backlog. |
+| **Sum of Story Points** | 11 SP: US-16 (2), US-15 (3), US-04 (1) y TS-10 (5), según la línea base de 3.3. |
+
+**Registro fechado de los acuerdos**
+
+1. 25/11/2026, 10:09 a. m.: el coordinador abre el Sprint 4 y pide avanzar el informe de la siguiente entrega.
+2. 25/11/2026, 10:32 a. m.: se publica el reparto del informe en cuatro partes y a las 10:33 a. m. la encuesta para elegirlas. Parte 1, gestión del Sprint: Deiby Vargas; Parte 2, implementación y despliegue: Pablo Martinez; Partes 3 y 4, requisitos, validación, arquitectura y revisión final: Kirk Quiliano (confirmado el 26/11/2026, 11:16 a. m.).
+3. 25/11/2026, 8:11 p. m.: el coordinador comparte la revisión del AV2, que se toma como entrada de la retrospectiva.
+4. 28/11/2026, 5:47 p. m.: el coordinador fija el alcance funcional del Sprint: comentarios entre médico y paciente, notificaciones para ambos, estados del paciente definidos por el médico y validación de la colegiatura en el registro médico.
+
+**Trabajo adicional no planificado.** Entre el 28/11 y el 29/11/2026 se agregó la simulación de emergencias con la dirección del paciente y la solicitud de ambulancia controlada por el médico, relacionada con US-26. No formó parte del compromiso y no suma a la velocidad del Sprint; se registra en 5.2.4.3.
+
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 Se revisaron las ramas `main` del [frontend (53badd4)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/53badd467edd274128be7d89b087023b05e2eccd) y del [backend (006d93c)](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c1a01b1d58428956f0cd87abe5f6206426). Los commits identifican los cambios de cada componente.
