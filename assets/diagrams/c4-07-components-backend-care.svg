@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1096" width="1050" height="1096" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1140" width="1050" height="1140" role="img">
 <title>C4 · Backend / Care</title><desc>Spring Boot · cuidado, observaciones y notificaciones</desc>
 <defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#4a5b6d"/></marker></defs>
-<rect width="1050" height="1096" fill="#ffffff"/>
+<rect width="1050" height="1140" fill="#ffffff"/>
 <text x="28" y="39" font-family="DejaVu Sans" font-size="29" font-weight="700" fill="#17324a">C4 · Backend / Care</text>
 <text x="28" y="70" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Spring Boot · cuidado, observaciones y notificaciones</text>
 <polyline points="257,238 257,296 257,296 257,354" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
@@ -19,6 +19,9 @@
 <polyline points="792,769 792,735 792,735 792,701" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
 <circle cx="792.0" cy="735" r="12" fill="#fff" stroke="#4a5b6d"/>
 <text x="787.0" y="740" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">5</text>
+<polyline points="257,769 257,735 257,735 257,701" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
+<circle cx="257.0" cy="735" r="12" fill="#fff" stroke="#4a5b6d"/>
+<text x="252.0" y="740" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">6</text>
 <rect x="28" y="110" width="459" height="128" rx="9" fill="#f4f8fb" stroke="#235b82" stroke-width="1.5"/>
 <rect x="28" y="110" width="459" height="67" rx="9" fill="#235b82"/>
 <text x="42" y="132" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">COMPONENTE</text>
@@ -59,6 +62,12 @@
 <text x="577" y="621" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">Persistencia de observaciones</text>
 <text x="577" y="663" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Adaptadores JPA</text>
 <text x="577" y="686" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">DoctorObservation y ObservationNotification.</text>
+<rect x="28" y="769" width="459" height="128" rx="9" fill="#f4f8fb" stroke="#235b82" stroke-width="1.5"/>
+<rect x="28" y="769" width="459" height="67" rx="9" fill="#235b82"/>
+<text x="42" y="791" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">COMPONENTE</text>
+<text x="42" y="817" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">EmergenciesController</text>
+<text x="42" y="859" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Spring MVC</text>
+<text x="42" y="882" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">GET y POST de simulaciones por paciente.</text>
 <rect x="563" y="769" width="459" height="151" rx="9" fill="#f4f8fb" stroke="#235b82" stroke-width="1.5"/>
 <rect x="563" y="769" width="459" height="67" rx="9" fill="#235b82"/>
 <text x="577" y="791" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">COMPONENTE</text>
@@ -71,4 +80,6 @@
 <text x="28" y="1010" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">3. Verifica rol y relación con paciente antes de operar.</text>
 <text x="28" y="1032" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">4. Guarda observaciones y notificaciones por destinatario.</text>
 <text x="28" y="1054" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">5. Lee pendientes y actualiza estado de envío.</text>
+<text x="28" y="1076" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">6. Los servicios EmergencyCommandService y EmergencyQueryService usan JpaEmergencyAlertAdapter; la escritura</text>
+<text x="28" y="1098" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">evalúa ClinicalUrgency.</text>
 </svg>

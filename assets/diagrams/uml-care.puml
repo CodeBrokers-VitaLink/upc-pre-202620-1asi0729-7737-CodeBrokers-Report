@@ -44,8 +44,14 @@ enum "Severity" as severity {
   MEDIUM
   LOW
 }
+class "EmergencySimulation" as simulation <<value object>> {
+  id, patientId, address: String
+  raisedAt: Instant; status: AlertStatus
+  + from(alert, patient): EmergencySimulation
+}
 patient ..> records : patientId lógico; un paciente puede tener 0..* mediciones.
 patient ..> alert : patientId lógico; un paciente puede tener 0..* alertas.
 alert ..> intervention : alertId lógico; una alerta tiene 0..* intervenciones.
 alert --> state : Cada alerta tiene un estado. Severity clasifica las alertas en su propio enum.
+simulation ..> alert : Construye la vista de simulación a partir de la alerta y del paciente.
 @enduml

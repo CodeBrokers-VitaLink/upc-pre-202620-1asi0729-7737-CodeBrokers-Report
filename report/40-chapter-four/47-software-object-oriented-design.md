@@ -2,7 +2,7 @@
 
 ### 4.7.1. Class Diagrams
 
-Los diagramas UML (Object Management Group, 2017) presentan clases y puertos seleccionados de las revisiones del Anexo A. Los signos `+` y `-` indican miembros públicos y privados. Las líneas discontinuas representan dependencias o vínculos por identificador. Las multiplicidades describen las asociaciones de dominio que permite el código. El diseño de AV2 que precedió a estas clases se conserva en el Event Storming de 4.6.1.
+Los diagramas UML (Object Management Group, 2017) presentan clases y puertos seleccionados de las revisiones del 29/11 en el Anexo A. Los signos `+` y `-` indican miembros públicos y privados. Las líneas discontinuas representan dependencias o vínculos por identificador. Las multiplicidades describen las asociaciones de dominio que permite el código. El diseño de AV2 que precedió a estas clases se conserva en el Event Storming de 4.6.1.
 
 #### IAM
 
@@ -16,7 +16,7 @@ Los diagramas UML (Object Management Group, 2017) presentan clases y puertos sel
 
 #### Care
 
-`CareAlert` valida las transiciones. Una atención requiere una observación y el caso de uso registra una `Intervention`. El paciente se vincula a mediciones y alertas por identificador. `CareRelationship` controla decisiones sobre el vínculo y `DoctorObservation` representa la observación que puede originar avisos por destinatario.
+`CareAlert` valida las transiciones. Una atención requiere una observación y el caso de uso registra una `Intervention`. El paciente se vincula a mediciones y alertas por identificador. `CareRelationship` controla decisiones sobre el vínculo y `DoctorObservation` representa la observación que puede originar avisos por destinatario. `EmergencySimulation` es un objeto de valor construido con `CareAlert` y `Patient`. `ClinicalUrgency` encapsula la regla de gravedad, y `EmergencyAlertRepository` ofrece el puerto de persistencia usado por los servicios de comando y consulta. El controller retorna `EmergencySimulationResource`.
 
 \begin{figure}[H]
 \centering
