@@ -34,3 +34,8 @@ Estos conceptos forman parte de la visión a futuro del ecosistema VitaLink. Ori
   Evento de pérdida brusca de sustentación corporal identificado mediante patrones de acelerometría IoT.
 * **Social-Rate Care (Atención a Tarifa Social):**  
   Modalidad de consulta médica ambulatoria coordinada con organizaciones de apoyo social para garantizar atención accesible a pacientes vulnerables.
+
+
+**Simulated Ambulance Request (Solicitud simulada de ambulancia).** Solicitud registrada por un médico autorizado dentro de VitaLink para un paciente crítico o con alerta de atención inmediata. El sistema conserva una alerta del caso y muestra el estado de la simulación. La coordinación con un servicio externo de emergencias queda fuera de este recorrido.
+
+**Doctor Observation (Observación médica).** Nota registrada por el médico sobre el paciente vinculado. Puede generar un aviso interno para la red de cuidado y conservar una fecha de atención.

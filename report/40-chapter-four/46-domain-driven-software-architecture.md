@@ -1,6 +1,6 @@
 ## 4.6. Domain-Driven Software Architecture
 
-VitaLink utiliza un monolito modular Java organizado alrededor de IAM, Providers, Enrollment y Care, con infraestructura transversal en Shared. La aplicación Angular y la Landing Page consumen y presentan distintos recorridos. Los siguientes diagramas aplican el modelo C4 (Brown, s. f.) a las revisiones de código del Anexo A. El corte exacto de producción requiere confirmación del equipo.
+VitaLink utiliza un monolito modular Java organizado alrededor de IAM, Providers, Enrollment y Care, con infraestructura transversal en Shared. La aplicación Angular y la Landing Page consumen y presentan distintos recorridos. Los siguientes diagramas aplican el modelo C4 (Brown, s. f.) al corte de código del 29/11 indicado en el Anexo A. El corte exacto de producción requiere confirmación del equipo.
 
 ### 4.6.1. Design-Level Event Storming
 
@@ -44,6 +44,16 @@ El Design-Level Event Storming de AV2 desarrolló el Big Picture de 2.4 y propus
 
 \begin{center} \includegraphics[width=\linewidth]{assets/IAM_BC.png} \end{center}
 
+#### Correspondencia con el incremento de TB2
+
+| Diseño operativo | Comando y resultado | Consulta o destinatario |
+|---|---|---|
+| Seguimiento en Care | El médico registra una observación. La aplicación guarda `DoctorObservation` y crea `ObservationNotification` para los destinatarios. La atención registra `attendedAt`. | El panel familiar o de paciente recupera observaciones y notificaciones según acceso. |
+| Urgencia simulada en Care | El médico solicita la simulación. `ClinicalUrgency` evalúa la gravedad y el servicio registra una `CareAlert` de tipo `ambulanceRequest`. | La lectura reconstruye el estado y la dirección del paciente si la sesión tiene acceso al caso. |
+| Registro profesional | IAM y Providers contrastan los datos del médico con el catálogo ficticio. | Providers expone consultas de clínicas, médicos y colegiaturas. |
+
+Estas secuencias expresan los resultados de casos de uso observados en código. El Event Storming conserva los eventos y procesos previstos en AV2. La solicitud de ambulancia registra una simulación interna.
+
 ### 4.6.2. Software Architecture Context Diagram
 
 VitaLink proporciona una experiencia web para el familiar o cuidador, el profesional de salud y el adulto mayor con acceso de autocuidado. El médico consulta casos vinculados y puede registrar intervenciones y observaciones. El familiar y el paciente consultan la información disponible según su vínculo. Resend es el proveedor implementado para el correo de observaciones cuando se configura. El registro de colegiaturas usa un catálogo ficticio incluido en el backend.
@@ -78,7 +88,7 @@ La Landing Page es un sitio estático de GitHub Pages. La SPA Angular 22.2 se co
 
 #### Web Application
 
-La SPA utiliza rutas protegidas por rol (Angular, s. f.-b), stores de aplicación y servicios HTTP. El contexto IAM mantiene la sesión y los interceptores agregan la cabecera de autorización. Enrollment orquesta el alta por medio de un puerto. Care reúne los paneles, fichas, alertas, observaciones y notificaciones. Los assemblers traducen los recursos JSON a los modelos de interfaz. La localización de la SPA carga diccionarios ES/EN.
+La SPA utiliza rutas protegidas por rol (Angular, s. f.-b), stores de aplicación y servicios HTTP. El contexto IAM mantiene la sesión y los interceptores agregan la cabecera de autorización. Enrollment orquesta el alta por medio de un puerto. Care reúne los paneles, el directorio por tarjetas, alertas, observaciones y notificaciones. La simulación usa `EMERGENCY_PORT` y `EmergencyHttpService` desde el componente `Emergency`. Los assemblers traducen los recursos JSON a los modelos de interfaz. La localización de la SPA carga diccionarios ES/EN.
 
 \begin{figure}[H]
 \centering
@@ -96,7 +106,7 @@ La SPA utiliza rutas protegidas por rol (Angular, s. f.-b), stores de aplicació
 
 Los controllers delegan en servicios de aplicación. Las escrituras y lecturas tienen responsables diferenciados mediante interfaces de comandos y consultas. Comparten la misma persistencia y forman parte del mismo proceso. Los recursos y assemblers separan el contrato HTTP de las clases de dominio.
 
-IAM verifica el hash y vigencia de la sesión bearer y utiliza BCrypt para credenciales. Care verifica acceso por rol y vínculo. Enrollment orquesta el alta mediante puertos de cuenta, catálogo y paciente. Providers ofrece el directorio persistido y un catálogo de colegiaturas ficticio. El worker de Care toma notificaciones pendientes y usa el adaptador Resend (s. f.) si se habilita el correo. La separación de paquetes y casos de uso muestra la aplicación de DDD y una separación lógica de comandos y consultas. Los eventos del Event Storming pertenecen al diseño.
+IAM verifica el hash y vigencia de la sesión bearer y utiliza BCrypt para credenciales. Care verifica acceso por rol y vínculo. Enrollment orquesta el alta mediante puertos de cuenta, catálogo y paciente. Providers ofrece el directorio persistido y un catálogo de colegiaturas ficticio. El worker de Care toma notificaciones pendientes y usa el adaptador Resend (s. f.) si se habilita el correo. La separación de paquetes y casos de uso muestra la aplicación de DDD y una separación lógica de comandos y consultas. El controller de simulaciones delega en comandos y consultas separados. El comando verifica rol, acceso al caso, gravedad y duplicados. El adaptador JPA reutiliza el repositorio de alertas.
 
 \begin{figure}[H]
 \centering

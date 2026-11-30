@@ -1,0 +1,238 @@
+{
+  "scope": "anonymous GET only",
+  "results": [
+    {
+      "objective": "Landing Page",
+      "method": "GET",
+      "url": "https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/",
+      "utc": "2026-11-29T20:01:45.474Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "objective": "Frontend",
+      "method": "GET",
+      "url": "https://vitalink-frontend-963x.onrender.com/",
+      "utc": "2026-11-29T20:01:45.476Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "objective": "Registro",
+      "method": "GET",
+      "url": "https://vitalink-frontend-963x.onrender.com/register",
+      "utc": "2026-11-29T20:01:45.477Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "objective": "Raíz del backend",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/",
+      "utc": "2026-11-29T20:01:45.478Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Swagger UI",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+      "utc": "2026-11-29T20:01:45.478Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "text/html"
+    },
+    {
+      "objective": "Contrato OpenAPI",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs",
+      "utc": "2026-11-29T20:01:45.478Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "application/json"
+    },
+    {
+      "objective": "Clínicas",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/clinics",
+      "utc": "2026-11-29T20:01:45.479Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "application/json",
+      "result": {
+        "count": 3,
+        "fields": [
+          "id",
+          "name"
+        ]
+      }
+    },
+    {
+      "objective": "Médicos",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/doctors",
+      "utc": "2026-11-29T20:01:45.479Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "application/json",
+      "result": {
+        "count": 10,
+        "fields": [
+          "id",
+          "name",
+          "specialty",
+          "practiceType",
+          "clinicId",
+          "verificationStatus"
+        ]
+      }
+    },
+    {
+      "objective": "Médicos independientes",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/doctors?practiceType=INDEPENDENT",
+      "utc": "2026-11-29T20:01:45.480Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "application/json",
+      "result": {
+        "count": 0,
+        "fields": []
+      }
+    },
+    {
+      "objective": "Catálogo ficticio de colegiaturas",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/medical-registry",
+      "utc": "2026-11-29T20:01:45.480Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "application/json",
+      "result": {
+        "count": 5,
+        "fields": [
+          "professionalLicense",
+          "name"
+        ]
+      }
+    },
+    {
+      "objective": "Colegiatura ficticia conocida",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/medical-registry/70001",
+      "utc": "2026-11-29T20:01:45.480Z",
+      "attempts": [
+        200
+      ],
+      "http": 200,
+      "contentType": "application/json",
+      "result": {
+        "fields": [
+          "professionalLicense",
+          "name"
+        ]
+      }
+    },
+    {
+      "objective": "Perfil actual",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/users/me",
+      "utc": "2026-11-29T20:01:45.481Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Alertas",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/alerts",
+      "utc": "2026-11-29T20:01:45.481Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Pacientes",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/patients",
+      "utc": "2026-11-29T20:01:45.481Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Mediciones",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/records",
+      "utc": "2026-11-29T20:01:45.482Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Notificaciones",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/notifications",
+      "utc": "2026-11-29T20:01:45.482Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Observaciones sin sesión",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/patients/tb2-demo/observations",
+      "utc": "2026-11-29T20:01:45.482Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    },
+    {
+      "objective": "Simulaciones sin sesión",
+      "method": "GET",
+      "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1/patients/tb2-demo/emergencies",
+      "utc": "2026-11-29T20:01:45.483Z",
+      "attempts": [
+        401
+      ],
+      "http": 401,
+      "contentType": "application/problem+json;charset=ISO-8859-1"
+    }
+  ]
+}

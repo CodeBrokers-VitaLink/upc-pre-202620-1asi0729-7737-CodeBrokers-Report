@@ -40,3 +40,9 @@ El contrato descargado contiene 24 rutas y 30 operaciones. Para inspeccionar tod
 Los errores 400/401 capturados no están declarados en las respuestas de las operaciones correspondientes del OpenAPI actual. El contrato de sign-up declara 200, frente al 201 descrito históricamente en el informe; no se ejecutó sign-up. Estas discrepancias requieren correcciones en las anotaciones del backend y pruebas adicionales.
 
 El registro conserva la codificación y el cuerpo original en Base64. Algunas respuestas 401 requirieron decodificación ISO-8859-1; los bytes originales permiten comprobar el mensaje sin perder sus caracteres.
+
+## Ronda de lectura de TB2 del 29/11/2026
+
+`openapi-tb2.json` es la respuesta de `GET /v3/api-docs` obtenida en Render. Documenta 25 rutas y 32 operaciones. Las dos operaciones adicionales frente al archivo del 28/11 son GET y POST para las simulaciones de emergencia del paciente.
+
+`tb2-public-get-results.json` registra 18 consultas anónimas con marca UTC, URL, intentos y código HTTP. Los cuerpos de catálogos se resumen mediante conteos y nombres de campos. La ronda se limitó a GET. La sección 5.2.4.6 del informe relaciona las operaciones nuevas, las capturas de Swagger y los códigos observados.

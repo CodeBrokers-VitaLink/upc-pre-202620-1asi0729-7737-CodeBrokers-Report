@@ -132,7 +132,9 @@ Los cuatro repositorios se gestionan con Git y se alojan en la organización [Co
 
 El equipo utiliza un flujo basado en GitFlow. Las ramas `feature/…` parten de `develop` y se integran allí mediante Pull Request. `main` reúne los cambios destinados a publicación. El historial se consulta por commit y PR. Por ejemplo, la integración de observaciones del frontend pasó por el [PR #8 hacia develop](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/8) y el [PR #9 hacia main](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/9).
 
-### 5.1.3. Source Code Style Guide & Conventions
+#En el corte del 29/11/2026 existen `main` y `develop` en los cuatro repositorios. Landing Page, Frontend y Backend tenían 5, 16 y 13 ramas públicas respectivamente. El flujo de integración se observa tanto en los PR 8 y 9 de Frontend y Backend como en los merges recientes de `develop` a `main`. El historial combina mensajes con prefijos como `feat:` y `fix:` con mensajes sin prefijo. SemVer, ramas de release y hotfix se conservan como convenciones del equipo. GitHub no devolvió etiquetas ni releases publicados para el corte consultado.
+
+## 5.1.3. Source Code Style Guide & Conventions
 
 Para mantener uniformidad, legibilidad y facilidad de mantenimiento en el código fuente de VitaLink, se establecieron convenciones de desarrollo para los diferentes lenguajes y tecnologías utilizados durante la implementación del proyecto.
 
@@ -343,8 +345,11 @@ La aplicación de estas convenciones permitirá mantener una estructura uniforme
 | Frontend Web Application | Render Static Site. `npm ci && npm run build` con Node.js 24.21.0. Publica `dist/vitalink-frontend/browser`. | [Aplicación web](https://vitalink-frontend-963x.onrender.com/) |
 | Backend RESTful API | Render Web Service con Docker, perfil `prod` y persistencia en TiDB Cloud. | [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) y [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs) |
 
-El [Blueprint del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/53badd467edd274128be7d89b087023b05e2eccd/render.yaml) reescribe `/*` hacia `/index.html` para que Angular resuelva sus rutas al recargar. `environment.production.ts` apunta por HTTPS a la API de Render bajo `/api/v1`.
+El [Blueprint del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/603a17b/render.yaml) reescribe `/*` hacia `/index.html` para que Angular resuelva sus rutas al recargar. `environment.production.ts` apunta por HTTPS a la API de Render bajo `/api/v1`.
 
-El [Blueprint del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/006d93c1a01b1d58428956f0cd87abe5f6206426/render.yaml) configura `/v3/api-docs` como comprobación de salud y `DATABASE_DDL_AUTO=validate`. En Render se definen las variables `DATABASE_*` y `FRONTEND_ORIGIN`. Esta última indica el origen HTTPS autorizado del frontend, sin barra final. Las credenciales de TiDB se guardan en el entorno del backend.
+El [Blueprint del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/cd9a8e9/render.yaml) configura `/v3/api-docs` como comprobación de salud y asigna el valor `validate` a `DATABASE_DDL_AUTO`. En Render se definen las variables `DATABASE_*` y `FRONTEND_ORIGIN`. Esta última indica el origen HTTPS autorizado del frontend, sin barra final. Las credenciales de TiDB se guardan en el entorno del backend.
 
 La [guía de despliegue del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/006d93c1a01b1d58428956f0cd87abe5f6206426/DEPLOYMENT.md) describe las tablas de observaciones y avisos y la configuración de correo con `RESEND_API_KEY` y `MAIL_FROM`. La aplicación consulta los avisos internos mediante la API. La comprobación pública de esta versión se registra en 5.2.4.7.
+
+
+La configuración versionada del frontend fija Node.js 24.21.0 y publica `dist/vitalink-frontend/browser`. El Dockerfile del backend separa la compilación con Maven y el runtime Java 26; el comando de empaquetado omite las pruebas. El acceso público a Swagger y el resultado de los servicios se registran en 5.2.4.7. La revisión instalada se confirma con el identificador de despliegue del proveedor.
