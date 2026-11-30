@@ -4,14 +4,14 @@
 
 ## Anexo A. Repositorios y artefactos técnicos
 
-Corte de código en la rama `main` consultado para el Capítulo IV y la sección 5.2.4.6. Los enlaces de implementación identifican la revisión del análisis. La correspondencia con el despliegue oficial del equipo requiere confirmación.
+Corte de código del 29/11/2026 en la rama `main` consultado para el Capítulo IV y la sección 5.2.4.6. Los enlaces de implementación identifican la revisión del análisis. La correspondencia con el despliegue oficial del equipo requiere confirmación.
 
 | Artefacto | Repositorio y revisión |
 |---|---|
 | Report | [CodeBrokers Report](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report) |
 | Landing Page | [`01adf182`](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/tree/01adf182c409005f550bc88eafdd055625116dc5) |
-| Frontend Web Application | [`53badd46`](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/tree/53badd467edd274128be7d89b087023b05e2eccd) |
-| Backend REST API | [`13db8d94`](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/tree/13db8d940ea800ee84b1956cb3ac7c2c101d8227) |
+| Frontend Web Application | [`603a17b`](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/tree/603a17b) |
+| Backend REST API | [`cd9a8e9`](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/tree/cd9a8e9) |
 
 Los archivos editables de las figuras de 4.6 a 4.8 se conservan en `assets/diagrams/` del repositorio del informe. Los diagramas de clases y datos de AV2 se conservan como antecedentes en `assets/class-diagram.png` y `assets/database-diagram.png`. La documentación interactiva de los Web Services está referenciada en 5.2.4.6.
 
@@ -19,7 +19,7 @@ Los archivos editables de las figuras de 4.6 a 4.8 se conservan en `assets/diagr
 
 ## Anexo B. Videos de Exposiciones
 
-La relación de videos de exposición académica en Microsoft Stream o Clipchamp está pendiente de los enlaces autorizados de las entregas. El video de navegación del prototipo y los videos About-the-Product y About-the-Team se referencian en 4.5, 5.4 y 6.2, respectivamente.
+Para la exposición académica de TB2 falta el enlace autorizado de Microsoft Stream o Clipchamp, la duración y los tramos de intervención de los cinco integrantes. La copia histórica de AV2 conserva una referencia a About-the-Team en 6.2. El enlace autorizado de su exposición académica también queda pendiente. El video de navegación del prototipo y los videos About-the-Product y About-the-Team se referencian en 4.5, 5.4 y 6.2, respectivamente.
 
 
 \newpage
