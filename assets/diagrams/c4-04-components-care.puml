@@ -9,10 +9,12 @@ Component(store, "CareStore", "Signals y RxJS", "Carga datos, filtra y coordina 
 Component(adapter, "ObservationsHttpService", "HttpClient", "Realiza consultas y comandos por OBSERVATIONS_PORT.")
 Component(care, "CareService", "HttpClient", "Adapta pacientes, mediciones y alertas al modelo de UI.")
 System_Ext(obsApi, "REST API / Observations", "/patients/{id}/observations y /notifications.")
-System_Ext(api, "REST API / Care", "Recursos de cuidado y transiciones de alerta.")
+Component(emergency, "Emergency / EmergencyHttpService", "Angular y HttpClient", "Confirma la simulación y usa EMERGENCY_PORT.")
+System_Ext(api, "REST API / Care", "Pacientes, alertas y /patients/{patientId}/emergencies.")
 Rel(workspace, store, "Las vistas se suscriben al estado de cuidado.")
 Rel(notes, adapter, "Las vistas usan el puerto de observaciones.")
 Rel(store, care, "Envía operaciones y usa los assemblers de infraestructura.")
 Rel(adapter, obsApi, "HTTPS / JSON y bearer.")
 Rel(care, api, "HTTPS / JSON y bearer.")
+Rel(emergency, api, "Consulta o registra una simulación por HTTPS.")
 @enduml

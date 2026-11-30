@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1048" width="1050" height="1048" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1093" width="1050" height="1093" role="img">
 <title>C4 · SPA / Care</title><desc>Web Application Angular · paneles y seguimiento</desc>
 <defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#4a5b6d"/></marker></defs>
-<rect width="1050" height="1048" fill="#ffffff"/>
+<rect width="1050" height="1093" fill="#ffffff"/>
 <text x="28" y="39" font-family="DejaVu Sans" font-size="29" font-weight="700" fill="#17324a">C4 · SPA / Care</text>
 <text x="28" y="70" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Web Application Angular · paneles y seguimiento</text>
 <polyline points="257,238 257,283 257,283 257,329" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
@@ -16,9 +16,12 @@
 <polyline points="792,480 792,514 792,514 792,548" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
 <circle cx="792.0" cy="514" r="12" fill="#fff" stroke="#4a5b6d"/>
 <text x="787.0" y="519" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">4</text>
-<polyline points="257,699 257,733 257,733 257,767" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
-<circle cx="257.0" cy="733" r="12" fill="#fff" stroke="#4a5b6d"/>
-<text x="252.0" y="738" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">5</text>
+<polyline points="257,699 257,729 792,729 792,767" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
+<circle cx="524.5" cy="729" r="12" fill="#fff" stroke="#4a5b6d"/>
+<text x="519.5" y="734" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">5</text>
+<polyline points="487,821 563,821" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
+<circle cx="525.0" cy="821" r="12" fill="#fff" stroke="#4a5b6d"/>
+<text x="520.0" y="826" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">6</text>
 <rect x="28" y="110" width="459" height="128" rx="9" fill="#f4f8fb" stroke="#235b82" stroke-width="1.5"/>
 <rect x="28" y="110" width="459" height="67" rx="9" fill="#235b82"/>
 <text x="42" y="132" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">COMPONENTE</text>
@@ -57,14 +60,22 @@
 <text x="577" y="570" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">SERVICIO EXTERNO</text>
 <text x="577" y="596" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">REST API / Observations</text>
 <text x="577" y="638" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">/patients/{id}/observations y /notifications.</text>
-<rect x="28" y="767" width="459" height="105" rx="9" fill="#f4f8fb" stroke="#545d6e" stroke-width="1.5"/>
-<rect x="28" y="767" width="459" height="67" rx="9" fill="#545d6e"/>
-<text x="42" y="789" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">SERVICIO EXTERNO</text>
-<text x="42" y="815" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">REST API / Care</text>
-<text x="42" y="857" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Recursos de cuidado y transiciones de alerta.</text>
-<text x="28" y="918" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">1. Las vistas se suscriben al estado de cuidado.</text>
-<text x="28" y="940" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">2. Las vistas usan el puerto de observaciones.</text>
-<text x="28" y="962" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">3. Envía operaciones y usa los assemblers de infraestructura.</text>
-<text x="28" y="984" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">4. HTTPS / JSON y bearer.</text>
-<text x="28" y="1006" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">5. HTTPS / JSON y bearer.</text>
+<rect x="28" y="767" width="459" height="128" rx="9" fill="#f4f8fb" stroke="#235b82" stroke-width="1.5"/>
+<rect x="28" y="767" width="459" height="67" rx="9" fill="#235b82"/>
+<text x="42" y="789" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">COMPONENTE</text>
+<text x="42" y="815" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">Emergency / EmergencyHttpService</text>
+<text x="42" y="857" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Angular y HttpClient</text>
+<text x="42" y="880" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Confirma la simulación y usa EMERGENCY_PORT.</text>
+<rect x="563" y="767" width="459" height="128" rx="9" fill="#f4f8fb" stroke="#545d6e" stroke-width="1.5"/>
+<rect x="563" y="767" width="459" height="67" rx="9" fill="#545d6e"/>
+<text x="577" y="789" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">SERVICIO EXTERNO</text>
+<text x="577" y="815" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">REST API / Care</text>
+<text x="577" y="857" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Pacientes, alertas y</text>
+<text x="577" y="880" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">/patients/{patientId}/emergencies.</text>
+<text x="28" y="941" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">1. Las vistas se suscriben al estado de cuidado.</text>
+<text x="28" y="963" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">2. Las vistas usan el puerto de observaciones.</text>
+<text x="28" y="985" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">3. Envía operaciones y usa los assemblers de infraestructura.</text>
+<text x="28" y="1007" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">4. HTTPS / JSON y bearer.</text>
+<text x="28" y="1029" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">5. HTTPS / JSON y bearer.</text>
+<text x="28" y="1051" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">6. Consulta o registra una simulación por HTTPS.</text>
 </svg>

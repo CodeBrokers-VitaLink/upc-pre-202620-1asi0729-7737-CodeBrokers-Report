@@ -1,0 +1,1846 @@
+[
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report",
+    "label": null,
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "Project Report Collaboration Insights"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.1.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo A. Repositorios y artefactos técnicos"
+      }
+    ],
+    "id": "URL-D018",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page",
+    "label": null,
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "Project Report Collaboration Insights"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.7. Software Deployment Evidence for Sprint Review — Landing Page"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D019",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/44",
+    "label": "requisitos y validación (PR 44)",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      },
+      {
+        "file": "report/01-front-matter/05-student-outcome.md",
+        "section": "3.c2. Comunicación escrita"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D020",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/45",
+    "label": "arquitectura, servicios y ABET (PR 45)",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      },
+      {
+        "file": "report/01-front-matter/05-student-outcome.md",
+        "section": "3.c2. Comunicación escrita"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D021",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/46",
+    "label": "ejecución y despliegue del Sprint 4 (PR 46)",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D022",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/37",
+    "label": "PR 37",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      },
+      {
+        "file": "report/01-front-matter/05-student-outcome.md",
+        "section": "3.c2. Comunicación escrita"
+      }
+    ],
+    "id": "URL-D023",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/commits/develop",
+    "label": "Commits de develop",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      }
+    ],
+    "id": "URL-D024",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pulls?q=is%3Apr+is%3Aclosed",
+    "label": "Pull Requests cerrados",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      }
+    ],
+    "id": "URL-D025",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/branches",
+    "label": "Branches",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      }
+    ],
+    "id": "URL-D026",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/network",
+    "label": "Network Graph",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      }
+    ],
+    "id": "URL-D027",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/graphs/contributors",
+    "label": "Contributors",
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      }
+    ],
+    "id": "URL-D028",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend",
+    "label": null,
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.6.2. Colección reproducible y separación de entornos"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Backend RESTful API"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D029",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend",
+    "label": null,
+    "references": [
+      {
+        "file": "report/01-front-matter/03-collaboration-insights.md",
+        "section": "TB2 · Release Review"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.7. Software Deployment Evidence for Sprint Review — Frontend Web Application"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D030",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/46/commits",
+    "label": "Pablo · commits 1b8b5a9 y 1b7c74b",
+    "references": [
+      {
+        "file": "report/01-front-matter/05-student-outcome.md",
+        "section": "3.c2. Comunicación escrita"
+      }
+    ],
+    "id": "URL-D031",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8",
+    "label": "Yazid · PR de observaciones del backend",
+    "references": [
+      {
+        "file": "report/01-front-matter/05-student-outcome.md",
+        "section": "3.c2. Comunicación escrita"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D032",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/42",
+    "label": "Deiby · PR 42",
+    "references": [
+      {
+        "file": "report/01-front-matter/05-student-outcome.md",
+        "section": "3.c2. Comunicación escrita"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D033",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQA0xm_R49h-S7n7giEPP82lASrhM583AT2tZREqNETnfvg?e=oIAk67&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+    "label": "Ver entrevista 1",
+    "references": [
+      {
+        "file": "report/20-chapter-two/22-entrevistas.md",
+        "section": "2.2.2. Registro de entrevistas — Entrevista 1"
+      }
+    ],
+    "id": "URL-D006",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQDFXnVTDQW-Sp-D3G4LMmepAdvmKT8u_c9MesKZdyM6g80?e=uF1EFZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+    "label": "Ver entrevista 2",
+    "references": [
+      {
+        "file": "report/20-chapter-two/22-entrevistas.md",
+        "section": "2.2.2. Registro de entrevistas — Entrevista 2"
+      }
+    ],
+    "id": "URL-D007",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQA7mTw30hvuRoB3jTM3rCRjAVzLuNLTn_7QsYr_NJy8ma4?e=Z4cyed&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+    "label": "Ver entrevista 3",
+    "references": [
+      {
+        "file": "report/20-chapter-two/22-entrevistas.md",
+        "section": "2.2.2. Registro de entrevistas — Entrevista 3"
+      }
+    ],
+    "id": "URL-D008",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQBilX5veLGqTqC8ge0Z80C6AZOQAVVrLkBm6hlFPV9koI4?e=yxCXuz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+    "label": "Ver entrevista 4",
+    "references": [
+      {
+        "file": "report/20-chapter-two/22-entrevistas.md",
+        "section": "2.2.2. Registro de entrevistas — Entrevista 4"
+      }
+    ],
+    "id": "URL-D009",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQDlNf-extLYQKFHupoZ22aCATzPIGBZMMI3y3gea6Do8Cc?e=14eYo4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+    "label": "Ver entrevista 5",
+    "references": [
+      {
+        "file": "report/20-chapter-two/22-entrevistas.md",
+        "section": "2.2.2. Registro de entrevistas — Entrevista  5"
+      }
+    ],
+    "id": "URL-D010",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQDdGkgM0zNvSKqsmHnPdZ8pAfVOkRax_0SMdCOlm96YeT8?e=7RNaaQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IlZpZXcifX0%3D",
+    "label": "Ver entrevista 6",
+    "references": [
+      {
+        "file": "report/20-chapter-two/22-entrevistas.md",
+        "section": "2.2.2. Registro de entrevistas — Entrevista  6"
+      }
+    ],
+    "id": "URL-D011",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://trello.com/b/2CSflHnr",
+    "label": null,
+    "references": [
+      {
+        "file": "report/30-chapter-three/33-product-backlog.md",
+        "section": "3.3.2. Tablero público del Backlog"
+      }
+    ],
+    "id": "URL-D075",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/tree/01adf182c409005f550bc88eafdd055625116dc5",
+    "label": "Landing Page",
+    "references": [
+      {
+        "file": "report/30-chapter-three/33-product-backlog.md",
+        "section": "3.3.3. Cobertura técnica para TB2"
+      },
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo A. Repositorios y artefactos técnicos"
+      }
+    ],
+    "id": "URL-D034",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/tree/53badd467edd274128be7d89b087023b05e2eccd",
+    "label": "Frontend",
+    "references": [
+      {
+        "file": "report/30-chapter-three/33-product-backlog.md",
+        "section": "3.3.3. Cobertura técnica para TB2"
+      }
+    ],
+    "id": "URL-D035",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/tree/13db8d940ea800ee84b1956cb3ac7c2c101d8227",
+    "label": "Backend",
+    "references": [
+      {
+        "file": "report/30-chapter-three/33-product-backlog.md",
+        "section": "3.3.3. Cobertura técnica para TB2"
+      }
+    ],
+    "id": "URL-D036",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs",
+    "label": "contrato OpenAPI publicado",
+    "references": [
+      {
+        "file": "report/30-chapter-three/33-product-backlog.md",
+        "section": "3.3.3. Cobertura técnica para TB2"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Documentation"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.6. Services Documentation Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.6.1. Comprobación HTTP del despliegue público"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review — Comprobación del contrato y operaciones GET"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D001",
+    "category": "Productos desplegados y documentación de la API"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQCPQT4LsLiRR4JCkfWa232UAVSPK-NeCDNGllI7seUJNVs?e=dTaqom&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+    "label": "Video de navegación del prototipo",
+    "references": [
+      {
+        "file": "report/40-chapter-four/45-web-applications-prototyping.md",
+        "section": "4.5. Web Applications Prototyping"
+      }
+    ],
+    "id": "URL-D012",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://trello.com/",
+    "label": "Trello",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Project Management"
+      }
+    ],
+    "id": "URL-D076",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://docs.github.com/en/issues",
+    "label": "GitHub Issues",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Project Management"
+      }
+    ],
+    "id": "URL-D084",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://uxpressia.com/",
+    "label": "UXPressia",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Requirements Management"
+      },
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D077",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://miro.com/",
+    "label": "Miro",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Requirements Management"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Product UX/UI Design"
+      }
+    ],
+    "id": "URL-D078",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://cucumber.io/docs/gherkin/",
+    "label": "Gherkin Documentation",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Requirements Management"
+      }
+    ],
+    "id": "URL-D085",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.figma.com/",
+    "label": "Figma",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Product UX/UI Design"
+      }
+    ],
+    "id": "URL-D079",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://www.lucidchart.com/",
+    "label": "Lucidchart",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Product UX/UI Design"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Architecture and Database Design"
+      }
+    ],
+    "id": "URL-D080",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://material.angular.io/",
+    "label": "Angular Material",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Product UX/UI Design"
+      }
+    ],
+    "id": "URL-D086",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://m3.material.io/",
+    "label": "Material Design",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Product UX/UI Design"
+      },
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D087",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "http://localhost:4200",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D129",
+    "category": "Entornos locales de referencia"
+  },
+  {
+    "url": "http://localhost:8080/api/v1",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D130",
+    "category": "Entornos locales de referencia"
+  },
+  {
+    "url": "https://angular.dev/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D088",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.typescriptlang.org/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D089",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.java.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D090",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://spring.io/projects/spring-boot",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D091",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://spring.io/projects/spring-data-jpa",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D092",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://code.visualstudio.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D093",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.jetbrains.com/idea/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D094",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://nodejs.org/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D095",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.npmjs.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Development"
+      }
+    ],
+    "id": "URL-D096",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://structurizr.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Architecture and Database Design"
+      }
+    ],
+    "id": "URL-D081",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://www.mysql.com/products/workbench/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Architecture and Database Design"
+      }
+    ],
+    "id": "URL-D097",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html",
+    "label": "Swagger UI",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Documentation"
+      },
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.6. Services Documentation Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.6.1. Comprobación HTTP del despliegue público"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Identificación de URL y comprobación de acceso"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.5. Execution Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D002",
+    "category": "Productos desplegados y documentación de la API"
+  },
+  {
+    "url": "https://www.markdownguide.org/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Documentation"
+      }
+    ],
+    "id": "URL-D098",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://swagger.io/specification/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Documentation"
+      }
+    ],
+    "id": "URL-D099",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://swagger.io/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Documentation"
+      }
+    ],
+    "id": "URL-D100",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://git-scm.com/",
+    "label": "Git",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Version Control"
+      }
+    ],
+    "id": "URL-D101",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://github.com/",
+    "label": "GitHub",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.1. Software Development Environment Configuration — Software Version Control"
+      }
+    ],
+    "id": "URL-D037",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink",
+    "label": "CodeBrokers-VitaLink",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      }
+    ],
+    "id": "URL-D038",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/8",
+    "label": "PR #8 hacia develop",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D039",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/9",
+    "label": "PR #9 hacia main",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.2. Source Code Management"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D040",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://codebrokers-vitalink.github.io/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/",
+    "label": "Landing Page",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.7. Software Deployment Evidence for Sprint Review — Landing Page"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Identificación de URL y comprobación de acceso"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Landing Page"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/53-validation-interviews.md",
+        "section": "5.3.3. Evaluaciones según heurísticas — UX Heuristics & Principles Evaluation"
+      }
+    ],
+    "id": "URL-D003",
+    "category": "Productos desplegados y documentación de la API"
+  },
+  {
+    "url": "https://vitalink-frontend-963x.onrender.com/",
+    "label": "Aplicación web",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.5. Execution Evidence for Sprint Review — Gestión de alertas"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.7. Software Deployment Evidence for Sprint Review — Frontend Web Application"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Identificación de URL y comprobación de acceso"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Frontend Web Application"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/53-validation-interviews.md",
+        "section": "5.3.3. Evaluaciones según heurísticas — UX Heuristics & Principles Evaluation"
+      }
+    ],
+    "id": "URL-D004",
+    "category": "Productos desplegados y documentación de la API"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/603a17b/render.yaml",
+    "label": "Blueprint del frontend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review — Disponibilidad del 29/11/2026"
+      }
+    ],
+    "id": "URL-D041",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/cd9a8e9/render.yaml",
+    "label": "Blueprint del backend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review — Disponibilidad del 29/11/2026"
+      }
+    ],
+    "id": "URL-D042",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/006d93c1a01b1d58428956f0cd87abe5f6206426/DEPLOYMENT.md",
+    "label": "guía de despliegue del backend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/51-software-configuration-management.md",
+        "section": "5.1.4. Software Deployment Configuration"
+      }
+    ],
+    "id": "URL-D043",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://trello.com/b/uWEShiCR/sprint-codebrokers",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.1.3. Sprint Backlog 1"
+      }
+    ],
+    "id": "URL-D082",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/compare/main...develop",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.1.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D044",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/compare/main...develop",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.1.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D045",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://trello.com/invite/b/6ac828aceaa0c53fc0e4235d/ATTI73a3e020cdfa31f843e5d02719051bfd102F8A9B/sprint-2",
+    "label": "URL del Sprint Board:",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.2.3. Sprint Backlog 2"
+      }
+    ],
+    "id": "URL-D083",
+    "category": "Tableros y herramientas de diseño"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3",
+    "label": "PR de IAM del backend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.3. Sprint Backlog 3"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D046",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6",
+    "label": "PR de integración de registro del frontend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.3. Sprint Backlog 3"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D047",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md",
+    "label": "README del backend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.3. Sprint Backlog 3"
+      }
+    ],
+    "id": "URL-D048",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md",
+    "label": "README del frontend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.3. Sprint Backlog 3"
+      }
+    ],
+    "id": "URL-D049",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.5. Execution Evidence for Sprint Review — Evidencias históricas complementarias"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.6.2. Colección reproducible y separación de entornos"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.7. Software Deployment Evidence for Sprint Review — Backend RESTful API"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D005",
+    "category": "Productos desplegados y documentación de la API"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/1",
+    "label": "Backend PR #1",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D050",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/4",
+    "label": "Backend PR #4",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D051",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/5",
+    "label": "Backend PR #5",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D052",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/6",
+    "label": "Backend PR #6",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D053",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/40",
+    "label": "Report PR #40",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D054",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/41",
+    "label": "Report PR #41",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D055",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/43",
+    "label": "Report PR #43",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.3.8. Team Collaboration Insights during Sprint"
+      }
+    ],
+    "id": "URL-D056",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/53badd467edd274128be7d89b087023b05e2eccd",
+    "label": "frontend (53badd4)",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D057",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c1a01b1d58428956f0cd87abe5f6206426",
+    "label": "backend (006d93c)",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D058",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/c47a329",
+    "label": "c47a329",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D059",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42",
+    "label": "7d77b42",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D060",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4",
+    "label": "a99d9a4",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      },
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.6. Services Documentation Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D061",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/3184565",
+    "label": "3184565",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D062",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c",
+    "label": "006d93c",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D063",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/9",
+    "label": "PR #9 del backend",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D064",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/0d25ec5",
+    "label": "0d25ec5",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D065",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/515fb6f",
+    "label": "515fb6f",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D066",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/8c3cf6c",
+    "label": "8c3cf6c",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D067",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/2618483",
+    "label": "2618483",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D068",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/cd9a8e9",
+    "label": "Backend cd9a8e9",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D069",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/603a17b",
+    "label": "Frontend 603a17b",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.4. Development Evidence for Sprint Review"
+      }
+    ],
+    "id": "URL-D070",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/cd9a8e9/Dockerfile",
+    "label": "Dockerfile",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review — Disponibilidad del 29/11/2026"
+      }
+    ],
+    "id": "URL-D071",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/deployments/7711732664/statuses",
+    "label": "despliegue 7711732664",
+    "references": [
+      {
+        "file": "report/50-chapter-five/52-landingpage-services-&-applications-implementation.md",
+        "section": "5.2.4.7. Software Deployment Evidence for Sprint Review — Disponibilidad del 29/11/2026"
+      }
+    ],
+    "id": "URL-D072",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://1drv.ms/v/c/9e13d0eade016b07/IQAqH7X7AYghQ47YV-ZZ7aDXAZGFm_isOtLDK3q0cBdUYrs?e=QaZCrS",
+    "label": "Ver entrevista 1",
+    "references": [
+      {
+        "file": "report/50-chapter-five/53-validation-interviews.md",
+        "section": "5.3.2. Registro de Entrevistas — Entrevista 1 - Samir"
+      },
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo C. Registro audiovisual de validación"
+      }
+    ],
+    "id": "URL-D013",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://onedrive.live.com/?photosData=%2Fshare%2F9E13D0EADE016B07%21sfbb51f2a880143218ed857e659eda0d7%3Fithint%3Dvideo%26e%3DQaZCrS%26migratedtospo%3Dtrue&cid=9E13D0EADE016B07&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy85ZTEzZDBlYWRlMDE2YjA3L0lRQXFIN1g3QVlnaFE0N1lWLVpaN2FEWEFaR0ZtX2lzT3RMREszcTBjQmRVWXJzP2U9UWFaQ3JT&view=8",
+    "label": "Ver entrevista 2",
+    "references": [
+      {
+        "file": "report/50-chapter-five/53-validation-interviews.md",
+        "section": "5.3.2. Registro de Entrevistas — Entrevista 2 - Walter"
+      },
+      {
+        "file": "report/50-chapter-five/53-validation-interviews.md",
+        "section": "5.3.2. Registro de Entrevistas — Entrevista 3 - Jesus"
+      },
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo C. Registro audiovisual de validación"
+      }
+    ],
+    "id": "URL-D014",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQAJFavVDORkSraHA3bw9rVTAXQ_TWlbOHQPbGsZiEqWq5s?e=EpfTOw&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+    "label": "Ver entrevista 1",
+    "references": [
+      {
+        "file": "report/50-chapter-five/53-validation-interviews.md",
+        "section": "5.3.2. Registro de Entrevistas — Entrevista 1 - Fátima"
+      },
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo C. Registro audiovisual de validación"
+      }
+    ],
+    "id": "URL-D015",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312348_upc_edu_pe/IQA1z0yuuBWNT68OJPFQLltoAefx8zCo_Q9I8aBkc9vQ1t8?e=KXAjCA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D",
+    "label": "Ver referencia histórica de AV2",
+    "references": [
+      {
+        "file": "report/50-chapter-five/54-video-about-the-product.md",
+        "section": "5.4. Video About-the-Product"
+      }
+    ],
+    "id": "URL-D016",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://youtu.be/5JlglHJSMBs",
+    "label": "Ver referencia histórica de AV2 en YouTube",
+    "references": [
+      {
+        "file": "report/60-conclusions/62-video-about-the-team.md",
+        "section": "6.2. Video About-the-Team"
+      }
+    ],
+    "id": "URL-D017",
+    "category": "Videos, entrevistas y grabaciones"
+  },
+  {
+    "url": "https://angular.dev/style-guide",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D102",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://angular.dev/guide/routing",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D103",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://c4model.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D104",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.carepredict.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D105",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.conventionalcommits.org/en/v1.0.0/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D106",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://cucumber.io/docs/gherkin/reference/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D107",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://docs.docker.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D108",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.doctoralia.pe/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D109",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D110",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://google.github.io/styleguide/javaguide.html",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D111",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://google.github.io/styleguide/tsguide.html",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D112",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.iduam.com/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D113",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D114",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.omg.org/spec/UML/2.5.1/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D115",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://spec.openapis.org/oas/latest.html",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D116",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D117",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://docs.pingcap.com/tidbcloud/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D118",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://semver.org/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D119",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://render.com/docs",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D120",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://resend.com/docs/api-reference/emails/send-email",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D121",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D122",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://swagger.io/tools/swagger-ui/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D123",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://docs.spring.io/spring-boot/index.html",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D124",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://docs.spring.io/spring-data/jpa/reference/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D125",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://docs.spring.io/spring-security/reference/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D126",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://springdoc.org/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D127",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://www.w3.org/TR/2018/REC-WCAG21-20180605/",
+    "label": null,
+    "references": [
+      {
+        "file": "report/70-literature/71-bibliography.md",
+        "section": "7. Bibliografía"
+      }
+    ],
+    "id": "URL-D128",
+    "category": "Documentación, bibliografía y páginas de referencia"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/tree/603a17b",
+    "label": "603a17b",
+    "references": [
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo A. Repositorios y artefactos técnicos"
+      }
+    ],
+    "id": "URL-D073",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  },
+  {
+    "url": "https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/tree/cd9a8e9",
+    "label": "cd9a8e9",
+    "references": [
+      {
+        "file": "report/80-annexes/81-annexes.md",
+        "section": "Anexo A. Repositorios y artefactos técnicos"
+      }
+    ],
+    "id": "URL-D074",
+    "category": "Repositorios, revisiones, commits y Pull Requests"
+  }
+]

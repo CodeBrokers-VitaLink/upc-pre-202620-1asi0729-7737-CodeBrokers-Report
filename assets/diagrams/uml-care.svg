@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1164" width="1050" height="1164" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 1186" width="1050" height="1186" role="img">
 <title>UML · Care / seguimiento</title><desc>Entidades y reglas del historial y las alertas</desc>
 <defs><marker id="arrow" markerWidth="10" markerHeight="9" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 z" fill="#4a5b6d"/></marker></defs>
-<rect width="1050" height="1164" fill="#ffffff"/>
+<rect width="1050" height="1186" fill="#ffffff"/>
 <text x="28" y="39" font-family="DejaVu Sans" font-size="29" font-weight="700" fill="#17324a">UML · Care / seguimiento</text>
 <text x="28" y="70" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">Entidades y reglas del historial y las alertas</text>
 <polyline points="487,164 563,164" fill="none" stroke="#4a5b6d" stroke-width="2.1" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
@@ -16,6 +16,9 @@
 <polyline points="257,572 257,606 257,606 257,640" fill="none" stroke="#4a5b6d" stroke-width="2.1" marker-end="url(#arrow)"/>
 <circle cx="257.0" cy="606" r="12" fill="#fff" stroke="#4a5b6d"/>
 <text x="252.0" y="611" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">4</text>
+<polyline points="792,859 792,602 257,602 257,572" fill="none" stroke="#4a5b6d" stroke-width="2.1" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<circle cx="524.5" cy="602" r="12" fill="#fff" stroke="#4a5b6d"/>
+<text x="519.5" y="607" font-family="DejaVu Sans" font-size="15" font-weight="700" fill="#17324a">5</text>
 <rect x="28" y="110" width="459" height="197" rx="9" fill="#f4f8fb" stroke="#276653" stroke-width="1.5"/>
 <rect x="28" y="110" width="459" height="67" rx="9" fill="#276653"/>
 <text x="42" y="132" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">CLASE DE DOMINIO</text>
@@ -72,8 +75,16 @@
 <text x="42" y="949" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">HIGH</text>
 <text x="42" y="972" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">MEDIUM</text>
 <text x="42" y="995" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">LOW</text>
+<rect x="563" y="859" width="459" height="151" rx="9" fill="#f4f8fb" stroke="#795632" stroke-width="1.5"/>
+<rect x="563" y="859" width="459" height="67" rx="9" fill="#795632"/>
+<text x="577" y="881" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#e8f2fb">OBJETO DE VALOR</text>
+<text x="577" y="907" font-family="DejaVu Sans" font-size="21" font-weight="700" fill="#ffffff">EmergencySimulation</text>
+<text x="577" y="949" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">id, patientId, address: String</text>
+<text x="577" y="972" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">raisedAt: Instant; status: AlertStatus</text>
+<text x="577" y="995" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#17324a">+ from(alert, patient): EmergencySimulation</text>
 <text x="28" y="1056" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">1. patientId lógico; un paciente puede tener 0..* mediciones.</text>
 <text x="28" y="1078" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">2. patientId lógico; un paciente puede tener 0..* alertas.</text>
 <text x="28" y="1100" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">3. alertId lógico; una alerta tiene 0..* intervenciones.</text>
 <text x="28" y="1122" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">4. Cada alerta tiene un estado. Severity clasifica las alertas en su propio enum.</text>
+<text x="28" y="1144" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#17324a">5. Construye la vista de simulación a partir de la alerta y del paciente.</text>
 </svg>

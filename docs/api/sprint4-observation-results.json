@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-28",
+  "environment": "Render (demo data)",
+  "baseUrl": "https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com",
+  "method": "GET",
+  "path": "/api/v1/patients/P-e31f6dc4-6062-4d4c-9df0-19becdb190ab/observations",
+  "role": "family",
+  "source": "Swagger UI server responses",
+  "steps": [
+    {
+      "state": "After creating the observation from the doctor panel",
+      "status": 200,
+      "body": [
+        {
+          "attendedAt": null,
+          "createdAt": "2026-11-28T23:49:36.966768Z",
+          "doctorId": "DR-d19f8251-e325-43b6-8b14-ea545d4f4ca0",
+          "doctorName": "Lucía Navarro Ramos",
+          "id": "4a91b3c0-5001-4c49-8c67-26b56845ad2a",
+          "patientId": "P-e31f6dc4-6062-4d4c-9df0-19becdb190ab",
+          "text": "Prueba de Sprint 4: observación ficticia para verificar persistencia."
+        }
+      ]
+    },
+    {
+      "state": "After marking the patient as attended from the doctor panel",
+      "status": 200,
+      "bodyExcerpt": [
+        {
+          "attendedAt": "2026-11-28T23:50:53.125393Z",
+          "createdAt": "2026-11-28T23:49:36.966768Z",
+          "id": "4a91b3c0-5001-4c49-8c67-26b56845ad2a",
+          "text": "Prueba de Sprint 4: observación ficticia para verificar persistencia."
+        }
+      ]
+    }
+  ]
+}

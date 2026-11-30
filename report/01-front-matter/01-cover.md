@@ -9,7 +9,7 @@
 {\large \textbf{Desarrollo de Aplicaciones Open Source}} \\[0.5cm]
 {\large NRC} \\[0.5cm]
 {\large \textbf{7737}} \\[0.5cm]
-{\large \textbf{TB2 -- Release Review}} \\[0.5cm]
+{\large \textbf{Informe del Trabajo Final}} \\[0.5cm]
 {\large Docente} \\[0.5cm]
 {\large \textbf{Ivan Robles Fernández}} \\[0.5cm]
 {\large Equipo} \\[0.5cm]

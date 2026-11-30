@@ -16,7 +16,7 @@ Las cuentas y colegiaturas tienen restricciones de unicidad, el hash que identif
 
 #### Care
 
-Los objetos persistidos incluyen pacientes, mediciones, rangos, alertas, intervenciones, perfiles de cuidadores, relaciones de cuidado, observaciones y notificaciones. La colección `familyIds` genera una tabla de valores vinculada a `patients`. Los restantes vínculos entre clases inspeccionadas usan campos de texto. Las versiones de pacientes, alertas y relaciones permiten detectar cambios concurrentes.
+Los objetos persistidos incluyen pacientes, mediciones, rangos, alertas, intervenciones, perfiles de cuidadores, relaciones de cuidado, observaciones y notificaciones. La colección `familyIds` genera una tabla de valores vinculada a `patients`. Los restantes vínculos entre clases inspeccionadas usan campos de texto. Las versiones de pacientes, alertas y relaciones permiten detectar cambios concurrentes. En el corte del 29/11, la simulación reutiliza `care_alerts` con `type = ambulanceRequest`. `record_id` queda vacío y la dirección devuelta se obtiene de `patients.location`. La cantidad de entidades JPA se mantiene en este corte.
 
 \begin{figure}[H]
 \centering

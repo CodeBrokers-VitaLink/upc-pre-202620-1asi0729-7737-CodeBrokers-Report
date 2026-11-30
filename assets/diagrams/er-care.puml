@@ -18,6 +18,7 @@ entity "care_alerts" as alerts {
   patient_id, record_id, type
   severity y status: enum por nombre
   raised_at temporal; version BIGINT
+  La simulación usa type = ambulanceRequest.
 }
 entity "interventions" as interventions {
   PK id VARCHAR(255)
@@ -41,6 +42,6 @@ patients ..> alerts : patient_id lógico: paciente 1 a 0..* alertas.
 alerts ..> interventions : alert_id lógico: alerta 1 a 0..* intervenciones.
 alerts ..> records : record_id lógico: alerta con 0..1 medición asociada.
 legend bottom
-La colección tiene un vínculo ORM con patients; sus valores de texto no referencian físicamente a users.
+Los valores de la colección son IDs lógicos de usuarios. La simulación reutiliza care_alerts y obtiene la dirección de patients.location.
 endlegend
 @enduml

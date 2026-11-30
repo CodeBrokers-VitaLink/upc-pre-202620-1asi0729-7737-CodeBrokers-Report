@@ -4,26 +4,36 @@ Los wireframes y mockups conservan las vistas diseñadas para las audiencias pro
 
 ### 4.3.1. Landing Page Wireframe
 
-Landing Page - Vista Medico
-\par
-\noindent
-\includegraphics[width=\linewidth, height=0.90\textheight, keepaspectratio]{assets/Wireframe-LandingPage.png}
-\par
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{assets/Wireframe-LandingPage.png}
+\caption{Wireframe para profesionales de salud.}
+\end{figure}
+```
 
-Landing Page - Vista Familiar
-\par
-\noindent
-\includegraphics[width=\linewidth, height=0.90\textheight, keepaspectratio]{assets/WireframeLanding2.png}
-\par
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{assets/WireframeLanding2.png}
+\caption{Wireframe para familiares.}
+\end{figure}
+```
 
 ### 4.3.2. Landing Page Mock-up
 
-\par
-\noindent
-\includegraphics[width=\linewidth, height=1.00\textheight, keepaspectratio]{assets/LandingMedico.png}
-\par
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{assets/LandingMedico.png}
+\caption{Mock-up de la Landing Page para profesionales de salud.}
+\end{figure}
+```
 
-\par
-\noindent
-\includegraphics[width=\linewidth, height=1.00\textheight, keepaspectratio]{assets/LandingFamilia.png}
-\par
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{assets/LandingFamilia.png}
+\caption{Mock-up de la Landing Page para familiares.}
+\end{figure}
+```

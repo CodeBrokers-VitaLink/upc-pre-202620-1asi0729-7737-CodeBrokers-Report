@@ -1,4 +1,4 @@
-### 5.3. Validation Interviews
+## 5.3. Validation Interviews
 
 En esta sección se documenta el proceso de validación de **VitaLink** mediante entrevistas realizadas a usuarios representativos de los segmentos objetivo del proyecto.
 
@@ -21,7 +21,7 @@ El proceso de validación se divide en las siguientes secciones:
 
 ---
 
-#### 5.3.1. Diseño de Entrevistas
+### 5.3.1. Diseño de Entrevistas
 
 En esta sección se presenta el diseño de las entrevistas de validación de **VitaLink**, cuyo propósito es evaluar la experiencia de los usuarios al interactuar con la Landing Page y con la Frontend Web Application desarrollada.
 
@@ -171,7 +171,7 @@ Además de las respuestas proporcionadas por los participantes, durante la inter
 
 Los resultados obtenidos durante estas sesiones servirán posteriormente como base para el **Registro de Entrevistas** y para la **Evaluación de User Experience según heurísticas de usabilidad, arquitectura de información e Inclusive Design**.
 
-#### 5.3.2. Registro de Entrevistas
+### 5.3.2. Registro de Entrevistas
 
 Se conservan cuatro registros de AV2. La ronda histórica reúne tres sesiones del segmento familiar y una del profesional. La pauta de 5.3.1 prevé de tres a cinco entrevistas por segmento; el registro profesional contiene una, por lo que faltan al menos dos sesiones adicionales si se mantiene esa pauta. Para acreditar la versión TB2 se requiere confirmar el entorno de cada sesión y si los recorridos se ejecutaron sobre esa versión.
 
@@ -357,7 +357,7 @@ Fátima calificó su experiencia general con VitaLink con una puntuación de **5
 
 
 
-##### 5.3.2.1. Matriz por participante, tarea, resultado y decisión
+#### 5.3.2.1. Matriz por participante, tarea, resultado y decisión
 
 **Base documental:** los cuatro resúmenes de 5.3.2. Esta matriz reorganiza el registro histórico; no corresponde a nuevas entrevistas ni a una transcripción cotejada con los videos. Las tareas T01 a T11 corresponden, en el mismo orden, a la lista de tareas de 5.3.3: propuesta de valor, audiencias, acceso al panel, estado del adulto mayor, mediciones, prioridad de alertas, estados de alerta, detalle del paciente, filtros y búsqueda, navegación e idioma.
 
@@ -420,7 +420,7 @@ No hay tiempos por tarea ni una clasificación consistente de autonomía, ayuda 
 \clearpage
 ```
 
-##### 5.3.2.2. Trazabilidad entre dificultad, severidad y cambio
+#### 5.3.2.2. Trazabilidad entre dificultad, severidad y cambio
 
 Las evidencias técnicas posteriores muestran cobertura funcional; no prueban por sí solas que un cambio se originara en estas entrevistas ni que resolviera la dificultad. No se declara un hallazgo cerrado sin volver a realizar la tarea con usuarios.
 
@@ -436,16 +436,16 @@ Las evidencias técnicas posteriores muestran cobertura funcional; no prueban po
 \clearpage
 ```
 
-##### 5.3.2.3. Grabaciones, procedencia y datos por completar
+#### 5.3.2.3. Grabaciones, procedencia y datos por completar
 
-El Anexo C reúne las cuatro entrevistas, sus enlaces y los rangos declarados. Los enlaces se adjuntan como referencias audiovisuales; no se incorporaron archivos de video al repositorio. La comprobación de acceso HTTP se conserva en `docs/validation/video-access.json`, y la matriz editable en `docs/validation/participant-task-matrix.json`.
+El Anexo C reúne las cuatro entrevistas, sus enlaces y los rangos declarados. Los enlaces se adjuntan como referencias audiovisuales; no se incorporaron archivos de video al repositorio. La comprobación de acceso HTTP se conserva en `docs/validation/video-access.json`, y la matriz editable en `participant-task-matrix.json` en `docs/validation/`.
 
 - Las tres entrevistas familiares remiten al mismo identificador de archivo. Los tiempos declarados son compatibles con segmentos consecutivos, pero falta verificar la reproducción y que cada intervalo corresponda al participante indicado.
 - El video de Fátima redirige a inicio de sesión. Se necesita acceso autorizado para los evaluadores y confirmar su fecha y horario con un registro original. El 10/11/2026 se incorporó como fecha indicada por el coordinador durante la reconstrucción documental; la hora de inicio no figura en el registro.
 - Jesús tiene 26 años y evaluó el rol de adulto mayor, según confirmación del coordinador. Su sesión no acredita participación de una persona mayor real.
 - Para cerrar la trazabilidad, faltan marcas de tiempo por tarea/hallazgo, versión o URL evaluada, dispositivo, nivel de ayuda y una nueva evaluación de las mejoras. La pauta de tres a cinco entrevistas profesionales de 5.3.1 requiere al menos dos sesiones más.
 
-#### 5.3.3. Evaluaciones según heurísticas
+### 5.3.3. Evaluaciones según heurísticas
 
 Esta sección reúne los hallazgos de la evaluación de AV2 según criterios de **usabilidad, diseño inclusivo y arquitectura de información**. Para cada problema se presenta la evidencia recogida en las entrevistas, su severidad y una recomendación de mejora. El seguimiento para TB2 se presenta al final; las severidades se conservan hasta realizar una nueva evaluación con usuarios.
 
@@ -720,3 +720,59 @@ El seguimiento se realizó mediante inspección de las revisiones de código cit
 | 3. Evolución de mediciones (2) | El panel familiar muestra un resumen semanal por nivel y un filtro para las lecturas recientes. Sigue pendiente comprobar la interpretación de tendencias y unidades. | Pedir que se compare una lectura reciente con el patrón de la semana y registrar las dudas. |
 | 4. Apoyo visual (2) | El resumen semanal incluye etiquetas accesibles y combina símbolos con texto traducido en partes del panel. Quedan por revisar contraste, teclado, foco, tamaño y lectura de símbolos. | Verificar con personas mayores y repetir el recorrido con teclado y ampliación. |
 | 5. Privacidad y autorización (2) | La Landing Page tiene sección de seguridad, el alta solicita consentimiento y el backend limita datos por vínculo. El alcance de acceso debe resultar comprensible también dentro de los paneles. | Pedir a cada participante que identifique quién puede ver los datos, con qué alcance y dónde consultarlo. |
+
+
+##### Inspección heurística del despliegue TB2 · 29/11/2026
+
+CodeBrokers, curso 1ASI0729, NRC 7737. La inspección se realizó con Playwright y Chrome sobre la Landing Page y el acceso y registro de VitaLink en Render, con vistas de 1440 × 900 y 390 × 844 px. Se siguieron los CTA de ambos segmentos, el registro familiar y médico, los formularios vacíos, los enlaces de retorno, el cambio ES/EN y la navegación por teclado. Se comprobó la redirección al login al abrir ambos dashboards en sesión anónima. La inspección fue asistida por herramientas. Sus observaciones se incorporan junto a los hallazgos históricos de entrevistas. Los paneles privados, los estados de lectura y la recuperación de una sesión siguen pendientes de inspección autenticada.
+
+Se aplicó la escala del Anexo D. El nivel 1 corresponde a un problema superficial, el 2 a uno menor, el 3 a uno mayor y el 4 a uno muy grave.
+
+| Heurística de Nielsen | Resultado de la tarea observada |
+|---|---|
+| 1. Visibilidad del estado del sistema | El registro médico mostró «Cargando clínicas y médicos…». El registro familiar indica sus dos pasos. |
+| 2. Correspondencia con el mundo real | Se emplean «Familiar con paciente», «Médico» y «colegiatura». La indicación de signos vitales también aparece en un mensaje del formulario médico, donde no corresponde a la tarea (HTB2-03). |
+| 3. Control y libertad | «Ya tengo una cuenta. Iniciar sesión» permite salir del registro. Se pudo cambiar la audiencia en la Landing Page y el tipo de registro en VitaLink. |
+| 4. Consistencia y estándares | Los formularios presentan etiquetas de correo y contraseña. Al enviar campos vacíos, el acceso da retroalimentación solo para el correo (HTB2-01). |
+| 5. Prevención de errores | El registro familiar vacío permaneció en el primer paso. El formulario médico ofrece una acción explícita para validar el número de colegiatura. |
+| 6. Reconocimiento antes que recuerdo | El registro muestra perfiles seleccionables. La elección de audiencia de la Landing Page se pierde al llegar al acceso (HTB2-02). |
+| 7. Flexibilidad y eficiencia | Tab recorrió el salto al contenido, idioma y campos de inicio. La pantalla ofrece mostrar u ocultar la contraseña. |
+| 8. Diseño estético y minimalista | A 390 px, el ancho del documento de acceso coincidió con el viewport. Se conservaron campos y controles de acceso y registro. |
+| 9. Reconocer, diagnosticar y recuperarse de errores | El correo inválido tuvo un mensaje visible. La contraseña y el resumen genérico de alta dificultan localizar el error completo (HTB2-01 y HTB2-03). |
+| 10. Ayuda y documentación | Se observaron instrucciones de contraseña en registro. Los enlaces visibles del inicio fueron el salto a contenido, la marca y «Crear una cuenta». Queda por revisar la ayuda de recuperación dentro de los flujos autenticados. |
+
+##### Tabla de hallazgos
+
+| ID | Ubicación | Heurística o principio | Severidad |
+|---|---|---|---:|
+| HTB2-01 | Inicio de sesión | H4, H9 y diseño inclusivo | 2 |
+| HTB2-02 | CTA principal de cada audiencia en la Landing Page | H6 y arquitectura de información | 2 |
+| HTB2-03 | Registro médico | H2 y H9 | 2 |
+
+###### HTB2-01. El acceso omite el mensaje de contraseña obligatoria
+
+Abrir el inicio de sesión a 390 × 844 px y pulsar «Ingresar a VitaLink» con los campos vacíos. Después escribir un correo de formato inválido y pasar el foco a la contraseña. La interfaz muestra «Introduce un correo válido.». La contraseña está marcada como obligatoria en el DOM y carece de mensaje asociado al estado inválido. Nivel 2 porque el usuario puede corregir los dos campos, pero la pantalla señala solo uno. Se recomienda presentar y asociar un mensaje a cada campo inválido y enfocar el primero.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.40\linewidth,height=0.66\textheight,keepaspectratio]{assets/tb2-ux-login-errors.png}
+\caption{HTB2-01. Inicio móvil tras intentar avanzar con campos inválidos, 29/11/2026.}
+\end{figure}
+```
+
+###### HTB2-02. El CTA pierde el contexto del segmento
+
+Seleccionar «Médicos» y pulsar «Unirme como proveedor». Regresar a la Landing Page, seleccionar «Familiares» y pulsar «Comenzar ahora». Ambos CTA abren la misma raíz y muestran «Iniciar sesión». El visitante nuevo debe abrir «Crear una cuenta» y elegir otra vez el perfil. Nivel 2 porque el recorrido sigue disponible con pasos adicionales. Se recomienda abrir el alta con el perfil elegido y ofrecer el inicio de sesión como acción secundaria. Las capturas del origen familiar y destino común están en 5.2.4.7.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.38\linewidth,height=0.60\textheight,keepaspectratio]{assets/tb2-deploy-landing-mobile.png}
+\caption{HTB2-02. CTA «Unirme como proveedor» en la Landing Page móvil, 29/11/2026.}
+\end{figure}
+```
+
+###### HTB2-03. El resumen de alta médica menciona signos vitales
+
+Abrir `/register`, elegir «Médico» y pulsar «Crear cuenta de médico» con el formulario vacío. El resumen incluye «Si registras un paciente, completa todos sus signos vitales.» aunque el formulario muestra datos personales y profesionales. Nivel 2 porque el médico puede completar el alta cuando descubre los campos pertinentes, pero la instrucción añade una tarea ajena a ese contexto. Se recomienda presentar mensajes junto a los campos médicos y un resumen adaptado al perfil. La captura del estado se incluye en 5.2.4.5.

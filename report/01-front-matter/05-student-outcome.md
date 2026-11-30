@@ -19,12 +19,20 @@ Las sesiones registradas muestran dos audiencias del producto y permiten relacio
 | Integrante | Acción y evidencia disponible |
 |---|---|
 | Contreras Panuera, Fernando Fabrizio | Revisó la pauta de validación y documentó hallazgos de experiencia (AV2, 5.3; `f90ca84`, `1810315`). Los artefactos permiten a los moderadores formular tareas y al equipo interpretar los resultados. |
-| Martinez Gaona, Pablo | Documentó evidencias del frontend, ejecución y despliegue en el Capítulo V (AV2, `c17d4ab`, `d931917)). Relacionó vistas y pasos de comprobación con la revisión del incremento. |
-| Quiliano Motta, Kirk Douglas | Actualizó requisitos, trazabilidad y validación de TB2 (`56d4874`, `eac73e3`, `4b5fb16)). El informe vincula criterios de aceptación, evidencia técnica y hallazgos de usuarios. La Parte 4 de TB2 asignada incluye la documentación de arquitectura y del contrato REST. |
+| Martinez Gaona, Pablo | Documentó evidencias del frontend, ejecución y despliegue en el Capítulo V (AV2, `c17d4ab`, `d931917`). Relacionó vistas y pasos de comprobación con la revisión del incremento. |
+| Quiliano Motta, Kirk Douglas | Actualizó requisitos, trazabilidad y validación de TB2 (`56d4874`, `eac73e3`, `4b5fb16`). El informe vincula criterios de aceptación, evidencia técnica y hallazgos de usuarios. El PR 45 reúne arquitectura y documentación del contrato REST para la revisión técnica. |
 | Said Conde, Yazid | Documentó evidencia del Sprint 2 (AV2, `6a959a9`, `720f52d`) y registró los cambios de observaciones y notificaciones en el frontend y backend (`c47a329` y `7d77b42`, respectivamente). |
 | Vargas Manchinelli, Deiby Juan | Actualizó la documentación C4 y documentó el contrato del Sprint 3 (AV2, `de03470`, `96e0018`), con capturas y ejemplos de consulta dirigidos a los revisores de la API. |
 
-Los artefactos escritos permiten seguir las decisiones de requisitos, diseño, validación y despliegue desde distintos roles. El historial y las evidencias de sprint respaldan la distribución de tareas y la integración de contribuciones. El cierre de Sprint 4 y los testimonios de exposición quedan por complementar con sus registros finales.
+| Evidencia de TB2 | Audiencia y aporte de comunicación escrita |
+|---|---|
+| [Fernando · PR 37](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/37) | Integró los cambios de documentación de `develop` en `main` para revisión del equipo. |
+| [Pablo · commits 1b8b5a9 y 1b7c74b](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/46/commits) | La autoría Git de Delzekl en los commits respalda el registro de desarrollo, ejecución y despliegue de Sprint 4 destinado al equipo y a la revisión académica. |
+| [Kirk · PR 44](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/44) y [PR 45](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/45) | Relacionó criterios de aceptación y artefactos de validación para el equipo y documentó las vistas de arquitectura y contratos para revisión técnica. |
+| [Yazid · PR de observaciones del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8) | Registró los cambios de observaciones y notificaciones en la rama de la solicitud de integración revisada por el equipo técnico. |
+| [Deiby · PR 42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/42) | La evidencia técnica del Sprint 3 sirve de referencia a quienes revisan el incremento de servicios. Se requiere confirmar su aporte escrito específico al corte de Sprint 4. |
+
+La comunicación escrita se sustenta en documentos que permiten revisar requisitos, diseño, validación y despliegue. Los registros de entrevistas reflejan comunicación con las audiencias de producto. Para acreditar la presentación oral de TB2, falta el enlace autorizado de exposición ante docente y compañeros y los tramos `hh:mm:ss` de Fernando Contreras, Pablo Martinez, Kirk Quiliano, Yazid Said y Deiby Vargas. Debe quedar identificado el artefacto explicado por cada integrante y el campo de evidencia que respalda la comunicación con esa audiencia.
 
 
 ewpage

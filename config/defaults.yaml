@@ -50,9 +50,11 @@ input-files:
 file-scope: true
 filters:
   - scripts/pdf-links.lua
+  - scripts/pdf-tables.lua
+  - scripts/pdf-urls.lua
 
 # Motor PDF moderno con soporte nativo UTF-8
-pdf-engine: lualatex
+pdf-engine: xelatex
 
 # Configuraciones de variables y tabla de contenidos
 toc: false
@@ -60,9 +62,12 @@ toc-depth: 3
 variables:
   geometry:
     - margin=1in
-  mainfont: "Arial"
   colorlinks: true
   header-includes:
+  - \usepackage{fontspec}
+  - \IfFontExistsTF{Arial}{\setmainfont{Arial}}{\setmainfont{Liberation Sans}}
+  - \usepackage{xurl}
+  - \setlength{\emergencystretch}{3em}
   - \usepackage{multirow}
   - \usepackage{longtable}
   - \usepackage{array}
@@ -71,4 +76,4 @@ variables:
   - \usepackage{pdflscape}
 
 # Salida del archivo respetando la nomenclatura del curso
-output-file: build/upc-pre-202620-1asi0729-7737-CodeBrokers-report-av1.pdf
+output-file: build/upc-pre-202620-1asi0729-7737-CodeBrokers-report-tb2.pdf
