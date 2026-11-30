@@ -47,7 +47,7 @@ v1.2.0 & 2026-11-26 & Quiliano Motta, Kirk Douglas & Actualización de los capí
 v1.2.1 & 2026-11-26 & Quiliano Motta, Kirk Douglas & Actualización del capítulo IV, diagramas C4, de clases y de base de datos, 5.2.4.6, Student Outcome, bibliografía y anexos (Report PR \#45). \\ \hline
 v1.2.2 & 2026-11-28 & Said Conde, Yazid & Corrección de los enlaces internos y externos del informe (rama feature/fix-links). \\ \hline
 v1.2.3 & 2026-11-28 & Martinez Gaona, Pablo & Software Configuration Management (5.1) y evidencias de desarrollo, ejecución y despliegue del Sprint 4 (Report PR \#46). \\ \hline
-v1.3.0 & 2026-11-29 & Vargas Manchinelli, Deiby Juan & Registros fechados y tareas ejecutadas del Sprint 3, Sprint Planning 4, Aspect Leaders, Sprint Backlog 4, Team Collaboration Insights de los Sprints 3 y 4, y actualización de este registro y de Collaboration Insights. \\ \hline
+v1.3.0 & 2026-11-29 & Vargas Manchinelli, Deiby Juan & Registros fechados y tareas ejecutadas del Sprint 3, Sprint Planning 4 con la sesión de revisión del 29/11, Aspect Leaders, Sprint Backlog 4, Team Collaboration Insights de los Sprints 3 y 4, y actualización de este registro y de Collaboration Insights. \\ \hline
 \end{longtable} \endgroup
 
 ```{=latex}
