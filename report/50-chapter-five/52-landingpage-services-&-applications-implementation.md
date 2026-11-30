@@ -634,7 +634,8 @@ La imagen representa a los cinco integrantes del grupo; no es una captura de la 
 | **Sprint Goal & User Stories** | TS-02, TS-04, TS-05 y TS-11, aprobadas según confirmación del equipo. Véase la sección 3.1 para los criterios y 3.3 para sus estimaciones. La aprobación del alcance no implica aceptación de las historias como terminadas. |
 | **Sprint 3 Velocity** | Alcance planificado: 13 SP. Resultado comunicado al cierre: 13 SP completados de 13 SP comprometidos, según el coordinador. Esta cifra corresponde al Sprint 3 y no es un promedio de velocidad histórica. |
 | **Sum of Story Points** | 13 SP correspondientes a las cuatro historias aprobadas: TS-02 (3), TS-04 (3), TS-05 (2) y TS-11 (5), según la línea base de 3.3. |
-| **Fuente de los acuerdos** | Confirmación directa de Yazid Said Conde, coordinador e integrante de CodeBrokers, para la actualización del informe. Los datos de reunión, asistencia, alcance y cierre proceden de su declaración; no se adjuntó un acta contemporánea ni una grabación verificable. |
+| **Fuente de los acuerdos** | Confirmación directa de Yazid Said Conde, coordinador e integrante de CodeBrokers, para la actualización del informe. Los datos de la reunión del 12/11/2026 proceden de su declaración; no se conserva una grabación de esa sesión. |
+| **Registros fechados del reparto** | Chat del equipo, 02/11/2026, 4:24 p. m.: el coordinador distribuye el backend en partes por integrante, fija el orden de integración y pide crear cada rama desde `develop`. Chat del equipo, 03/11/2026, 3:42 p. m.: se publica la repartición de las secciones del informe del Sprint 3 en cinco bloques, con encuesta de elección. Ambos mensajes son anteriores a los PR del Sprint 3 y se identifican en la sección 5.2.3.8. |
 
 **Acuerdos de planificación y seguimiento**
 
@@ -650,12 +651,19 @@ Los criterios actuales de TS-11 en 3.1 describen sesiones bearer opacas y acceso
 
 El trabajo técnico del Sprint 3 se concentró en **backend y frontend**, según la aclaración del coordinador. La colaboración se registra a nivel de equipo en estas dos áreas.
 
-**Distribución propuesta para revisión del equipo.** Los nombres siguientes completan una propuesta de participación; el reparto individual del Sprint 3 debe ser ratificado por sus integrantes.
+**Distribución ejecutada.** La tabla registra el aspecto que cada integrante lideró o en el que colaboró. Se obtiene del reparto del 02/11/2026 y del autor de cada Pull Request y commit en los repositorios; la relación completa de ramas y PR está en 5.2.3.8.
 
-| Área de trabajo | Líder propuesto | Colaboradores propuestos | Alcance |
-|---|---|---|---|
-| **Backend** | Deiby Juan Vargas Manchinelli | Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona y Yazid Said Conde | Servicios REST, autenticación, acceso a datos de salud y operaciones sobre alertas y observaciones. |
-| **Frontend** | Yazid Said Conde | Kirk Douglas Quiliano Motta y Pablo Martinez Gaona | Interfaces para familiares y profesionales de salud e integración con los servicios del backend. |
+| Team Member | GitHub Username | Base e integración del backend | IAM (TS-11) | Care: alertas y observaciones (TS-02, TS-04, TS-05) | Providers y registro | Frontend integrado | Despliegue | Documentación del Sprint |
+|---|---|---|---|---|---|---|---|---|
+| Yazid Said Conde | BL4Z3K4D | L | C |  | C | L | L | C |
+| Deiby Juan Vargas Manchinelli | poluxbinPe | C | L |  |  |  |  | C |
+| Pablo Martinez Gaona | de123kl / Delzekl | C |  | L |  |  |  | C |
+| Fernando Fabrizio Contreras Panuera | FernSkibidi69 | C |  |  | L |  |  | C |
+| Kirk Douglas Quiliano Motta | Kirkcito | C |  |  | C |  |  | L |
+
+**L:** Leader · **C:** Collaborator
+
+Yazid creó la base del backend (PR #1), integró cada parte en `develop` y desplegó el frontend y el backend en Render con TiDB. Deiby aportó IAM (PR #3), Pablo el contexto Care (PR #4), Fernando Providers (PR #5) y Kirk el módulo de registro familiar, integrado en el PR #6. Cada integrante documentó en el informe el bloque que eligió en la repartición del 03/11/2026.
 
 **Equipo de trabajo:** Fernando Fabrizio Contreras Panuera, Pablo Martinez Gaona, Kirk Douglas Quiliano Motta, Yazid Said Conde y Deiby Juan Vargas Manchinelli.
 
@@ -688,7 +696,7 @@ La participación por áreas se describe en 5.2.3.2 y los aportes de implementac
 
 **Fuente del estado:** confirmación directa de Yazid Said Conde como coordinador de la verificación compartida con el equipo para las cuatro historias. Los PR y commits aportan evidencia de implementación; sus descripciones no sustituyen los resultados de cada escenario de aceptación.
 
-**Desglose técnico para contraste:** la tabla de tareas que sigue conserva las referencias locales `S3-P01` a `S3-P08`; no son identificadores de Trello. No se proporcionaron las asignaciones individuales, las horas ni los estados de esas tareas. Por ello, se mantiene su carácter de propuesta de desglose y verificación, separado del cierre de historias confirmado por el equipo.
+**Tareas ejecutadas.** Cada tarea corresponde a un Pull Request o a un grupo de commits identificable en GitHub. La estimación en horas es una referencia registrada al documentar el cierre del Sprint según el alcance de cada PR; no es una medición del tiempo invertido. El estado y la fecha provienen del merge en `develop`.
 
 ```{=latex}
 \begin{landscape}
@@ -696,24 +704,26 @@ La participación por áreas se describe en 5.2.3.2 y los aportes de implementac
 ```
 
 | Sprint # | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
-|---|---|---|---|---|---|---|---|---|
-| Sprint 3 (propuesta) | TS-02 | Listado de alertas | S3-P01 | Verificar contrato de listado | Cotejar filtros, orden, respuesta y permisos del endpoint de alertas con los criterios de 3.1 y las vistas médicas y familiares. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-02 | Listado de alertas | S3-P02 | Probar consulta desde la WebApp | Comprobar solicitudes autenticadas y visualización de alertas en ambas vistas con datos persistidos; adjuntar prueba reproducible. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-04 | Transición de estado de una alerta | S3-P03 | Verificar transición REST | Contrastar estados admitidos, respuesta y marca temporal con el criterio de aceptación de TS-04. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-04 | Transición de estado de una alerta | S3-P04 | Validar persistencia y concurrencia | Probar que el estado queda almacenado y que la WebApp resuelve un conflicto de versión sin perder la intervención. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P05 | Verificar registro de observación | Cotejar el endpoint y el registro de notas con el criterio de TS-05 y la intervención del profesional. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-05 | Observaciones sobre una alerta | S3-P06 | Probar trazabilidad de la nota | Comprobar consulta posterior, autor y asociación con la alerta mediante petición y respuesta reproducibles. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P07 | Confirmar criterio de autenticación | Confirmar con el equipo la versión del criterio comprometida en Sprint 3 y preparar las pruebas de sesión, rol y vínculo descritas actualmente en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
-| Sprint 3 (propuesta) | TS-11 | Control de acceso a datos de salud (RBAC) | S3-P08 | Probar límites de acceso | Verificar HTTP 401 sin sesión válida y HTTP 404 al consultar un paciente ajeno, además del acceso autorizado por rol y vínculo; conservar evidencia de ejecución conforme a TS-11 en 3.1. | Pendiente | Pendiente | Propuesta; sin estado de tablero |
+|---|---|---|---|---|---|---:|---|---|
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T01 | Base del backend | Proyecto Spring Boot con la estructura por bounded contexts y la configuración compartida (Backend PR #1). | 4 | Yazid Said | Done (02/11) |
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T02 | IAM: usuarios, sesiones y seguridad | Modelo de usuario y sesión, repositorios, servicios, token bearer y endpoints de autenticación (Backend PR #3). | 8 | Deiby Vargas | Done (03/11) |
+| Sprint 3 | TS-02, TS-04, TS-05 | Listado, transición y observaciones de alertas | S3-T03 | Contexto Care | Pacientes, mediciones, alertas con versión, transiciones e intervenciones con nota (Backend PR #4). | 10 | Pablo Martinez | Done (03/11) |
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T04 | Providers: clínicas y médicos | Consulta de clínicas y médicos usada en el registro y en el vínculo con el paciente (Backend PR #5). | 5 | Fernando Contreras | Done (04/11) |
+| Sprint 3 | TS-11 | Control de acceso a datos de salud (RBAC) | S3-T05 | Registro familiar | Alta de la cuenta familiar con su paciente y médico asignado (commit `de1d76d`, Backend PR #6). | 5 | Kirk Quiliano | Done (04/11) |
+| Sprint 3 | TS-02 | Listado de alertas | S3-T06 | Integración del frontend con el backend | Registro, inicio de sesión y seguimiento de alertas consumiendo la API (Frontend PR #6). | 8 | Yazid Said | Done (04/11) |
+| Sprint 3 | TS-02, TS-11 | Listado de alertas; RBAC | S3-T07 | Despliegue en Render y TiDB | Publicación del backend y del frontend con la base de datos en TiDB Cloud (commits `ada664f` y `ccc914f`). | 4 | Yazid Said | Done (08/11) |
+| Sprint 3 | TS-02 | Listado de alertas | S3-T08 | Catálogos y validación de mediciones | Catálogo de clínicas, rangos de medición y colores por severidad (commits del 09/11 y 10/11 en ambos repositorios). | 5 | Yazid Said | Done (10/11) |
 
 ```{=latex}
 \normalsize
 \end{landscape}
 ```
 
-**Trazabilidad para el refinamiento:** [Product Backlog y SP](../30-chapter-three/33-product-backlog.md), [criterios de las historias](../30-chapter-three/31-user-stories.md), [PR de IAM del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3), [PR de integración de registro del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6), [README del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md) y [README del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md). Estos recursos demuestran contexto técnico; no acreditan asignación ni aceptación de las tareas propuestas.
+**Total estimado:** 49 horas en ocho tareas. Las historias TS-02, TS-04, TS-05 y TS-11 (13 SP) se apoyan en las tareas S3-T01 a S3-T08.
 
-**Sprint Board 3:** [PENDIENTE: URL y captura fechada del tablero de Sprint 3]. Los enlaces de Trello del Product Backlog y Sprint 1 se encuentran en 3.3 y 5.2.1.3; no se reutiliza su captura como evidencia del Sprint 3.
+**Trazabilidad para el refinamiento:** [Product Backlog y SP](../30-chapter-three/33-product-backlog.md), [criterios de las historias](../30-chapter-three/31-user-stories.md), [PR de IAM del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3), [PR de integración de registro del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6), [README del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/main/README.md) y [README del frontend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/main/README.md).
+
+**Sprint Board 3:** el Sprint 3 no usó un tablero de Trello independiente. El seguimiento de las tareas se hizo con las ramas y los Pull Requests de cada repositorio. La lista de PR del backend se muestra en 5.2.3.8. Los enlaces de Trello del Product Backlog y del Sprint 1 se encuentran en 3.3 y 5.2.1.3.
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
@@ -1310,7 +1320,131 @@ Se realizo el despliegue mediante Docker, persistencia utilizando TiDB Cloud y v
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
+Durante el Sprint 3, el equipo trabajó con GitFlow en tres repositorios: Backend, Frontend y Report. Cada aporte se desarrolló en una rama `feature/*` creada desde `develop` y se integró mediante Pull Request. La matriz relaciona a cada integrante con su tarea, su rama, su PR o commit y quién lo integró.
+
+| Integrante | Tarea o historia | Rama | Commit / PR | Integró | Resultado |
+|---|---|---|---|---|---|
+| Yazid Said | S3-T01 · base del backend | `feature/arquitectura-de-carpetas-base` | [Backend PR #1](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/1) | Yazid Said | Merge en `develop` el 02/11 |
+| Deiby Vargas | S3-T02 · IAM (TS-11) | `feature/iam-authentication` | [Backend PR #3](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/3), cinco commits del `8bfd566` al `b0d0d7b` | Yazid Said | Merge en `develop` el 03/11 |
+| Pablo Martinez | S3-T03 · Care (TS-02, TS-04, TS-05) | `feature/clinic-care` | [Backend PR #4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/4), commit `ef9c516` | Pablo Martinez | Merge en `develop` el 03/11 |
+| Fernando Contreras | S3-T04 · Providers | `feature/providers` | [Backend PR #5](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/5), commits `a2932f7` y `38b02d3` | Fernando Contreras | Merge en `develop` el 04/11 |
+| Kirk Quiliano | S3-T05 · registro familiar | `feature/registro-familiar` | Commit `de1d76d` en el [Backend PR #6](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/6) | Yazid Said | Merge en `develop` el 04/11 |
+| Yazid Said | S3-T06 · integración del frontend | `feature/register-integration` | [Frontend PR #6](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/6), commit `6be0699` | Yazid Said | Merge en `develop` el 04/11 |
+| Yazid Said | S3-T07 y S3-T08 · despliegue y catálogos | `develop` | Commits `ada664f`, `ccc914f`, `e8bd635`, `ef947f4` y `3bb8f77` | Yazid Said | Publicado en Render del 08/11 al 10/11 |
+| Kirk Quiliano | Informe · 5.2.3.1 a 5.2.3.3 | `feature/53-sprint-3-documentation` | [Report PR #40](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/40) | Kirk Quiliano | Merge en `develop` el 08/11 |
+| Fernando Contreras | Informe · validación y video del producto | `feature/53-validation-and-product-video` | [Report PR #41](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/41) | Fernando Contreras | Merge en `develop` el 13/11 |
+| Deiby Vargas | Informe · 5.2.3.4, 5.2.3.6 y bibliografía | `feature/sprint-3-development-services-evidence` | [Report PR #42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/42) | Yazid Said | Merge en `develop` el 13/11 |
+| Yazid Said | Informe · preguntas de las entrevistas de validación | `feature/validations-interviews` | [Report PR #43](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/43) | Yazid Said | Merge en `develop` el 13/11 |
+
+**Revisión de los PR.** GitHub no registra revisiones formales (*reviews*) en estos PR. La integración se hizo en orden y el coordinador revisó cada parte por mensaje antes de avisar al siguiente integrante, según el reparto del 02/11/2026. Para el Sprint 4 se mantiene la columna «Integró» como evidencia verificable de quién aceptó cada cambio.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{assets/sprint3-backend-prs.png}
+\caption{Pull Requests del backend creados entre el 01/11 y el 14/11/2026, con su autor.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{assets/sprint3-report-prs.png}
+\caption{Pull Requests del informe del Sprint 3, uno por bloque de documentación.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth,height=0.8\textheight,keepaspectratio]{assets/sprint3-frontend-commits.png}
+\caption{Commits del frontend en \texttt{develop} entre el 01/11 y el 14/11/2026.}
+\end{figure}
+
 ### 5.2.4. Sprint 4
+
+El Sprint 4 respondió a la revisión del AV2 y amplió la atención clínica de VitaLink: observaciones del médico sobre el paciente, avisos para médico y familiar, estado de atención visible para ambos y validación de la colegiatura en el registro médico. El equipo trabajó con cuatro integrantes.
+
+#### 5.2.4.1. Sprint Planning 4
+
+La planificación se hizo de forma asíncrona en el chat del equipo. Los mensajes citados en la ficha son el registro fechado de los acuerdos; la sección 5.2.4.8 relaciona cada acuerdo con su rama y su PR.
+
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| **Date** | 25/11/2026, de 10:09 a. m. a 10:33 a. m. (inicio y reparto). Alcance funcional confirmado el 28/11/2026 a las 5:47 p. m. |
+| **Location** | Chat del equipo (WhatsApp), planificación asíncrona. |
+| **Prepared By** | Deiby Juan Vargas Manchinelli (poluxbinPe), a cargo de la gestión del Sprint. |
+| **Attendees (to planning meeting)** | Yazid Said Conde, Kirk Douglas Quiliano Motta, Pablo Martinez Gaona y Deiby Juan Vargas Manchinelli. |
+| **Sprint 3 Review Summary** | Se cerraron TS-02, TS-04, TS-05 y TS-11 (13 SP): IAM con sesiones bearer, contexto Care con alertas, transiciones e intervenciones, y frontend integrado, desplegado en Render con TiDB. El 25/11/2026 el equipo recibió la revisión del AV2 (13.30/20), que observó la falta de registros fechados del Sprint Planning 3 y de una matriz integrante–tarea–PR. |
+| **Sprint 3 Retrospective Summary** | Mantener: integración por partes y en orden mediante PR, y despliegue continuo en Render. Mejorar: registrar cada acuerdo con fecha, relacionar cada PR con su tarea y con quien lo integra, y repartir el informe por partes con responsables explícitos. Estos acuerdos se aplicaron en este Sprint. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | Nuestro enfoque está en que el médico registre observaciones y marque la atención de su paciente, que el médico y el familiar reciban avisos de esas acciones y que solo se registren médicos con una colegiatura válida. Creemos que esto da al familiar un seguimiento claro de la atención y al equipo clínico una constancia auditable. Esto se confirmará cuando el recorrido E4-01 a E4-05 de 5.2.4.5 se ejecute en el despliegue público. |
+| **Sprint 4 Velocity** | Alcance planificado: 11 SP. Completado: 6 SP (US-16, US-15 y US-04). TS-10 queda parcial y vuelve al Product Backlog. |
+| **Sum of Story Points** | 11 SP: US-16 (2), US-15 (3), US-04 (1) y TS-10 (5), según la línea base de 3.3. |
+
+**Registro fechado de los acuerdos**
+
+1. 25/11/2026, 10:09 a. m.: el coordinador abre el Sprint 4 y pide avanzar el informe de la siguiente entrega.
+2. 25/11/2026, 10:32 a. m.: se publica el reparto del informe en cuatro partes y a las 10:33 a. m. la encuesta para elegirlas. Parte 1, gestión del Sprint: Deiby Vargas; Parte 2, implementación y despliegue: Pablo Martinez; Partes 3 y 4, requisitos, validación, arquitectura y revisión final: Kirk Quiliano (confirmado el 26/11/2026, 11:16 a. m.).
+3. 25/11/2026, 8:11 p. m.: el coordinador comparte la revisión del AV2, que se toma como entrada de la retrospectiva.
+4. 28/11/2026, 5:47 p. m.: el coordinador fija el alcance funcional del Sprint: comentarios entre médico y paciente, notificaciones para ambos, estados del paciente definidos por el médico y validación de la colegiatura en el registro médico.
+
+**Trabajo adicional no planificado.** Entre el 28/11 y el 29/11/2026 se agregó la simulación de emergencias con la dirección del paciente y la solicitud de ambulancia controlada por el médico, relacionada con US-26. No formó parte del compromiso y no suma a la velocidad del Sprint; se registra en 5.2.4.3.
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Cada aspecto del Sprint 4 tiene un **Leader (L)**, responsable de su resultado, y **Collaborators (C)**, que aportan revisión o insumos. La distribución sigue el reparto fechado de 5.2.4.1 y la autoría registrada en GitHub.
+
+| Team Member | GitHub Username | Observaciones y estados (US-16, US-15) | Avisos (TS-10) | Validación de colegiatura (US-04) | Despliegue y evidencia de ejecución | Requisitos, validación y arquitectura | Gestión del Sprint |
+|---|---|---|---|---|---|---|---|
+| Yazid Said Conde | BL4Z3K4D | L | L | L | C | C | C |
+| Pablo Martinez Gaona | de123kl / Delzekl | C | C | C | L |  |  |
+| Kirk Douglas Quiliano Motta | Kirkcito |  |  |  | C | L | C |
+| Deiby Juan Vargas Manchinelli | poluxbinPe |  |  |  |  | C | L |
+
+**L:** Leader · **C:** Collaborator
+
+Yazid lideró la implementación en el backend y el frontend. Pablo probó el recorrido en Render y documentó la implementación, la ejecución y el despliegue. Kirk actualizó los requisitos, la validación, la arquitectura y la documentación de servicios. Deiby gestionó la planificación, el backlog y la trazabilidad del Sprint.
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 descompone las historias comprometidas en tareas de implementación y de documentación. Cada tarea se relaciona con su commit o PR; el estado corresponde al merge en `develop` (la hora de los commits está en UTC). La estimación en horas es una referencia registrada al planificar según el alcance de cada tarea, no una medición del tiempo invertido.
+
+```{=latex}
+\begin{landscape}
+\footnotesize
+```
+
+| Sprint # | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---:|---|---|
+| Sprint 4 | US-16, US-15 | Observación y estado de atención | S4-T01 | Observaciones en el backend | Registro, consulta y atención de observaciones por paciente, con bloqueo del paciente al guardar (commits `7d77b42` y `a99d9a4`, Backend PR #8). | 8 | Yazid Said | Done (25/11) |
+| Sprint 4 | TS-10 | Notificaciones diferenciadas por rol | S4-T02 | Avisos por destinatario | Aviso interno al familiar y al médico por cada observación, lectura del aviso y correo en cola (Backend PR #8). | 6 | Yazid Said | Done (25/11) |
+| Sprint 4 | US-04 | Unirme como proveedor de salud | S4-T03 | Validación de colegiatura | Consulta de un catálogo ficticio de colegiaturas antes de crear la cuenta del médico (Backend y Frontend PR #8). | 4 | Yazid Said | Done (25/11) |
+| Sprint 4 | US-16, US-15, TS-10 | Observación, estado y avisos | S4-T04 | Interfaz de observaciones y avisos | Formulario de observación en la ficha del paciente, botón de atención y bandeja de avisos (commit `c47a329`, Frontend PR #8). | 8 | Yazid Said | Done (25/11) |
+| Sprint 4 | US-16 | Agregar una observación | S4-T05 | Compatibilidad con TiDB | Ajuste de la consulta de bloqueo que fallaba al guardar observaciones en TiDB (commit `3184565`). | 2 | Yazid Said | Done (28/11) |
+| Sprint 4 | US-16, US-15 | Observación y estado de atención | S4-T06 | Prueba del recorrido en Render | Ejecución de E4-01 a E4-05 con cuentas ficticias y registro de las respuestas HTTP (5.2.4.5). | 4 | Pablo Martinez | Done (28/11) |
+| Sprint 4 | — | Informe | S4-T07 | Implementación y despliegue | Secciones 5.1, 5.2.4.4, 5.2.4.5 y 5.2.4.7 (Report PR #46). | 6 | Pablo Martinez | Done (28/11) |
+| Sprint 4 | — | Informe | S4-T08 | Requisitos y validación | Capítulos I a III, User Stories, Product Backlog, 5.3, 5.4 y conclusiones (Report PR #44). | 8 | Kirk Quiliano | Done (26/11) |
+| Sprint 4 | — | Informe | S4-T09 | Arquitectura y servicios | Capítulo IV, diagramas C4, de clases y de base de datos, 5.2.4.6, Student Outcome y anexos (Report PR #45). | 8 | Kirk Quiliano | Done (26/11) |
+| Sprint 4 | — | Informe | S4-T10 | Enlaces del informe | Corrección de los enlaces internos y externos del documento (rama `feature/fix-links`). | 3 | Yazid Said | Done (28/11) |
+| Sprint 4 | — | Informe | S4-T11 | Gestión del Sprint | Pendientes del Sprint 3, 5.2.4.1 a 5.2.4.3, 5.2.4.8 y registro de versiones (rama `feature/sprint-4-management`). | 6 | Deiby Vargas | Done (29/11) |
+| Sprint 4 | US-26 | Pedir ayuda rápido en una urgencia | S4-T12 | Simulación de emergencias (no planificada) | Emergencia simulada con la dirección del paciente y solicitud de ambulancia solo para pacientes críticos y confirmada por el médico (commits `0d25ec5`, `8c3cf6c`, `9cdd703` y `2618483`). | 5 | Yazid Said | Done (29/11) |
+| Sprint 4 | US-11 | Resumen inicial de pacientes | S4-T13 | Tarjetas de pacientes (no planificada) | Pacientes en tarjetas con filtros y corrección del panel principal (commits `515fb6f` y `0f82626`). | 3 | Yazid Said | Done (29/11) |
+
+```{=latex}
+\normalsize
+\end{landscape}
+```
+
+**Total estimado:** 71 horas en trece tareas; 63 corresponden al alcance planificado (S4-T01 a S4-T11).
+
+**Estado de las historias**
+
+| Story Id | Historia | SP | Estado al cierre | Evidencia |
+|---|---|---:|---|---|
+| US-16 | Agregar una observación | 2 | Terminada | E4-04 en 5.2.4.5 |
+| US-15 | Marcar como revisada o atendida | 3 | Terminada | E4-05 en 5.2.4.5 |
+| US-04 | Unirme como proveedor de salud | 1 | Terminada | E4-02 y E4-03 en 5.2.4.5 |
+| TS-10 | Notificaciones diferenciadas por rol | 5 | Parcial: avisos internos por destinatario y correo en cola; faltan SMS y push con plantilla por rol y la entrega verificada del correo | 5.2.4.6, `GET /notifications` |
+| **Total** | | **11** | **6 SP terminados de 11 comprometidos** | |
+
+**Sprint Board 4:** el Sprint 4 no usó un tablero de Trello independiente. Las tareas se siguieron con las ramas y los Pull Requests de cada repositorio, que se muestran en 5.2.4.8.
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
@@ -1598,3 +1732,39 @@ La navegación actual desde la landing se comprobó en un navegador de escritori
 \caption{VitaLink, pantalla pública de inicio de sesión (captura de referencia).}
 \end{figure}
 ```
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En el Sprint 4 el equipo mantuvo GitFlow en los tres repositorios. La implementación se concentró en el backend y el frontend, y la documentación se repartió en cuatro partes del informe, cada una en su rama y su PR. La matriz relaciona a cada integrante con su tarea, su rama, su PR o commit, quién lo integró y el resultado.
+
+| Integrante | Tarea o historia | Rama | Commit / PR | Integró | Resultado |
+|---|---|---|---|---|---|
+| Yazid Said | S4-T01 a S4-T03 · observaciones, avisos y colegiatura (US-16, US-15, TS-10, US-04) | `feature/observaciones-notificaciones-validacion-medica` | [Backend PR #8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8), commits `7d77b42` y `a99d9a4` | Yazid Said | Merge en `develop` y `main` el 25/11 |
+| Yazid Said | S4-T04 · interfaz de observaciones y avisos | `feature/observaciones-notificaciones-validacion-medica` | [Frontend PR #8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/8), commit `c47a329` | Yazid Said | Merge en `develop` y `main` el 25/11 |
+| Yazid Said | S4-T05 · compatibilidad con TiDB | `develop` | Commit `3184565`, integrado en `main` con `006d93c` | Yazid Said | Observaciones guardadas en Render el 28/11 |
+| Yazid Said | S4-T12 y S4-T13 · emergencias y tarjetas (no planificadas) | `develop`, `feature/fix-the-frontend` | Commits `0d25ec5`, `8c3cf6c`, `9cdd703`, `2618483`, `515fb6f` y `0f82626` | Yazid Said | Publicado en `main` el 29/11 |
+| Pablo Martinez | S4-T06 y S4-T07 · prueba en Render, implementación y despliegue | `feature/sprint-4-implementation-deployment` | [Report PR #46](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/46) | Pablo Martinez | Merge en `develop` el 28/11 |
+| Kirk Quiliano | S4-T08 · requisitos y validación | `feature/tb2-requirements-validation` | [Report PR #44](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/44) | Kirk Quiliano | Merge en `develop` el 26/11 |
+| Kirk Quiliano | S4-T09 · arquitectura y servicios | `feature/tb2-architecture-final-review` | [Report PR #45](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/45) | Kirk Quiliano | Merge en `develop` el 26/11 |
+| Yazid Said | S4-T10 · enlaces del informe | `feature/fix-links` | Commits del 27/11 y 28/11, integrados con `a1d379a` | Yazid Said | Merge en `develop` y `main` el 28/11 |
+| Deiby Vargas | S4-T11 · gestión del Sprint | `feature/sprint-4-management` | PR hacia `develop` del Report | Equipo | Abierto para revisión el 29/11 |
+
+**Aportes por repositorio.** Al cierre del Sprint 4, el historial registra 222 commits en la rama `main` del Report, 45 en el Backend y 40 en el Frontend, con aportes de todos los integrantes a lo largo del proyecto (vista *Insights → Contributors* en «Project Report Collaboration Insights»). En el Sprint 4 la implementación del código recayó en el coordinador y la documentación en los otros tres integrantes, según el reparto de 5.2.4.1.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth,height=0.8\textheight,keepaspectratio]{assets/sprint4-backend-commits.png}
+\caption{Commits del backend en \texttt{develop} entre el 24/11 y el 29/11/2026.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth,height=0.8\textheight,keepaspectratio]{assets/sprint4-frontend-commits.png}
+\caption{Commits del frontend en \texttt{develop} entre el 24/11 y el 29/11/2026.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{assets/sprint4-report-prs.png}
+\caption{Pull Requests del informe del Sprint 4, uno por parte del reparto.}
+\end{figure}

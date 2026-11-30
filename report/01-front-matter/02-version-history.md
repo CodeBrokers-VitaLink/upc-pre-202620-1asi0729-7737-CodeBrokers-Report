@@ -40,6 +40,14 @@ v1.0.1 & 2026-09-17 & Quiliano Motta, Kirk Douglas & Agrupación e inclusión de
 v1.0.2 & 2026-09-17 & Contreras Panuera, Fernando Fabrizio & Resolución de conflictos de integración (merge) y refinamiento de la estructura de tablas y alineación de imágenes en LaTeX. \\ \hline 
 v1.0.3 & 2026-09-17 & Martinez Gaona, Pablo & Redacción de conclusiones y recomendaciones. Sincronización del backlog del Sprint 1 con las evidencias de Jira y arreglos en los bloques de imágenes multilinea que rompían el PDF. \\ \hline 
 v1.0.4 (borrador) & 2026-11-08 & Quiliano Motta, Kirk Douglas & Correcciones documentales contrastadas de TB1 y preparación de Sprint Planning, matriz de aspectos y Backlog 3; los datos de ceremonia y compromiso quedan señalados para confirmación. \\ \hline
+v1.1.0 & 2026-11-13 & Contreras Panuera, Fernando Fabrizio & Validación con usuarios y documentación del Video About-the-Product (Report PR \#41). \\ \hline
+v1.1.1 & 2026-11-13 & Vargas Manchinelli, Deiby Juan & Evidencia de desarrollo (5.2.3.4) y documentación de servicios (5.2.3.6) del Sprint 3, y bibliografía técnica (Report PR \#42). \\ \hline
+v1.1.2 & 2026-11-13 & Said Conde, Yazid & Preguntas de las entrevistas de validación y enlace del Video About-the-Product (Report PR \#43). \\ \hline
+v1.2.0 & 2026-11-26 & Quiliano Motta, Kirk Douglas & Actualización de los capítulos I a III, User Stories, Product Backlog, entrevistas, evaluación heurística, videos y conclusiones (Report PR \#44). \\ \hline
+v1.2.1 & 2026-11-26 & Quiliano Motta, Kirk Douglas & Actualización del capítulo IV, diagramas C4, de clases y de base de datos, 5.2.4.6, Student Outcome, bibliografía y anexos (Report PR \#45). \\ \hline
+v1.2.2 & 2026-11-28 & Said Conde, Yazid & Corrección de los enlaces internos y externos del informe (rama feature/fix-links). \\ \hline
+v1.2.3 & 2026-11-28 & Martinez Gaona, Pablo & Software Configuration Management (5.1) y evidencias de desarrollo, ejecución y despliegue del Sprint 4 (Report PR \#46). \\ \hline
+v1.3.0 & 2026-11-29 & Vargas Manchinelli, Deiby Juan & Registros fechados y tareas ejecutadas del Sprint 3, Sprint Planning 4, Aspect Leaders, Sprint Backlog 4, Team Collaboration Insights de los Sprints 3 y 4, y actualización de este registro y de Collaboration Insights. \\ \hline
 \end{longtable} \endgroup
 
 ```{=latex}
