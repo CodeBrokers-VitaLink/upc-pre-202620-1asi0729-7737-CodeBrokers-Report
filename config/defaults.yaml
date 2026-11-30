@@ -53,8 +53,6 @@ filters:
 
 # Motor PDF moderno con soporte nativo UTF-8
 pdf-engine: xelatex
-pdf-engine-opts:
-  - -no-mktex=tfm
 
 # Configuraciones de variables y tabla de contenidos
 toc: false
