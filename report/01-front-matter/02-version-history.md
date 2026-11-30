@@ -2,7 +2,7 @@
 
 ### Registro de Versiones del Informe
 
-\begingroup \centering \small \setlength{\tabcolsep}{6pt} \renewcommand{\arraystretch}{1.5}
+\begingroup \centering \small \setlength{\tabcolsep}{6pt} \renewcommand{\arraystretch}{1.32}
 \begin{longtable}{|p{0.08\textwidth}|p{0.12\textwidth}|p{0.25\textwidth}|p{0.45\textwidth}|} \hline \textbf{Versión} & \textbf{Fecha} & \textbf{Autor} & \textbf{Descripción de modificación} \\ \hline \endfirsthead
 \hline \textbf{Versión} & \textbf{Fecha} & \textbf{Autor} & \textbf{Descripción de modificación} \\ \hline \endhead
 \hline \endfoot
@@ -41,4 +41,15 @@ v1.0.2 & 2026-09-17 & Contreras Panuera, Fernando Fabrizio & Resolución de conf
 v1.0.3 & 2026-09-17 & Martinez Gaona, Pablo & Redacción de conclusiones y recomendaciones. Sincronización del backlog del Sprint 1 con las evidencias de Jira y arreglos en los bloques de imágenes multilinea que rompían el PDF. \\ \hline 
 v1.0.4 (borrador) & 2026-11-08 & Quiliano Motta, Kirk Douglas & Correcciones documentales contrastadas de TB1 y preparación de Sprint Planning, matriz de aspectos y Backlog 3; los datos de ceremonia y compromiso quedan señalados para confirmación. \\ \hline
 \end{longtable} \endgroup
+
+```{=latex}
+\begingroup \small
+\begin{longtable}{|p{0.14\textwidth}|p{0.12\textwidth}|p{0.20\textwidth}|p{0.44\textwidth}|}
+\hline
+\textbf{Versión} & \textbf{Fecha} & \textbf{Autor} & \textbf{Descripción de modificación} \\ \hline
+v1.4.0-rc.1 & 2026-11-29 & Quiliano Motta, Kirk Douglas & Candidato TB2 con evidencia pública del Sprint 4, contrato OpenAPI, arquitectura actualizada, inspección heurística y exportación del informe. \\ \hline
+\end{longtable}
+\endgroup
+```
+
 \newpage
