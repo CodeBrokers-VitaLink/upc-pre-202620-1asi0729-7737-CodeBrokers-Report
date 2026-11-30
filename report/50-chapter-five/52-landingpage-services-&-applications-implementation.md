@@ -959,8 +959,8 @@ En el Sprint 3 se documentaron por primera vez los RESTful Web Services de VitaL
 
 **Documentación desplegada:**
 
-- Swagger UI: https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html
-- Especificación OpenAPI (JSON): https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs
+- [Swagger UI en Render](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html)
+- [Especificación OpenAPI (JSON)](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs)
 
 ##### 5.2.3.6.1. Comprobación HTTP del despliegue público
 
@@ -1065,7 +1065,7 @@ Para reproducir, importar la colección y seleccionar explícitamente el entorno
 
 **Relación de endpoints:**
 
-Todos los endpoints usan la URL base `https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com`. En la columna *Acceso*, **Público** significa que el endpoint no pide token. **Bearer** significa que debe enviarse el encabezado `Authorization: Bearer <token>`, obtenido con `sign-in`; si falta, la API responde `401`.
+Todos los endpoints usan el [host del servicio en Render](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/). En la columna *Acceso*, **Público** significa que el endpoint no pide token. **Bearer** significa que debe enviarse el encabezado `Authorization: Bearer <token>`, obtenido con `sign-in`; si falta, la API responde `401`.
 
 ```{=latex}
 \begin{landscape}
@@ -1323,7 +1323,42 @@ Se revisaron las ramas `main` del [frontend (53badd4)](https://github.com/CodeBr
 | Organización de los servicios | El backend separa comandos y consultas de observaciones, persistencia JPA y adaptadores de correo y catálogo. | Backend [a99d9a4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4). |
 | Compatibilidad con TiDB | Se ajustó la consulta de bloqueo del paciente que se ejecuta al guardar una observación. | Backend [3184565](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/3184565), integrado en `main` mediante [006d93c](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/006d93c). |
 
-El frontend se integró a `main` mediante el [PR #9](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/9). El [PR #9 del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/9) integró la implementación antes del ajuste de TiDB. Los alcances de ejecución y despliegue se registran en 5.2.4.5 y 5.2.4.7.
+La primera integración del frontend a `main` se realizó mediante el [PR #9](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/pull/9). El [PR #9 del backend](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/9) integró la implementación antes del ajuste de TiDB. Los alcances de ejecución y despliegue se registran en 5.2.4.5 y 5.2.4.7.
+
+Revisión posterior del código, consultada el 29/11/2026. Los siguientes commits llegaron a `main` después del corte de observaciones.
+
+| Repositorio y rama | Commit y fecha de autor (Lima) | Implementación |
+|---|---|---|
+| Backend · `feature/notificaciones-emergencia-paciente` | [0d25ec5](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/0d25ec5) · 28/11/2026 | Simulación de emergencia con dirección del paciente. |
+| Frontend · `feature/pacientes-prioridad-notificaciones` | [515fb6f](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/515fb6f) · 28/11/2026 | Directorio por tarjetas con filtros y nuevo acceso visual a notificaciones. |
+| Backend · `feature/solicitud-ambulancia-por-medico` | [8c3cf6c](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/8c3cf6c) · 29/11/2026 | Restringe la creación a médicos autorizados y comprueba gravedad. |
+| Frontend · `feature/solicitud-ambulancia-por-medico` | [2618483](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/2618483) · 29/11/2026 | Habilita la acción de solicitud simulada en el panel médico cuando el contexto lo permite. |
+
+Las integraciones de ese corte se identifican en [Backend cd9a8e9](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/cd9a8e9) y [Frontend 603a17b](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/commit/603a17b). La publicación de la ruta de simulaciones se constata en 5.2.4.6. Se requiere el identificador del despliegue para asociarlo con un commit exacto.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-frontend-pulls.png}
+\caption{Solicitudes de cambio del frontend para el corte de observaciones, GitHub, 29/11/2026.}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-backend-pulls.png}
+\caption{Solicitudes de cambio del backend para el corte de observaciones, GitHub, 29/11/2026.}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-landing-commits.png}
+\caption{Historial de main de la Landing Page, GitHub, 29/11/2026.}
+\end{figure}
+```
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
@@ -1334,10 +1369,10 @@ El 28/11/2026 se probó la aplicación desplegada en Render. Se registraron un m
 | E4-01 · Entrada a la aplicación | Desde la landing, abrir «Unirme como proveedor» en Médicos y «Comenzar ahora» en Familiares. | Ambos botones abrieron la raíz de la aplicación en Render, que presenta «Iniciar sesión». |
 | E4-02 · Catálogo médico | En [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html), abrir `GET /api/v1/medical-registry` y ejecutar con `Try it out`. | HTTP 200. El JSON devolvió cinco registros con los campos `professionalLicense` y `name`. El catálogo es ficticio. |
 | E4-03 · Acceso por rol | Validar la colegiatura ficticia, registrar las cuentas e iniciar sesión por separado. | El médico accedió a `/doctor/dashboard` y encontró al paciente en «Pacientes asignados». El familiar accedió a `/family/dashboard` y vio el mismo paciente. |
-| E4-04 · Envío y consulta de una observación | En la ficha del paciente, ingresar «Prueba de Sprint 4: observación ficticia para verificar persistencia.» y pulsar «Enviar observación». Recargar el panel familiar. | El panel médico confirmó el envío. El familiar vio el texto y un aviso interno. La consulta autenticada `GET /api/v1/patients/{id}/observations` devolvió HTTP 200 y el texto guardado. |
+| E4-04 · Envío y consulta de una observación | En la ficha del paciente, ingresar «Prueba de Sprint 4: observación ficticia para verificar persistencia.» y pulsar «Enviar observación». Recargar el panel familiar. | El panel médico confirmó el envío. El familiar vio el texto y un aviso interno. El GET autenticado de observaciones del paciente devolvió HTTP 200 y el texto guardado. |
 | E4-05 · Atención y persistencia | Pulsar «Marcar paciente como atendido» desde la ficha médica. Volver a iniciar sesión como familiar, recargar su panel y repetir la consulta. | El familiar siguió viendo el texto y el estado «Atendido». El nuevo GET devolvió HTTP 200 con el mismo ID y el campo `attendedAt` registrado. |
 
-La [evidencia HTTP de la consulta](../../docs/api/sprint4-observation-results.json) conserva las respuestas de antes y después de marcar la revisión como atendida. El ID de la observación fue `4a91b3c0-5001-4c49-8c67-26b56845ad2a`. Se registró a las 6:49 p. m. y pasó a atendida a las 6:50 p. m. (hora de Lima).
+El archivo `sprint4-observation-results.json` de `docs/api/` conserva los GET de antes y después de marcar la revisión como atendida. Se registró a las 6:49 p. m. y pasó a atendida a las 6:50 p. m. (hora de Lima).
 
 La aplicación confirmó las dos escrituras en pantalla. Los códigos HTTP registrados corresponden a las consultas ejecutadas en Swagger. El correo figuró en cola en la interfaz y su entrega queda sin verificar. El contrato de las operaciones se detalla en 5.2.4.6.
 
@@ -1361,17 +1396,39 @@ Las figuras muestran una segunda ejecución del flujo en Render con un paciente 
 \end{figure}
 ```
 
+##### Comprobación pública del 29/11/2026
+
+En Chrome con Playwright se pulsaron los CTA «Unirme como proveedor» y «Comenzar ahora». Los dos llevaron a la pantalla de inicio de sesión. Se abrió el registro familiar y se avanzó hasta la validación vacía de «Tus datos». También se abrió el registro médico y se comprobó la presentación de especialidad, colegiatura y tipo de práctica. Las rutas directas `/family/dashboard` y `/doctor/dashboard` volvieron al inicio de sesión desde un navegador sin sesión.
+
+Las imágenes de paneles E4-04 y E4-05 corresponden a las ejecuciones del equipo del 28/11. En la comprobación del 29/11 se reprodujeron los pasos públicos y los GET sin sesión. Quedan por ejecutar los recorridos de panel y simulación con una sesión de demostración autorizada. El video de navegación del Sprint 4 requiere un enlace verificado.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-ux-family-enrollment.png}
+\caption{Registro público del familiar con paciente, primer paso, 29/11/2026.}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-ux-doctor-enrollment.png}
+\caption{Registro público del médico y campo de colegiatura, 29/11/2026.}
+\end{figure}
+```
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 El contrato de la API de VitaLink incorpora el registro de observaciones médicas, las notificaciones por destinatario y el catálogo ficticio de colegiaturas. La revisión cotejó los controllers, resources, servicios y configuración de seguridad del Backend. La integración de estas funciones se identifica en los commits [7d77b42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/7d77b42) y [a99d9a4](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/commit/a99d9a4), incluidos mediante el [PR 8](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/8). El Anexo A identifica la revisión completa.
 
-**Base URL:** `https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/api/v1`
+Las rutas de servicio se publican bajo `/api/v1` en el [backend de Render](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/).
 
 **Versión de la documentación:** 1.0.0, definida en `OpenApiConfiguration`.
 
 **Referencias:** [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html), [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs) y [repositorio de Web Services](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend).
 
-En las tablas, todas las rutas son relativas a la base indicada. Las operaciones privadas usan `Authorization: Bearer <token>` con token opaco y sin sesión válida devuelven 401. Los códigos y estructuras corresponden al comportamiento deducido del código. La evidencia de ejecución histórica está identificada por separado.
+En las tablas, todas las rutas son relativas a la base indicada. Las operaciones privadas usan `Authorization: Bearer <token>` con token opaco y sin sesión válida devuelven 401. Las tablas combinan el contrato publicado y la revisión de controladores y servicios. Los errores adicionales provienen del código, salvo donde se registra una respuesta HTTP observada.
 
 ```{=latex}
 \begin{landscape}
@@ -1382,7 +1439,7 @@ En las tablas, todas las rutas son relativas a la base indicada. Las operaciones
 
 | Método y ruta | Acción y entrada | Permiso | Respuesta del contrato |
 |---|---|---|---|
-| `POST /auth/sign-up` | Alta con nombre, email, contraseña, teléfono y rol. Médico: colegiatura, especialidad y tipo de práctica; clínica si corresponde. | Público. Familiares usan Enrollment. | 201 `UserResource`; 400 entrada no válida, 409 duplicado. |
+| `POST /auth/sign-up` | Alta con nombre, email, contraseña, teléfono y rol. Médico: colegiatura, especialidad y tipo de práctica; clínica si corresponde. | Público. Familiares usan Enrollment. | El código devuelve 201 al crear. OpenAPI declara 200 con esquema genérico. El código también contempla 400 y 409. |
 | `POST /auth/sign-in` | Email y contraseña. | Público. | 200 `SessionResource` con token, tipo, vencimiento y usuario; 400/401. |
 | `POST /auth/sign-out` | Invalida la sesión indicada en la cabecera. | Sesión. | 204 sin cuerpo. |
 | `GET /users/me` | Devuelve el perfil de la sesión. | Titular. | 200 `UserResource` con ID, nombre, rol y datos del perfil. |
@@ -1426,6 +1483,8 @@ En las tablas, todas las rutas son relativas a la base indicada. Las operaciones
 | `POST /patients/{id}/`\allowbreak{}`observations` | Registra observación; cuerpo con `text` de hasta 2000 caracteres. | Médico responsable. | 201 `ObservationResource`; 400/403/404. |
 | `POST /patients/`\allowbreak{}`{id}/observations/`\allowbreak{}`{observationId}/attend` | Registra la atención de la observación más reciente y las alertas cubiertas. Sin cuerpo. | Médico responsable y autor. | 200 `ObservationResource` con `attendedAt`; 403/404/409. |
 | `GET /notifications` | Lista avisos del destinatario de la sesión. | Titular. | 200 lista `NotificationResource` con referencia a observación, lectura y estado de correo. |
+| `GET /patients/{patientId}/`\allowbreak{}`emergencies` | Lista simulaciones del paciente; `patientId` obligatorio. | Sesión; paciente visible. | 200, arreglo de `EmergencySimulationResource`. |
+| `POST /patients/{patientId}/`\allowbreak{}`emergencies` | Registra una solicitud simulada. `patientId` obligatorio. Sin cuerpo. | Médico con acceso al paciente. | 201 `EmergencySimulationResource`; 400 si falta dirección, 403/404 según acceso y 409 por gravedad insuficiente o solicitud activa. |
 | `PATCH /notifications/{id}/read` | Marca como leído el aviso del ID. Sin cuerpo. | Destinatario del aviso. | 200 `NotificationResource` con `readAt`; 404 si el aviso no es visible. |
 
 ```{=latex}
@@ -1433,23 +1492,54 @@ En las tablas, todas las rutas son relativas a la base indicada. Las operaciones
 \end{landscape}
 ```
 
-##### Evidencia e interpretación
+##### Comprobación del contrato y operaciones GET
 
-La sección 5.2.3.6 conserva capturas reales de Swagger UI para el corte previo. La consulta pública de clínicas muestra el arreglo de objetos `id` y `name`; la consulta sin sesión a `/users/me` muestra el problema 401. Ambas ilustran los contratos de Providers e IAM que se conservaron en el código revisado.
+El 29/11/2026, GET de Swagger UI y `/v3/api-docs` devolvieron HTTP 200. El [OpenAPI publicado](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs) se conserva en `docs/api/openapi-tb2.json`. OpenAPI 3.1 expone 25 rutas y 32 operaciones. Frente al contrato conservado en 5.2.3.6, se incorporaron GET y POST de `/api/v1/patients/{patientId}/emergencies`. `EmergenciesController` y el esquema publicado coinciden en el parámetro de ruta y en los códigos 200/201. El recurso incluye `id`, `patientId`, `address`, `raisedAt`, `status`, `simulation` y `dispatchStatus`. La simulación registra una alerta en VitaLink y su respuesta identifica el despacho simulado.
 
+| Método y ruta | Objetivo y parámetros | HTTP | Resultado del 29/11/2026 |
+|---|---|---:|---|
+| GET `/v3/api-docs` | Descargar contrato, sin parámetros | 200 | VitaLink API 1.0.0, 25 rutas y 32 operaciones. |
+| GET `/clinics` | Leer catálogo, sin parámetros | 200 | Tres objetos con `id` y `name`. |
+| GET `/doctors` | Leer catálogo y probar el filtro `practiceType=INDEPENDENT` | 200 | Diez elementos sin filtro y arreglo vacío con ese filtro. |
+| GET `/medical-registry` | Consultar catálogo ficticio, sin parámetros | 200 | Cinco objetos con `professionalLicense` y `name`. Se reprodujo en Swagger UI. |
+| GET `/medical-registry/70001` | Consultar un ID del catálogo ficticio | 200 | Objeto con los campos del catálogo. |
+| GET `/users/me` | Comprobar autenticación, sin cabecera de sesión | 401 | Swagger marcó el código como «Undocumented». |
+| GET `/alerts`, `/patients`, `/records`, `/notifications` | Comprobar acceso anónimo, sin parámetros ni sesión | 401 | Los cuatro listados rechazaron la consulta sin sesión. |
+| GET `/patients/tb2-demo/observations` y `/patients/tb2-demo/emergencies` | Comprobar acceso anónimo con un ID ficticio | 401 | El filtro de sesión bloqueó las consultas antes de resolver el ID. |
+
+Las rutas de API en la tabla se expresan desde `/api/v1`, salvo `/v3/api-docs`. El registro de la ronda anónima se guarda en `docs/api/tb2-public-get-results.json` con las URL exactas y marcas UTC. El contrato publica las respuestas de éxito. Los 401 de IAM y del GET de simulaciones se reprodujeron en Swagger. El panel marcó ambos códigos como «Undocumented» y mostró un carácter de sustitución en «sesión». El inicio de sesión, las altas, las transiciones y las pruebas entre cuentas requieren un entorno autorizado.
+
+```{=latex}
 \begin{figure}[H]
-centering
-includegraphics[width=0.84linewidth]{assets/Swagger_clinics_response.png}
-caption{Consulta pública de clínicas, evidencia histórica de 5.2.3.6}
-end{figure}
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-api-swagger.png}
+\caption{Swagger UI cargado con VitaLink API 1.0.0 y operaciones de Care, 29/11/2026.}
+\end{figure}
+```
 
+```{=latex}
 \begin{figure}[H]
-centering
-includegraphics[width=0.84linewidth]{assets/Swagger_users_me_401.png}
-caption{Respuesta sin sesión para el perfil IAM, evidencia histórica de 5.2.3.6}
-end{figure}
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-api-registry.png}
+\caption{GET de catálogo ficticio ejecutado en Swagger UI, HTTP 200, 29/11/2026.}
+\end{figure}
+```
 
-Como ejemplo de forma del contrato para Care, un `GET /notifications` autenticado sin avisos devuelve el arreglo vacío `[]`. Cada elemento, cuando existe, referencia una observación e indica `readAt` y `emailStatus`. Este ejemplo se deduce del tipo de retorno del controller y no es una respuesta capturada. La vigencia de la documentación publicada para el release y las capturas de las operaciones nuevas quedan por confirmar.
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-api-iam.png}
+\caption{GET de perfil sin sesión en Swagger UI, HTTP 401, 29/11/2026.}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-api-emergencies.png}
+\caption{GET de simulaciones en Swagger UI con un identificador ficticio y sin sesión, HTTP 401, 29/11/2026.}
+\end{figure}
+```
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
@@ -1460,6 +1550,34 @@ Como ejemplo de forma del contrato para Care, un `GET /notifications` autenticad
 | Backend RESTful API | [Swagger UI](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/swagger-ui/index.html) · [OpenAPI JSON](https://upc-pre-202620-1asi0729-7737-codebrokers.onrender.com/v3/api-docs) | Swagger cargó el contrato VitaLink API 1.0.0 y mostró las rutas de observaciones, notificaciones y catálogo médico. La consulta pública del catálogo devolvió HTTP 200 (E4-02). |
 
 Los accesos desde la landing convergen en la misma pantalla pública. Los paneles por rol se abren después de la autenticación.
+
+##### Disponibilidad del 29/11/2026
+
+| Componente | Resultado de la comprobación | Configuración versionada |
+|---|---|---|
+| Landing Page | HTTP 200. Se alternaron las audiencias y los CTA abrieron el acceso en Render. | GitHub Pages sirve HTML, CSS y JavaScript. |
+| Frontend | HTTP 200 en portada y registro. Los dos dashboards redirigieron al acceso sin sesión. | [Render Static Site](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Frontend/blob/603a17b/render.yaml), Angular y reescritura a `index.html`. |
+| Backend | La raíz respondió 401. Swagger pasó de 503 inicial a 200 y respondió el GET de catálogo. OpenAPI respondió 200. | [Dockerfile](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/cd9a8e9/Dockerfile) con Java 26 y [Render Blueprint](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/blob/cd9a8e9/render.yaml) con perfil `prod`, health check OpenAPI y validación del esquema JDBC compatible con TiDB. |
+
+GitHub Pages reportó como exitoso el [despliegue 7711732664](https://api.github.com/repos/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Landin_Page/deployments/7711732664/statuses) de la revisión `01adf18`. El HTML publicado coincidió byte a byte con esa revisión. El HTML, el JavaScript principal y el CSS inicial servidos por Render coincidieron por SHA-256 con la compilación local del frontend `603a17b`.
+
+Los paneles administrativos de Render y TiDB quedan por cotejar para identificar la revisión instalada, el estado de las instancias y el esquema remoto. La comprobación de disponibilidad cubrió acceso y navegación. Las cifras promocionales visibles en la Landing Page requieren su propia evidencia de medición.
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-deploy-landing-family.png}
+\caption{Landing Page en GitHub Pages con la audiencia Familiares seleccionada, 29/11/2026.}
+\end{figure}
+```
+
+```{=latex}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textheight,keepaspectratio]{assets/tb2-deploy-frontend.png}
+\caption{Pantalla pública de acceso de la aplicación Angular en Render, 29/11/2026.}
+\end{figure}
+```
 
 ##### Capturas de referencia del producto
 
