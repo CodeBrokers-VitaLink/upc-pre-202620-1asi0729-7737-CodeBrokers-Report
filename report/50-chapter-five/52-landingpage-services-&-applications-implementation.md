@@ -1388,6 +1388,13 @@ La planificación se hizo de forma asíncrona en el chat del equipo. Los mensaje
 2. 25/11/2026, 10:32 a. m.: se publica el reparto del informe en cuatro partes y a las 10:33 a. m. la encuesta para elegirlas. Parte 1, gestión del Sprint: Deiby Vargas; Parte 2, implementación y despliegue: Pablo Martinez; Partes 3 y 4, requisitos, validación, arquitectura y revisión final: Kirk Quiliano (confirmado el 26/11/2026, 11:16 a. m.).
 3. 25/11/2026, 8:11 p. m.: el coordinador comparte la revisión del AV2, que se toma como entrada de la retrospectiva.
 4. 28/11/2026, 5:47 p. m.: el coordinador fija el alcance funcional del Sprint: comentarios entre médico y paciente, notificaciones para ambos, estados del paciente definidos por el médico y validación de la colegiatura en el registro médico.
+5. 29/11/2026, 9:37 p. m.: sesión de revisión del Sprint 4 por Google Meet con Pablo Martinez, Yazid Said, Kirk Quiliano y Deiby Vargas. El equipo recorrió el código del Backend; en la captura se revisa la configuración de seguridad del contexto IAM (`SecurityConfiguration.java`), que define las rutas públicas, la sesión bearer y las respuestas 401 y 403.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{assets/sprint4-review-meet.png}
+\caption{Sesión de revisión del Sprint 4 en Google Meet, 29/11/2026 a las 9:37 p. m., con los cuatro integrantes revisando el código del Backend.}
+\end{figure}
 
 **Trabajo adicional no planificado.** Entre el 28/11 y el 29/11/2026 se agregó la simulación de emergencias con la dirección del paciente y la solicitud de ambulancia controlada por el médico, relacionada con US-26. No formó parte del compromiso y no suma a la velocidad del Sprint; se registra en 5.2.4.3.
 
