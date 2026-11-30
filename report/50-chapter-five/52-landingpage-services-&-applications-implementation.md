@@ -1322,6 +1322,8 @@ Se realizo el despliegue mediante Docker, persistencia utilizando TiDB Cloud y v
 
 Durante el Sprint 3, el equipo trabajó con GitFlow en tres repositorios: Backend, Frontend y Report. Cada aporte se desarrolló en una rama `feature/*` creada desde `develop` y se integró mediante Pull Request. La matriz relaciona a cada integrante con su tarea, su rama, su PR o commit y quién lo integró.
 
+::: {.sprint-collaboration}
+
 | Integrante | Tarea o historia | Rama | Commit / PR | Integró | Resultado |
 |---|---|---|---|---|---|
 | Yazid Said | S3-T01 · base del backend | `feature/arquitectura-de-carpetas-base` | [Backend PR #1](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Backend/pull/1) | Yazid Said | Merge en `develop` el 02/11 |
@@ -1335,6 +1337,8 @@ Durante el Sprint 3, el equipo trabajó con GitFlow en tres repositorios: Backen
 | Fernando Contreras | Informe · validación y video del producto | `feature/53-validation-and-product-video` | [Report PR #41](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/41) | Fernando Contreras | Merge en `develop` el 13/11 |
 | Deiby Vargas | Informe · 5.2.3.4, 5.2.3.6 y bibliografía | `feature/sprint-3-development-services-evidence` | [Report PR #42](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/42) | Yazid Said | Merge en `develop` el 13/11 |
 | Yazid Said | Informe · preguntas de las entrevistas de validación | `feature/validations-interviews` | [Report PR #43](https://github.com/CodeBrokers-VitaLink/upc-pre-202620-1asi0729-7737-CodeBrokers-Report/pull/43) | Yazid Said | Merge en `develop` el 13/11 |
+
+:::
 
 **Revisión de los PR.** GitHub no registra revisiones formales (*reviews*) en estos PR. La integración se hizo en orden y el coordinador revisó cada parte por mensaje antes de avisar al siguiente integrante, según el reparto del 02/11/2026. Para el Sprint 4 se mantiene la columna «Integró» como evidencia verificable de quién aceptó cada cambio.
 

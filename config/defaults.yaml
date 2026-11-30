@@ -50,6 +50,7 @@ input-files:
 file-scope: true
 filters:
   - scripts/pdf-links.lua
+  - scripts/pdf-tables.lua
 
 # Motor PDF moderno con soporte nativo UTF-8
 pdf-engine: xelatex
